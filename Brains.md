@@ -1,0 +1,91 @@
+[[images/BRAINS/MABE_BRAIN_SIMPLE.png]]
+
+Brains read inputs (continuous values delivered from a world) and run an internal process to produce outputs. 
+Brain inputs and outputs are held in nodes. Brains may have additional 'hidden' nodes. Hidden nodes can only be accessed from with in the brain. Hidden nodes allow for memory.
+
+###Nodes and Nodes Next
+Typically, Brains operate in parallel, outputs are collected in Nodes Next (an empty copy of Nodes). After the brain has finished processing, Nodes Next are copied to Nodes.
+If a brain operates in serial then outputs are written directly to Nodes. In brains with this feature, the order in which sub parts of the brain execute matters.
+####Node Value Ranges
+While nodes can contain continuous values, some brains or sub brain units may require inputs which are in a  smaller range. For example, Deterministic Gates in Markov Brains require binary input. In these cases the continuous value is converted by some predetermined rule (e.g. the bit() operation converts any value greater then 0 to 1 and all other values to 0). This allows elements that require different types of input to coexist.
+###Brain Types
+
+<DL>
+<DT><a href="Brain-Markov"> Markov Brain</a>
+<DD>Markov Brain are collections of gates (which behave like mini-brains).
+<DT><a href="Brain-Wire"> Wire Brain</a>
+<DD>Wire Brains are cellular automatons that approximate electrical current flowing though wires.
+<DT><a href="Brain-Human"> Human Brain</a>
+<DD>Human Brains ask a human for input. These can be very helpful when designing and debugging worlds.
+</DL>
+
+
+###Brain Parameters
+<UL>
+<LI>brainType - type of brain being used
+<LI>hiddenNodes - number of hidden nodes, if brain type supports hidden nodes (number of input and output nodes is determined by world)
+</UL>
+###Brain Variables
+<UL>
+<LI>dataMap - a <a href="DataMap">DataMap</a> used to store data for output
+<LI>recordActivity - if true, record activity from this brain (i.e. current state at each update)
+<LI>recordActivityFileName - if recordActivity then save to this file
+<LI>nrOfBrainNodes - total number of nodes in this brain
+<LI>nrInNodes - number of input nodes
+<LI>nrOutNodes - number of output nodes
+<LI>nrHiddenNodes - number of hidden nodes
+<LI>nodes - vector with the current value of all nodes
+<LI>nextNodes - vector used during brain update
+<LI>aveFileColumns - a list of columns of values that are interesting (as determined by each derived brain type). Used by Archivist when writing ave files.
+</UL>
+###Brain Interface
+<DL>
+
+<DT>void update()
+<DD>run one update on this brain
+
+<DT>void setInput(const int& nodeAddress, const double& value)
+<DD>set the value of input node "nodeAddress" to "value"
+
+<DT>double readInput(const int& nodeAddress)
+<DD>return the value of input node "nodeAddress"
+
+<DT>double readOutput(const int& nodeAddress)
+<DD>return the value of output node "nodeAddress"
+
+<DT>void setNode(const int& nodeAddress, const double& value)
+<DD>set value of node "nodeAddress" to "value"
+
+<DT>double ReadNode(const int& nodeAddress)
+<DD>return the value of node "nodeAddress"
+
+<DT>vector<double> ReadAllNodes(const int& nodeAddress)
+<DD>return nodes vector
+
+<DT>void inline resetOutputs()
+<DD>set all output nodes to 0
+
+<DT>void inline resetBrain()
+<DD>reset nodes (set to 0), this is usually overridden by derived brains and used to reset other brain elements (e.g. in <a href="Brain-Markov">Markov Brains</a>, each gate has a reset method. In particular, in Neuron Gates, this resets the gates charge)
+
+<DT>string description()
+<DD>returns a description of this brain in it's current state (which may include calling on brain units, such as markov brain gates)
+
+<DT>shared_ptr<AbstractBrain> makeBrainFromGenome(shared_ptr<AbstractGenome> _genome)
+<DD>given a genome, returns a brain.
+
+<DT>void initalizeGenome(shared_ptr<AbstractGenome> _genome)
+<DD>This method is overridden by derived brain classes in order to prepare brains (e.g. in <a href="Brain-Markov">Markov Brains</a>, this inserts start codons, in <a href="Brain-Wire">Wire Brains</a>, this randomly fills the genome with the correct ratio of wire (1) and empty (0) space)
+
+<DT>vector<string> getStats()
+<DD>looks up relevant data (as determined by each derived brain type) and returns a list of key/value pairs
+
+<DT>virtual void inline setRecordActivity(bool _recordActivity)
+<DD>sets recordActivity to _recordActivity. if recordActivity == true, record activity from this brain (i.e. current state at each update)
+
+<DT>virtual void inline setRecordFileName(string _recordActivityFileName)
+<DD>sets the output file for recorded activity
+
+<DT>int allNodesToBitToInt()
+<DD>converts the value of each value in nodes[] to bit and converts the bits to an int useful to generate values for lookups, useful for caching (i.e. if using deterministic brains, this generates a lookup value to the input->output cach table.)
+</DL>

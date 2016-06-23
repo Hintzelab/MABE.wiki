@@ -1,0 +1,1 @@
+Groups contain an Archivist, an Optimizer and, a population or organisms (a vector). They obey name space, and act as a container, and aside from holding functions to access archivist and optimizer do little else. They are really rather simple.
