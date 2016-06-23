@@ -1,4 +1,4 @@
-## none legal summary:
+## Plain English Summary:
 This is a non commercial academic license which grants you the right to use, extend, and/or modify MABE for academic (and personal) projects, as long as you provide the proper attribution if/when you publish or share MABE. You may not use MABE commercially without first obtaining permission from Michigan State University. If you are interested in a commercial license, please contact MSU Technologies (msut@msu.edu).
 
 We are very interested in helping you succeed with your work, as well as we are always seeking collaborators, and we want to facilitate collaboration and code usage. So please contact us for help, collaborations, and if you publish code, we want to talk with you about code integration, so that others can benefit from your work as well.
