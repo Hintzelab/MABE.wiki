@@ -13,7 +13,7 @@ Once you have the code on your computer:
 ###Getting a c++ Compiler
 If MABE did not compile, this means that your compiler is either missing or out of date. Check the internet for instructions of installing/updating your c++ compiler and then repeat the process outlined in "Compiling MABE"
 ###Customizing MABE
-If you wish to customize your MABE executable (either to remove unneeded functions, or add non-default functions) you can do so by editing the build_options.txt file (in the main directory). For more on the 
+If you wish to customize your MABE executable (either to remove unneeded functions, or add non-default functions) you can do so by editing the build_options.txt file (in the main directory). For more on [MBuild click here](MBuild) 
 ###Copy MABE to a more useful location
 You should now see MABE if you list the contents of this directory.<BR>
 Before we run MABE, we will make a new directory and move MABE into that directory. Run the following commands on the command line:<BR>
