@@ -1,1 +1,12 @@
-Groups contain an Archivist, an Optimizer and, a population or organisms (a vector). They obey name space, and act as a container, and aside from holding functions to access archivist and optimizer do little else. They are really rather simple.
+Groups define and contain populations.
+
+A Group is defined by three parts:
+<UL>
+<LI>population - a collection of organisms
+<LI>Archivist - gathers, stores and records data
+<LI>Optimizer - defines the process to generate a new generation (note: this may not be used in some worlds if the have implicit mating)
+</UL>
+
+Groups provide a container to keep a population and the important classes associated with that population organized.
+
+Groups are Name Space complaint. If the GLOBAL-groups parameters is set, this is create a vector of groups with the name(spaces) provided in addition to the default group (name space = "").
