@@ -7,4 +7,7 @@ In order to run all of the tools you should have
 <LI>matplotlib - http://matplotlib.org/
 </UL>
 <BR>
+Running python tools (or any python script) can be accomplished on the command line with:
+<pre>python [name of program].py</pre>
+<BR>
 All of the Python Tools include -h options with detailed usage messages.
