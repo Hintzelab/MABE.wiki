@@ -3,7 +3,7 @@ MQ helps with setting up runs.
 MQ uses a contions file (MQ_conditions.txt) by default. This file will look something like this:
 
 <pre>
-/# Lines starting with /# are ignored
+&#35; Lines starting with &#35; are ignored
 
 /# REPS = [FIRST REP] [LAST REP]
 REPS = 101 103
