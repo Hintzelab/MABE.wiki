@@ -1,12 +1,12 @@
 ###Before we get started...
 MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials on line (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, edit files, and run programs before you go to the next step.
 ###Running MABE on windows
-Unfortunately the command line on windows computers works differently then mac, linux and unix. For example, while there are comparable commands between windows and mac/linux/unix computers, they have different names. This page is written from the mac/linux/unix point of view. For the most part, the issues can be resolved by using a file browser when working in windows. This approach is simple and intuitive, and we strongly recommend it.<BR><BR>
+Unfortunately the command line on windows computers works differently then mac, linux and unix. While there are comparable commands between windows and mac/linux/unix computers, they have different names. This page is written from the mac/linux/unix point of view. For the most part, the issues can be resolved by using a file browser for navigation and file copying and visual studio for compiling when working in windows. This approach is simple and intuitive, and we strongly recommend it.<BR><BR>
 The only other difference you will need to be aware of is that on windows you will run MABE from the command line with "MABE.exe" as apposed to "./MABE".
 ###Download MABE
 In order to use MABE, you must first download the code from github.
 <OL>
-<LI> Go to the github page for MABE: <a href="http://www.github.com/ahnt/BasicMarkovBrainTemplate/">github.com/ahnt/BasicMarkovBrainTemplate/</a> 
+<LI> Go to the github page for MABE: <a href="https://github.com/ahnt/MABE/">https://github.com/ahnt/MABE</a> 
 <LI> click on the button labeled "Clone or download" on the right side of the screen.
 <LI> a drop down menu will appear, click on "Download ZIP"<BR>
 <i>this automatically downloads a compressed version of all of the MABE code.</i>
