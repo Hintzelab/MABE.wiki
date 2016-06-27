@@ -28,8 +28,15 @@ These worlds are more involved as they will be responsible for managing more dat
 </DL>
 ###requiredInputs and requiredOutputs
 Worlds will deliver some number of inputs to brains, and will expect some number of outputs from brains. A world must define these values (in the constructor, in the required* functions, etc). When a brain is being built you can query the world to know how many input and output nodes the brain needs.
-###World Types
-Berry World
+
+###minOrgsAllowed and maxOrgsAllowed
+Worlds may be designed to take one or more organism when they run. minOrgsAllowed and maxOrgsAllowed define the range of population sizes compatible with a given world.
+
+###Worlds
+<UL>
+<LI>Berry World - a grid based world with various food types. The food types rewards may be individually set as well as other features, such as the cost to switch between foods and the replacement rules for food.
+<LI>SOF World - a simple world designed to test Survival of the Flattest (see Evolution of digital organisms at high mutation rates leads to survival of the flattest - http://www.nature.com/nature/journal/v412/n6844/abs/412331a0.html)
+
 ###World parameters
 <UL>
 <LI>repeats - number of times to evaluate. The average of the evaluations determines score.
