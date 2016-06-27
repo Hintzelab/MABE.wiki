@@ -28,6 +28,6 @@ JOBNAME = NONE
 &#35; EXECUTABLE is the name of program to run, may include a path
 EXECUTABLE = ./MABE
 &#35;EXECUTABLE = MABE.exe
-<pre>
+</pre>
 
 MQ, generates all possible combinations of the VARs, and then removes and combinations from this list that meet the conditions of any of the EXCEPT lines.
