@@ -3,7 +3,7 @@ An organism is a container for a [genome](Genomes) and a [brain](Brains) along w
 ###Organism Variables:
 <UL>
 <LI>ID - a unique identifier
-<LI>dataMap - a <a href="Utility-DataMap">DataMap</a> used to store data for output
+<LI>dataMap - a <a href="DataMap">DataMap</a> used to store data for output
 <LI>timeOfBrith and timeOfDeath
 <LI>alive - is this organism currently alive
 <LI>ancestors - list of the IDs of organisms in the last intervals data files who are ancestors of this organism
