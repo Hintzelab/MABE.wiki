@@ -3,7 +3,7 @@ Before we get into details, there are some broad classifications that are useful
 ###Single vs. Multi Organism
 <DL>
 <DT>Worlds that evaluate one organism at a time
-<DD>These worlds are simple. The world is passed a single organism, evaluates this organism and retuns it's score(s).
+<DD>These worlds are simple. The world is passed a single organism, evaluates this organism and returns its score(s).
 <DT>Worlds that evaluate multiple organisms at the same time
 <DD>These worlds evaluate multible organisms concurently. The level of interactivity between organisms will in large part determine the complexity. Consider the following scale:
 <UL>
