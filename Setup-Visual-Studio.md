@@ -3,11 +3,11 @@ If you have not already done so, click [here.](Installation-and-getting-started-
 <BR><BR>
 Once you have the code on your computer:
 <OL>
-<LI> open Visual Studio (we recommend Visual Studio 15 Community).
+<LI> open Visual Studio (you will need a version with supports c++11 i.e. Visual Studio 15 Community).
 <LI> in the "File" menu, click on "New" and then "Project from Existing Code"
 <LI> make sure that the project type is set to Visual C++
 <LI> click next
-<LI> set "Project file location" to the local copy of BasicMarkovBrainTemplate
+<LI> set "Project file location" to the local copy of MABE
 <LI> set "Project name" to MABE
 <LI> click next
 <LI> under "Project Type" set Console application project
@@ -19,7 +19,7 @@ Once you have the code on your computer:
 ###Copy MABE to a more useful location
 <OL>
 <LI> make a new folder where you would like to run MABE (this is where MABE will write files by default)
-<LI> In your BasicMarkovBrainTemplate, you will now see that there is a Release folder which contains MABE.exe
+<LI> In your MABE, you will now see that there is a Release folder which contains MABE.exe
 <LI> copy MABE.exe to your new folder.
 <LI> using the command line, navigate to your new folder and run:
 <pre>
