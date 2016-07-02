@@ -6,7 +6,7 @@ In addition to selecting the parent organisms, the optimizer also determines the
 ###Optimizer Types
 <DL>
 <DT>GA
-<DD>Selects a single parent organism at a time and then calls <a href="Organisms#critical-organism-interface">makeMutatedOffspringFrom()</a> with this organism to produce a new organism which is added to a new population. To select each parent organism, a random value is generated. Then organisms are selected at random until one is selected who proportional (to the entire population) score is greater then the value.
+<DD>Selects a single parent organism at a time and then calls <a href="Organisms#critical-organism-interface">makeMutatedOffspringFrom()</a> with this organism to produce a new organism which is added to a new population. Parents are selected with a method that makes is more likely that organisms with high score relitive to the poulation will reproduce, but still allows for the change that even the worst organism may reproduce.
 <DT>Tournament
 <DD>Selects a single parent organism at a time and then calls <a href="Organisms#critical-organism-interface">makeMutatedOffspringFrom()</a> with this organism to produce a new organism which is added to a new population. To select each parent organism a number of organisms are selected at random from the population. From this selection, the organism with the highest score is used as the parent. 
 
