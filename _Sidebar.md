@@ -10,6 +10,7 @@ Using MABE<BR>
 &nbsp;&nbsp;[Using Settings Files](Installation-and-getting-started-with-MABE#generating-settings-files)<BR>
 &nbsp;&nbsp;[Output Files](Output-Files)<BR>
 &nbsp;&nbsp;[Creating Graphs with python](Python-Tools)<BR>
+&nbsp;&nbsp;[3 possible workflows](workflows)<BR>
 <BR>
 [MABE framework](MABE-framework)<BR>
 <BR>
