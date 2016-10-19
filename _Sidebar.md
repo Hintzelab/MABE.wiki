@@ -6,6 +6,8 @@
 &nbsp;&nbsp;[Setting up from cmd line](Setup-Command-Line)<BR>
 &nbsp;&nbsp;[Setting up a Xcode project](Setup-Xcode)<BR>
 &nbsp;&nbsp;[Setting up a Visual Studio project](Setup-Visual-Studio)<BR><BR>
+<BR>
+&nbsp;&nbsp;[Notes on updating MABE](Updating-Mabe)<BR>
 Using MABE<BR>
 &nbsp;&nbsp;[Using Settings Files](Installation-and-getting-started-with-MABE#generating-settings-files)<BR>
 &nbsp;&nbsp;[Output Files](Output-Files)<BR>
