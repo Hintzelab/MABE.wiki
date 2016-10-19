@@ -37,6 +37,8 @@ BRAIN-brainType = Wire
 BRAIN_WIRE-decayDuration = 3
 </pre>
 
+We find some users to "avoid" config files, and instead set the parameters as defaults. While that is technically working, you run into two problems: Updating code could override your parameters, and transfering parts of your code or experiment becomes more difficult. As a way out, you can use the obove method and leave everything default, and only create a file with the parameters changed. This file can also be transferred easily, or kept to document the experiments you ran.
+
 ###Command line parameters
 Any Parameter in a .cfg file can also be set on the command line by using the -p option followed by the parameter name and value.
 The parameter popSize appears like this in settings.cfg:
