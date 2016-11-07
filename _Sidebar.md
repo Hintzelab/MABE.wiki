@@ -23,6 +23,8 @@ Using MABE<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;[Neuron Gate](Gate-Neuron)<BR>
 &nbsp;&nbsp;[Wire Brain](Brain-Wire)<BR>
 &nbsp;&nbsp;[Human Brain](Brain-Human)<BR>
+&nbsp;&nbsp;[Artificial Neural Networks](Brain-ANN)<BR>
+&nbsp;&nbsp;[Genetic Programming](Brain-GP)<BR>
 <BR>
 [Genomes](Genomes)<BR>
 &nbsp;&nbsp;[Circular Genome](Genome-Circular)<BR>
