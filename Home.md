@@ -52,4 +52,4 @@ MABEs [optimizer](Optimizers) is synonymous with a person who decides which rats
 A [group](Group) in MABE is made up of a population of [organisms](Organisms), an [optimizer](Optimizers) and an [archivist](Archivists).
 
 
-[test](http://cliffbohm.weebly.com/)
+[MABE development is lead by Clifford Bohm. Click here to visit his page.](http://cliffbohm.weebly.com/)
