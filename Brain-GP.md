@@ -1,3 +1,3 @@
 ## Genetic Programming
 
-A conventional GP tree is currently not implemented in MABE. It would also not work with brains that have more than one output because each GP tree has one root. A way around this would be to have multiple trees, one for each output node required, including hidden nodes. However, we are working on this implementation. In the meantime, you can use GP-Gates which augment conventional Markov Gates by allowing for more complex mathematical operations. This has not be used in a publication yet, but we are working on it.
+A conventional GP tree is currently not yet implemented in MABE. In the meantime, you can use GP-Gates, Markov Brain Gates with are capable of complex mathematical operations. If you are interested helping develop a GP brain please let us know!
