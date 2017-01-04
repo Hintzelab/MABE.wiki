@@ -1,7 +1,7 @@
 ###Wire Brains<BR>
 [[images/BRAINS/MABE_BRAIN_WIRE.png]]
 
-Wire Brains are cellular automatons that approximate electrical current flowing though wires. Inputs are delivered to the wire brain by setting 'input' cells to a charged state. Some number of brain updates are run during which the charge radiates through the brain. Output cells are observed and the brains output.
+Wire Brains are cellular automatons that approximate electrical current flowing through wires. Inputs are delivered to the wire brain by setting 'input' cells to a charged state. Some number of brain updates are run during which the charge radiates through the brain. Output cells are observed and the brains output.
 The figure above shows a 2 dimensional (flat) wire brain. Wire Brains are usually 3 dimensional (cubes or rectangles) which allows for more processing power.
 ###Building Wire Brains
 There are 3 ways to build a wire brain
