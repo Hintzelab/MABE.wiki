@@ -41,7 +41,6 @@ Using MABE<BR>
 [Groups](Groups)<BR>
 <BR>
 [Archivists](Archivists)<BR>
-&nbsp;&nbsp;["all" lists](all-lists)<BR>
 <BR>
 [Optimizers](Optimizers)<BR>
 <BR>
