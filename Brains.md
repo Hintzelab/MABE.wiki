@@ -32,7 +32,8 @@ If you are writing a world, you will need to be familiar with a few brain functi
 ###Programming Brains
 If you wish to write your own brain, you will need to be aware of a few more details.
 <UL>
-<LI>Brain Construction - brain constructors are generally used to a) localize parameters, b) set up elements of brains (i.e. if a brain has memory, a vector may be allocated at this time) and, c) set [Archivists-aveFileColumns](Archivists-aveFileColumns)
+<LI>Brain Construction - brain constructors are generally used to a) localize parameters, b) set up elements of brains (i.e. if a brain has memory, a vector may be allocated at this time) and, c) set (Archivists-aveFileColumns)[Archivists-aveFileColumns]
+</UL>
 ###Brain Variables
 <UL>
 <LI>dataMap - a <a href="DataMap">DataMap</a> used to store data for output
