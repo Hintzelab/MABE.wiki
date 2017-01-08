@@ -5,7 +5,7 @@ Brains are provided with input values (continuous values delivered from a world)
 ### Worlds / Brains
 There is a wall between brains and worlds, such that, brains do not have information about the worlds they are running in. This separation is an important distinction as it ensures that any brain can be used in combination with world.
 
-####Value Ranges
+###Value Ranges
 While inputs and output are continuous values, some brains or sub-brain units may work on inputs which are in a  different range. For example, Deterministic Gates in Markov Brains only work with binary input. In these cases the continuous value is converted by some predetermined rule (e.g. the bit() operation converts any value greater then 0 to 1 and all other values to 0). This type of conversion allows elements that require different types of input to coexist.<BR>
 It is worth noting at this point that some worlds may be written in such a way that they deliver or expect values which are not within the range of a given brain. For example, think of a world that generates a positive score when organisms successfully add two positive integers. If a brain were used in this adding world that can only receive and deliver bit values, the brain would run, but would not be able to score points! 
 ###Brain Types
