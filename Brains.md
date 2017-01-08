@@ -32,65 +32,10 @@ If you are writing a world, you will need to be familiar with a few brain functi
 ###Programming Brains
 If you wish to write your own brain, you will need to be aware of a few more details.
 <UL>
-<LI>Brain Construction - brain constructors are generally used to a) localize parameters, b) set up elements of brains (i.e. if a brain has memory, a vector may be allocated at this time) and, c) set <a href="Archivists-aveFileColumns"> aveFileColumns</a>
+<LI>Brain Construction - brain constructors are generally used to a) localize parameters, b) set up elements of brains (allocated space for memory, defining internal logic or wiring) and, c) set <a href="Archivists-aveFileColumns"> aveFileColumns</a>
+<LI>description() - this is a function which returns a human readable description of a brain.
+<LI>getStats() - is called when an organism is constructed to collect information about this brain which is integrated into the organism DataMap.
+<LI>makeBrainFromGenome() - returns a (shared pointer to a) brain built from a given genome
+<LI>initalizeGenome() - sometimes when you are building a brain from a genome, you will want to seed that brain with some data (i.e. in markov brains we seed the brain with gate start codons).
+<LI>recordActivity - it may be useful to record activity from a brain so that it can be analyzed. Since you will not want to data to be recorded at all times and it is not known at construction, it does not make sense to use the standard DataMap methods to save this data. setRecordActivity() and setRecordFileName() allow you to determine whether to save this additional data and a filename in which to save the data.
 </UL>
-###Brain Variables
-<UL>
-<LI>dataMap - a <a href="DataMap"> DataMap</a> used to store data for output
-<LI>recordActivity - if true, record activity from this brain (i.e. current state at each update)
-<LI>recordActivityFileName - if recordActivity then save to this file
-<LI>nrInNodes - number of input nodes
-<LI>nrOutNodes - number of output nodes
-<LI>aveFileColumns - a list of columns of values that are interesting (as determined by each derived brain type). Used by Archivist when writing ave files.
-</UL>
-###Brain Interface
-<DL>
-
-<DT>void update()
-<DD>run one update on this brain
-
-<DT>void setInput(const int& nodeAddress, const double& value)
-<DD>set the value of input node "nodeAddress" to "value"
-
-<DT>double readInput(const int& nodeAddress)
-<DD>return the value of input node "nodeAddress"
-
-<DT>double readOutput(const int& nodeAddress)
-<DD>return the value of output node "nodeAddress"
-
-<DT>void setNode(const int& nodeAddress, const double& value)
-<DD>set value of node "nodeAddress" to "value"
-
-<DT>double ReadNode(const int& nodeAddress)
-<DD>return the value of node "nodeAddress"
-
-<DT>vector<double> ReadAllNodes(const int& nodeAddress)
-<DD>return nodes vector
-
-<DT>void inline resetOutputs()
-<DD>set all output nodes to 0
-
-<DT>void inline resetBrain()
-<DD>reset nodes (set to 0), this is usually overridden by derived brains and used to reset other brain elements (e.g. in <a href="Brain-Markov">Markov Brains</a>, each gate has a reset method. In particular, in Neuron Gates, this resets the gates charge)
-
-<DT>string description()
-<DD>returns a description of this brain in it's current state (which may include calling on brain units, such as markov brain gates)
-
-<DT>shared_ptr<AbstractBrain> makeBrainFromGenome(shared_ptr<AbstractGenome> _genome)
-<DD>given a genome, returns a brain.
-
-<DT>void initalizeGenome(shared_ptr<AbstractGenome> _genome)
-<DD>This method is overridden by derived brain classes in order to prepare brains (e.g. in <a href="Brain-Markov">Markov Brains</a>, this inserts start codons, in <a href="Brain-Wire">Wire Brains</a>, this randomly fills the genome with the correct ratio of wire (1) and empty (0) space)
-
-<DT>vector<string> getStats()
-<DD>looks up relevant data (as determined by each derived brain type) and returns a list of key/value pairs
-
-<DT>virtual void inline setRecordActivity(bool _recordActivity)
-<DD>sets recordActivity to _recordActivity. if recordActivity == true, record activity from this brain (i.e. current state at each update)
-
-<DT>virtual void inline setRecordFileName(string _recordActivityFileName)
-<DD>sets the output file for recorded activity
-
-<DT>int allNodesToBitToInt()
-<DD>converts the value of each value in nodes[] to bit and converts the bits to an int useful to generate values for lookups, useful for caching (i.e. if using deterministic brains, this generates a lookup value to the input->output cach table.)
-</DL>
