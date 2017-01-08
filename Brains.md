@@ -1,13 +1,13 @@
 [[images/BRAINS/MABE_BRAIN_SIMPLE.png]]
 
-Brains are provided with input values (continuous values delivered from a world) and then run some process to produce output values. There is no limit to the methods employed by the process. A simply brain, for example, could ignore inputs and simply deliver fixed output values. More complex brains may use memory, run internal simulations or execute complex logic.
+Brains are provided with input values (continuous values delivered from a world) and then run some process to produce output values. There is no limit to the methods employed by the process. A simply brain, for example, could ignore inputs and simply deliver fixed output values. More complex brains may use memory, run internal simulations or execute complex logic. When a brain is constructed, it is passed a number of inputs and number of outputs, which is determined by the world in which the brain will run. A brain must have at least as many inputs and outputs as the world in which it will run.
 
 ### Worlds / Brains
 There is a wall between brains and worlds, such that, brains do not have information about the worlds they are running in. This separation is an important distinction as it ensures that any brain can be used in combination with world.
 
 ####Value Ranges
 While inputs and output are continuous values, some brains or sub-brain units may work on inputs which are in a  different range. For example, Deterministic Gates in Markov Brains only work with binary input. In these cases the continuous value is converted by some predetermined rule (e.g. the bit() operation converts any value greater then 0 to 1 and all other values to 0). This type of conversion allows elements that require different types of input to coexist.<BR>
-If it worth noting at this point that some world may be written in such a way that they deliver or expect values which are not within the range of a given brain. For example, if a world generates a positive score when organisms successfully add two positive integers, but the brain in use can only decive and deliver bit values, this brain will not be able to score points! 
+It is worth noting at this point that some worlds may be written in such a way that they deliver or expect values which are not within the range of a given brain. For example, think of a world that generates a positive score when organisms successfully add two positive integers. If a brain were used in this adding world that can only receive and deliver bit values, the brain would run, but would not be able to score points! 
 ###Brain Types
 
 <DL>
@@ -19,23 +19,27 @@ If it worth noting at this point that some world may be written in such a way th
 <DD>Human Brains ask a human for input. These can be very helpful when designing and debugging worlds.
 </DL>
 
-
-###Brain Parameters
+###Using Brains
+As an end user, using brains should be as simple as reading parameters descriptions from the settings files and then setting parameters.
+<BR><BR>
+If you are writing a world, you will need to be familiar with a few brain functions.
 <UL>
-<LI>brainType - type of brain being used
-<LI>hiddenNodes - number of hidden nodes, if brain type supports hidden nodes (number of input and output nodes is determined by world)
+<LI>resetBrain() - clears any values set in a brain. Each brain defines it's own reset behavior. For example, in markov brains, the brain reset function also calls reset functions on each gate.
+<LI>setInput(address, value) - sets an input, indexed by address, with value.
+<LI>readOutput(address) - get the output value indexed by address.
+<LI>update() - run the brains process.
 </UL>
+###Programming Brains
+If you wish to write your own brain, you will need to be aware of a few more details.
+<UL>
+<LI>Brain Construction - brain constructors are generally used to a) localize parameters, b) set up elements of brains (i.e. if a brain has memory, a vector may be allocated at this time) and, c) set [Archivists-aveFileColumns](Archivists-aveFileColumns)
 ###Brain Variables
 <UL>
 <LI>dataMap - a <a href="DataMap">DataMap</a> used to store data for output
 <LI>recordActivity - if true, record activity from this brain (i.e. current state at each update)
 <LI>recordActivityFileName - if recordActivity then save to this file
-<LI>nrOfBrainNodes - total number of nodes in this brain
 <LI>nrInNodes - number of input nodes
 <LI>nrOutNodes - number of output nodes
-<LI>nrHiddenNodes - number of hidden nodes
-<LI>nodes - vector with the current value of all nodes
-<LI>nextNodes - vector used during brain update
 <LI>aveFileColumns - a list of columns of values that are interesting (as determined by each derived brain type). Used by Archivist when writing ave files.
 </UL>
 ###Brain Interface
