@@ -41,6 +41,7 @@ Using MABE<BR>
 [Groups](Groups)<BR>
 <BR>
 [Archivists](Archivists)<BR>
+&nbsp;&nbsp;[aveFileColumns](Archivists-aveFileColumns)<BR>
 <BR>
 [Optimizers](Optimizers)<BR>
 <BR>
