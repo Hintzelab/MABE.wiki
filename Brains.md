@@ -36,7 +36,7 @@ If you wish to write your own brain, you will need to be aware of a few more det
 </UL>
 ###Brain Variables
 <UL>
-<LI>dataMap - a <a href="DataMap">DataMap</a> used to store data for output
+<LI>dataMap - a [DataMap](DataMap) used to store data for output
 <LI>recordActivity - if true, record activity from this brain (i.e. current state at each update)
 <LI>recordActivityFileName - if recordActivity then save to this file
 <LI>nrInNodes - number of input nodes
