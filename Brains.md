@@ -1,13 +1,10 @@
 [[images/BRAINS/MABE_BRAIN_SIMPLE.png]]
 
-Brains read inputs (continuous values delivered from a world) and run an internal process to produce outputs. 
-Brain inputs and outputs are held in nodes. Brains may have additional 'hidden' nodes. Hidden nodes can only be accessed from with in the brain. Hidden nodes allow for memory.
+Brains are provided with input values (continuous values delivered from a world) and then run some process to produce output values. There is no limit to the methods employed by the process and can include anything from delivering fixed values to methods that use memory, running internal simulations or other complex logic. There is a wall between brains and worlds, such that, brains do not have information about the worlds they are running in. This separation is an important distinction as it ensures that any brain can be used in combination with world.
 
-###Nodes and Nodes Next
-Typically, Brains operate in parallel, outputs are collected in Nodes Next (an empty copy of Nodes). After the brain has finished processing, Nodes Next are copied to Nodes.
-If a brain operates in serial then outputs are written directly to Nodes. In brains with this feature, the order in which sub parts of the brain execute matters.
-####Node Value Ranges
-While nodes can contain continuous values, some brains or sub brain units may require inputs which are in a  smaller range. For example, Deterministic Gates in Markov Brains require binary input. In these cases the continuous value is converted by some predetermined rule (e.g. the bit() operation converts any value greater then 0 to 1 and all other values to 0). This allows elements that require different types of input to coexist.
+####Value Ranges
+While inputs and output are continuous values, some brains or sub-brain units may work on inputs which are in a  different range. For example, Deterministic Gates in Markov Brains only work with binary input. In these cases the continuous value is converted by some predetermined rule (e.g. the bit() operation converts any value greater then 0 to 1 and all other values to 0). This type of conversion allows elements that require different types of input to coexist.<BR>
+If it worth noting at this point that some world may be written in such a way that they deliver or expect values which are not within the range of a given brain. For example, if a world generates a positive score when organisms successfully add two positive integers, but the brain in use can only decive and deliver bit values, this brain will not be able to score points! 
 ###Brain Types
 
 <DL>
