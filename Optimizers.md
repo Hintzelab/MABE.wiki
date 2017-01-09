@@ -16,7 +16,6 @@ Asexual optimizers select single parent organisms and then use them to generate 
 <DD>Selects a two parent organisms at a time and then calls <a href="Organisms#critical-organism-interface">makeMutatedOffspringFromMany()</a> with these organisms to produce a new organism which is added to a new population. Although this is sexual reproduction, the gender of the organisms is ignored. The two parents are picked using the method defined in Tournament.
 <DT>(variableMethod)
 <DD>not implemented yet - selects one parent and then inspects that parents genome to determine if this parent will reproduce sexually or asexually and if sexually, which sexual trait will be used.
-<DD>not implemented yet
 <DT>(multi objective)
 <DD>not implemented yet
 <DT>(lambda lambda)
