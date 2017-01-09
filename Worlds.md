@@ -40,6 +40,16 @@ MABE base code includes some worlds, more will be added over time, and those tha
 <LI>debug - if this is true (1) run world in debug mode (if available)
 <LI>worldType - world to be used, [eg, Berry, NumeralClassifier, Test, IPD, SOF]
 </UL>
+
+###Building Worlds
+Worlds are called with the evaluate function. By default, evaluate will call evaluateSolo on each organism in the default population. If you're world only evaluates a single organism at a time, you can simply override evaluateSolo. If your world must evaluate more than one organism at a time then you will need to override evaluate.
+<BR><BR>
+Next, you need to decide if you're writing a generational world or if your world will manage reproduction internally.
+<UL>
+<LI>Generational World - in a generational world all that you need to need to do is make sure that a value to optimize is written into the data map of each organism. After each world evaluation, MABE will automatically create a new population and advance time (global::update).
+<LI>Worlds with internal mating - in addition to evaluating the organisms in some way, these worlds must also manage populations, offspring ( which can be created with organism::makeMutatedOffspring() ), global::update and when the archivist is called. Unlike, Generational Worlds, where MABE decides when global::update indicates that the run is done, in this type of world you control global::update, and so you will need to determine when to stop running. Once you're done, control will return to MABE, and global::update must be set, or the evolution loop will call evaluate again! This is not difficult though, as long as you are incrementing global::update, calls to archive will return a boolen value which will indicate if you are done.
+</UL>
+<BR><BR>
 ###Evaluate Flags
 Worlds are accessed though an Evaluate function. This function takes the following arguments.
 <LI>analyse - indicates to world that it should run it's analyse code (generally this consists of code that gathers more detailed and sometimes expensive statistics)
