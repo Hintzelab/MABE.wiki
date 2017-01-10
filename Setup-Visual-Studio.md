@@ -16,18 +16,18 @@ Once you have the code on your computer:
 <LI> in the menus at the top of the screen change "x86" to "x64"
 <LI> click on "Build" (4th main option from the left)
 <LI> select "Build Solution"
+<LI> ... this should generate "x64/Release/MABE.exe", the executable file
 </OL>
 ###Copy MABE to a more useful location
 <OL>
 <LI> make a new folder where you would like to run MABE (this is where MABE will write files by default)
-<LI> In your MABE, you will now see that there is a Release folder which contains MABE.exe
-<LI> copy MABE.exe to your new folder.
+<LI> copy MABE.exe from x64/Release to your new folder.
 <LI> using the command line, navigate to your new folder and run:
 <pre>
-MABE.exe
+./MABE.exe
 </pre>
 <LI> MABE should run and exit after 20 updates. 
 </OL>
 You can now return to the [Installation and getting started Quick start guide](Installation-and-getting-started-with-MABE#running-mabe)
 
-<b>since you are windows, where the quick start guide tells you to use ./MABE to run MABE, you will use MABE.exe</b>
+<b>since you are windows, where the quick start guide tells you to use ./MABE to run MABE, you will use ./MABE.exe</b>
