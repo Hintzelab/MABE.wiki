@@ -13,6 +13,7 @@ Once you have the code on your computer:
 <LI> under "Project Type" set Console application project
 <LI> click finish
 <LI> in the menus at the top of the screen change "Debug" to "Release"
+<LI> in the menus at the top of the screen change "x86" to "x64"
 <LI> click on "Build" (4th main option from the left)
 <LI> select "Build Solution"
 </OL>
