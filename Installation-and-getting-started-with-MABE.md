@@ -125,9 +125,9 @@ If you want MABE to use the parameters settings from files, you must use the "-f
 </pre>
 or you could run:
 <pre>
-./MABE -f *.cfg
+./MABE -f settings*
 </pre>
-If a parameter is defined in more than one file, the last instance of the variable will set the parameter. In this case, the order in which the files are listed matters, so you will not be able to use "*.cfg".
+If a parameter is defined in more than one file, the last instance of the variable will set the parameter. In this case, the order in which the files are listed would matter, and you would not be able to use "settnigs*".
 ###Command Line Settings
 You can also set parameters on the command line using the "-p" command line option. For example, if you wanted to set the randomSeed to 102, popSize to 240 and the brainType to Wire, you could run the following:
 <pre>./MABE -p GLOBAL-randomSeed 102 GLOBAL-popSize 250 BRAIN-brainType Wire</pre>
