@@ -139,9 +139,9 @@ Run the following:
 </pre>
 ###Generating Graphs
 Now that we have some more data, we can visualize this in a graph.<BR>In order to make graphs you will need to have python and matplotlib (a graphing package for python) installed.
-You can find guides online to help install both of these. It is advisable to install the latest version of python (version 3.0 or later as apposed to 2). Once you have python and matplotlib, try running: 
-<pre>../BasicMarkovBrainTemplate-master/PythonTools/mkGraphsFromDefaultRun.py</pre>
-After a few seconds, you should see a couple of plots pop open showing you your data.<BR>
+You can find guides online to help install both of these. It is advisable to install the latest version of python (version 3.0 or later as opposed to 2). Once you have python and matplotlib, try running: 
+<pre>../BasicMarkovBrainTemplate-master/PythonTools/MGraph.py</pre>
+After a few seconds, you should see a couple of plots pop open showing your data.<BR>
 [For more about graphing click here](Python-Tools)
 ###Go Forth! Do Science!
 That's it, you are up and running. Do let us know what awesome things you do with MABE! Please contact us if you need any help or find any errors!
