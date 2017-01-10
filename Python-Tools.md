@@ -16,7 +16,7 @@ To quit, either close these images or press \<ctrl-c\> on the command line and t
 ###mkGraphsFromDefaultRun.py Custom Graphs
 MGraph.py can also render custom graphs.
 For example to create a graph with food1, food2, score and switches graphed against updates:
-<pre>python PythonTools/MGraph.py -file ave -data food1,food2,score,switches -combineData"</pre>
+<pre>python PythonTools/MGraph.py -files ave -data food1_AVE food2_AVE score_AVE switches_AVE -combineData -pltStyle randomLine"</pre>
 [[images/PYTHON/MABE_CustomGraph.png]]
 ###MGraph.py -h option
 run mkGraphsFromDefaultRun.py with the "-h" option to see all of the options
