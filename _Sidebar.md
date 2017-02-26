@@ -48,6 +48,7 @@ Using MABE<BR>
 [Worlds](Worlds)<BR>
 &nbsp;&nbsp;[Berry World](World-Berry)<BR>
 &nbsp;&nbsp;[ComplexiPhi World](World-ComplexiPhi)<BR>
+&nbsp;&nbsp;[MultiThreadTemplateWorld](World-MultiThreadTemplate)<BR>
 
 <BR>
 Utilities<BR><BR>
