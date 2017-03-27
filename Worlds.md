@@ -1,6 +1,6 @@
 In the simplest terms, worlds evaluate organisms. Before we get into details, there are some broad classifications that are useful to understand.
-
-###Single vs. Multi Organism
+ 
+### Single vs. Multi Organism
 <DL>
 <DT>Worlds that evaluate one organism at a time
 <DD>The world is passed one organism at a time to evaluate. Organisms do not affect each other (i.e. a rat in a maze).
@@ -8,7 +8,7 @@ In the simplest terms, worlds evaluate organisms. Before we get into details, th
 <DD>Organisms may or may not be able to sense one another, but even if they can not, they may interact by changing world state. Generally, during a world update, each organism is updated once (in a random order). It is also possible to run concurrent worlds such that during a single brain update, an organisms brain may only partially update (in which case the world would Organism updates could managed by a scheduler which also determines when world events and possibly archiving will occur.) 
 </UL>
 </DL>
-###Single vs. Multi Generation
+### Single vs. Multi Generation
 <DL>
 <DT>Worlds that evaluate organisms and generate scores (generational worlds)
 <DD>These worlds evaluate all of the organisms in a single generation. The results of the evaluation are then used by an <a href="Optimizers">optimizer</a> to create the next generation. These worlds are easy to work with as an archivst can simply be called between world evaluations.
@@ -22,10 +22,10 @@ In the simplest terms, worlds evaluate organisms. Before we get into details, th
 </UL>
 These worlds are more involved as they will be responsible for managing more data and determining when to call an archivist.
 </DL>
-###requiredInputs and requiredOutputs
+### requiredInputs and requiredOutputs
 Worlds will deliver some number of inputs to brains, and will expect some number of outputs from brains. A world must define these values (in the constructor and/or in the requiredInputs/requiredOutputs functions, etc). When a brain is being built you can query the world to know how many inputs and outputs the brain needs.
 
-###Worlds
+### Worlds
 MABE base code includes some worlds, more will be added over time, and those that are here will also likely evolve.
 <UL>
 <LI>Test World - a simple world where organisms are rewarded for outputting ones.
@@ -35,13 +35,13 @@ MABE base code includes some worlds, more will be added over time, and those tha
 <LI> NumeralClassifierWorld - a world designed to evolve brains capable of classifying hand written numbers.
 </UL>
 
-###World parameters
+### World parameters
 <UL>
 <LI>debug - if this is true (1) run world in debug mode (if available)
 <LI>worldType - world to be used, [eg, Berry, NumeralClassifier, Test, IPD, SOF]
 </UL>
 
-###Building Worlds
+### Building Worlds
 Worlds are called with the evaluate function. By default, evaluate will call evaluateSolo on each organism in the default population. If you're world only evaluates a single organism at a time, you can simply override evaluateSolo. If your world must evaluate more than one organism at a time then you will need to override evaluate.
 <BR><BR>
 Next, you need to decide if you're writing a generational world or if your world will manage reproduction internally.
@@ -50,13 +50,13 @@ Next, you need to decide if you're writing a generational world or if your world
 <LI>Worlds with internal mating - in addition to evaluating the organisms in some way, these worlds must also manage populations, offspring ( which can be created with organism::makeMutatedOffspring() ), global::update and when the archivist is called. Unlike, Generational Worlds, where MABE decides when global::update indicates that the run is done, in this type of world you control global::update, and so you will need to determine when to stop running. Once you're done, control will return to MABE, and global::update must be set, or the evolution loop will call evaluate again! This is not difficult though, as long as you are incrementing global::update, calls to archive will return a boolen value which will indicate if you are done.
 </UL>
 <BR><BR>
-###Evaluate Flags
+### Evaluate Flags
 Worlds are accessed though an Evaluate function. This function takes the following arguments.
 <LI>analyse - indicates to world that it should run it's analyse code (generally this consists of code that gathers more detailed and sometimes expensive statistics)
 <LI>visualize - indicates to world that it should run it's visualize code (generally this consists of code that writes files which can be used for visualization tools, python, processing, etc.)
 <LI>debug - indicates to world that it should run it's debug code (generally this consists of code that prints additional information to the screen in order to help with debugging worlds... particularly useful with human brain)
 </UL>
-###aveFileColumns 
+### aveFileColumns 
 <UL>
 <LI>when writing a world, in the constructor you should set (see set <a href="Archivists-aveFileColumns"> aveFileColumns</a>). This list will tell the Archivist what values being generated by this world should be written to ave files.
 </UL>
