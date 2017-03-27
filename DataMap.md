@@ -1,7 +1,6 @@
 A DataMap is used to collect data about some object. The data is stored in a map, that is an unordered list of key-value pairs. Data can be added to and removed from the DataMap. The values in data maps can be bool, int, double or string.
 DataMaps also include functions to save their contents to files.
-
-###Usage
+### Usage
 Set(), Get() and, Append() methods write values into and read values from a data Map.
 <UL>
 <LI>Set(key,value) - set a value in a data map associated with key.
