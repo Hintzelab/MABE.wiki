@@ -7,6 +7,7 @@ In the simplest terms, worlds evaluate organisms. Before we get into details, th
 <DT>Worlds that evaluate multiple organisms concurrently</DT>
 <DD>Organisms may or may not be able to sense one another, but even if they can not, they may interact by changing world state. Generally, during a world update, each organism is updated once (in a random order). It is also possible to run concurrent worlds such that during a single brain update, an organisms' brain may only partially update (in which case the world would need to include something like a scheduler which manages organisms updates, determines when world events and possibly archiving will occur.)</DD>
 </DL>
+</DL>
 ### Single vs. Multi Generation
 <DL>
 <DT>Worlds that evaluate organisms and generate scores (generational worlds)
