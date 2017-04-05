@@ -5,8 +5,8 @@ In the simplest terms, worlds evaluate organisms. Before we get into details, th
 <DT>Worlds that evaluate one organism at a time
 <DD>The world is passed one organism at a time to evaluate. Organisms do not affect each other (i.e. a rat in a maze).
 <DT>Worlds that evaluate multiple organisms concurrently
-<DD>Organisms may or may not be able to sense one another, but even if they can not, they may interact by changing world state. Generally, during a world update, each organism is updated once (in a random order). It is also possible to run concurrent worlds such that during a single brain update, an organisms brain may only partially update (in which case the world would Organism updates could managed by a scheduler which also determines when world events and possibly archiving will occur.) 
-</UL>
+<DD>Organisms may or may not be able to sense one another, but even if they can not, they may interact by changing world state. Generally, during a world update, each organism is updated once (in a random order). It is also possible to run concurrent worlds such that during a single brain update, an organisms' brain may only partially update (in which case the world would need to include something like a scheduler which manages organisms updates, determines when world events and possibly archiving will occur.) 
+</DL>
 ### Single vs. Multi Generation
 <DL>
 <DT>Worlds that evaluate organisms and generate scores (generational worlds)
@@ -20,7 +20,7 @@ In the simplest terms, worlds evaluate organisms. Before we get into details, th
 <LI>etc.
 </UL>
 These worlds are more involved as they will be responsible for managing more data and determining when to call an archivist.
-</UL>
+</DL>
 ### requiredInputs and requiredOutputs
 Worlds will deliver some number of inputs to brains, and will expect some number of outputs from brains. A world must define these values (in the constructor and/or in the requiredInputs/requiredOutputs functions, etc). When a brain is being built you can query the world to know how many inputs and outputs the brain needs.
 
@@ -50,7 +50,8 @@ Next, you need to decide if you're writing a generational world or if your world
 </UL>
 <BR><BR>
 ### Evaluate Flags
-Worlds are accessed though an Evaluate function. This function takes the following arguments.
+Worlds are accessed through an Evaluate function. This function takes the following arguments.
+<UL>
 <LI>analyse - indicates to world that it should run it's analyse code (generally this consists of code that gathers more detailed and sometimes expensive statistics)
 <LI>visualize - indicates to world that it should run it's visualize code (generally this consists of code that writes files which can be used for visualization tools, python, processing, etc.)
 <LI>debug - indicates to world that it should run it's debug code (generally this consists of code that prints additional information to the screen in order to help with debugging worlds... particularly useful with human brain)
