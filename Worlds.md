@@ -5,7 +5,7 @@ In the simplest terms, worlds evaluate organisms. Before we get into details, th
 <DT>Worlds that evaluate one organism at a time
 <DD>The world is passed one organism at a time to evaluate. Organisms do not affect each other (i.e. a rat in a maze).
 <DT>Worlds that evaluate multiple organisms concurrently
-<DD>Organisms may or may not be able to sense one another, but even if they can not, they may interact by changing world state. Generally, during a world update, each organism is updated once (in a random order). It is also possible to run concurrent worlds such that during a single brain update, an organisms' brain may only partially update (in which case the world would need to include something like a scheduler which manages organisms updates, determines when world events and possibly archiving will occur.) 
+<DD>Organisms may or may not be able to sense one another, but even if they can not, they may interact by changing world state. Generally, during a world update, each organism is updated once (in a random order). It is also possible to run concurrent worlds such that during a single brain update, an organisms' brain may only partially update (in which case the world would need to include something like a scheduler which manages organisms updates, determines when world events and possibly archiving will occur.)
 </DL>
 ### Single vs. Multi Generation
 <DL>
