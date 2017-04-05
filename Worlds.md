@@ -20,7 +20,7 @@ In the simplest terms, worlds evaluate organisms. Before we get into details, th
 <LI>etc.
 </UL>
 These worlds are more involved as they will be responsible for managing more data and determining when to call an archivist.
-</DL>
+</UL>
 ### requiredInputs and requiredOutputs
 Worlds will deliver some number of inputs to brains, and will expect some number of outputs from brains. A world must define these values (in the constructor and/or in the requiredInputs/requiredOutputs functions, etc). When a brain is being built you can query the world to know how many inputs and outputs the brain needs.
 
