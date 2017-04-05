@@ -50,7 +50,7 @@ Next, you need to decide if you're writing a generational world or if your world
 <LI>Generational World - in a generational world all that you need to need to do is make sure that a value to optimize is written into the data map of each organism. After each world evaluation, MABE will automatically create a new population and advance time (global::update).
 <LI>Worlds with internal mating - in addition to evaluating the organisms in some way, these worlds must also manage populations, offspring ( which can be created with organism::makeMutatedOffspring() ), global::update and when the archivist is called. Unlike, Generational Worlds, where MABE decides when global::update indicates that the run is done, in this type of world you control global::update, and so you will need to determine when to stop running. Once you're done, control will return to MABE, and global::update must be set, or the evolution loop will call evaluate again! This is not difficult though, as long as you are incrementing global::update, calls to archive will return a boolen value which will indicate if you are done.
 </UL>
-<BR><BR>
+<BR>
 
 ### Evaluate Flags
 Worlds are accessed through an Evaluate function. This function takes the following arguments.
