@@ -1,27 +1,29 @@
-###Before we get started...
+### Before we get started...
 MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials on line (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, edit files, and run programs before you go to the next step.
 <BR><BR>
 In order to use some functions of MABE (the build tool and graphing) you will need to install python. We suggest python 3 or later. You can find python at [www.python.org](www.python.org). When you install python, you should also install the following libraries: matplotlib, pandas, numpy and, scipy.
-###Running MABE on windows
+### Running MABE on windows
 Unfortunately the command line on windows computers works differently then mac, linux and unix. While there are comparable commands between windows and mac/linux/unix computers, they have different names. This page is written from the mac/linux/unix point of view. For the most part, the issues can be resolved by using a file browser for navigation and file copying and visual studio for compiling when working in windows. This approach is simple and intuitive, and we strongly recommend it.<BR><BR>
 The only other difference you will need to be aware of is that on windows you will run MABE from the command line with "MABE.exe" as apposed to "./MABE".
-###Download MABE
+### Download MABE
 In order to use MABE, you must first download the code from github.
 <OL>
 <LI> Go to the github page for MABE: <a href="https://github.com/ahnt/MABE/">https://github.com/ahnt/MABE</a> 
-<LI> click on the button labeled "Clone or download" on the right side of the screen.
-<LI> a drop down menu will appear, click on "Download ZIP"<BR>
-<i>this automatically downloads a compressed version of all of the MABE code.</i>
-<LI> when the download is complete, open it.
-<LI> you should see a window with one folder called "BasicMarkovBrainTemplate-master". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
+<LI> Click on the button labeled "Clone or download" on the right side of the screen.
+<LI> A drop down menu will appear-- click on "Download ZIP"<BR>
+<i>This automatically downloads a compressed version of all of the MABE code.</i>
+<LI> When the download is complete, open it.
+<LI> You should see a window with one folder called "BasicMarkovBrainTemplate-master". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
 </OL>
-###Compiling MABE
+
+
+### Compiling Mabe
 In order to run MABE, you must create an executable by compiling the code. You can choose to compile MABE on the command line or with a program.<BR>
-[click here to set up MABE from the command line.](Setup-Command-Line)<BR>
-[click here to set up MABE with Xcode.](Setup-Xcode)<BR>
-[click here to set up MABE with Visual Studio.](Setup-Visual-Studio)<BR>
+[Click here to set up MABE from the command line](Setup-Command-Line)<BR>
+[Click here to set up MABE with Xcode](Setup-Xcode)<BR>
+[Click here to set up MABE with Visual Studio](Setup-Visual-Studio)<BR>
  
-###Running MABE
+### Running MABE
 Navigate to the directory containing your MABE executable and enter the following on the command line:
 <pre>./MABE</pre>
 or, if you are on a windows computer:
@@ -75,7 +77,7 @@ update: 19   maxFitness: 45.9333
 update: 20   maxFitness: 47.4667
 </pre>
 
-###Output Files
+### Output Files
 List the contents of this directory you will see two new files (note on windows, ls = dir).
 <pre> 
 > ls
@@ -89,7 +91,7 @@ update,score,total,switches,food0,food1,food2,genomeLength,gates,DeterministicGa
 20.000000,23.120667,75.106667,37.133333,87.196667,37.526667,37.580000,10160.200000,4.880000,4.880000
 </pre>
 Close ave.csv
-###Generating Settings Files
+### Generating Settings Files
 If you run MABE with the '-s' command line option, MABE will generate settings files.
 <pre>./MABE -s</pre>
 If you look at the contents of your directory now, you will see some new settings files. Settings files end with ".cfg"<BR>
@@ -118,7 +120,7 @@ Open "settings_world.cfg" and you will see something like this:
 <etc...>
 </pre>
 The settings files contain all of the possible settings for MABE. Looking though these files is a great way to see what MABE can do.
-###Loading Settings Files
+### Loading Settings Files
 If you want MABE to use the parameters settings from files, you must use the "-f" command line option.
 <pre>
 ./MABE -f settings.cfg settings_organism.cfg settings_world.cfg
@@ -128,20 +130,20 @@ or you could run:
 ./MABE -f settings*
 </pre>
 If a parameter is defined in more than one file, the last instance of the variable will set the parameter. In this case, the order in which the files are listed would matter, and you would not be able to use "settnigs*".
-###Command Line Settings
+### Command Line Settings
 You can also set parameters on the command line using the "-p" command line option. For example, if you wanted to set the randomSeed to 102, popSize to 240 and the brainType to Wire, you could run the following:
 <pre>./MABE -p GLOBAL-randomSeed 102 GLOBAL-popSize 250 BRAIN-brainType Wire</pre>
 You can use the "-f" and "-p" options together, parameters set on the command line will overwrite parameters set in files. Additionally, you can use the "-s" option with both "-f" and "-p". The settings files generated will contain the state of parameters after all files and the command line have been read.
-###Generating More Data
+### Generating More Data
 Run the following:
 <pre>
 ./MABE -p GLOBAL-updates 100
 </pre>
-###Generating Graphs
+### Generating Graphs
 Now that we have some more data, we can visualize this in a graph.<BR>In order to make graphs you will need to have python and matplotlib (a graphing package for python) installed.
 You can find guides online to help install both of these. It is advisable to install the latest version of python (version 3.0 or later as opposed to 2). Once you have python and matplotlib, try running: 
 <pre>../BasicMarkovBrainTemplate-master/PythonTools/MGraph.py</pre>
 After a few seconds, you should see a couple of plots pop open showing your data.<BR>
 [For more about graphing click here](Python-Tools)
-###Go Forth! Do Science!
+### Go Forth! Do Science!
 That's it, you are up and running. Do let us know what awesome things you do with MABE! Please contact us if you need any help or find any errors!
