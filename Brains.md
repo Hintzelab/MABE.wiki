@@ -24,6 +24,8 @@ It is worth noting at this point that some worlds may be written in such a way t
 <DD>A special purposed brain designed to be used with IPD World.
 <DT><a href="Brain-GeneticPrograming"> Genetic Programing Brain</a>
 <DD>A Direct encoded (no genome) brain which defines a tree based formula for each output.
+<DT><a href="Brain-LSTM"> Long Short-Term Memory Brain</a>
+<DD>An implimentation of the LSTM algorithm.
 </DL>
 
 ### Using Brains
