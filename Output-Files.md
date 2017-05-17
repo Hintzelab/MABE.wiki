@@ -13,7 +13,8 @@ MABE generates csv formatted output files
 <DT>snapshotData and snapshotGenome files
 <DD>these files are produced if you have switched on writeSnapshotDataFiles and/or writeSnapshotGenomeFiles in the default archivist. These files contain data and/or genomes for all organisms in the population.
 </pre>
-</DL>
+</DL> 
+
 ### Line of Decent vs. Snapshot and Snapshot with Delay files
 the Line of Decent with Aggressive Pruning (LODwAP) Archivist produces file with this format:
 <pre> data.csv   genome.csv</pre>
