@@ -1,7 +1,10 @@
+# THIS PAGE IS OUT OF DATE, until it is updated you can see MGraph.py options by running 'python MGraph.py -h'
+
+
 In order to make graphs you will need to have python and matplotlib (a graphing package for python) installed. You can find guides online to help install both of these. It is advisable to install the latest version of python (version 3.0 or later as apposed to 2).
 
 
-###MGraph.py
+### MGraph.py
 MGraph.py is a graphing program that makes graphs from csv files...<BR>
 While this program will not generate all of the possible graphs that you might need, it provides a way for you to visualize your data with minimal effort.
 If you run MGraph.py in a directory where you have run MABE, graphs will automatically be generated from the ave.csv and dominant.csv files. These graphs are generated for every column in ave.csv, in addition, the same columns from dominant.csv are also graphed.
@@ -11,12 +14,12 @@ After a few seconds, you should see images like these...
 
 [[images/PYTHON/MABE_Graph_Dom.png]]
 To quit, either close these images or press \<ctrl-c\> on the command line and then scroll over one of the images.
-###mkGraphsFromDefaultRun.py Custom Graphs
+### mkGraphsFromDefaultRun.py Custom Graphs
 MGraph.py can also render custom graphs.
 For example to create a graph with food1, food2, score and switches graphed against updates:
 <pre>python PythonTools/MGraph.py -files ave -data food1_AVE food2_AVE score_AVE switches_AVE -combineData -pltStyle randomLine"</pre>
 [[images/PYTHON/MABE_CustomGraph.png]]
-###MGraph.py -h option
+### MGraph.py -h option
 run mkGraphsFromDefaultRun.py with the "-h" option to see all of the options
 <pre>python PythonTools/MGraph.py -h
 usage: MGraph.py [-h] [-path PATH] [-conditions CONDITION [CONDITION ...]]
