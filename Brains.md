@@ -29,6 +29,7 @@ If you are writing a world, you will need to be familiar with a few brain functi
 <LI>readOutput(address) - get the output value indexed by address.
 <LI>update() - run the brains process.
 </UL>
+
 ### Programming Brains
 If you wish to write your own brain, you will need to be aware of a few more details.
 <UL>
