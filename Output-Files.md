@@ -30,5 +30,5 @@ the number in the name of each of these files tells you the update that the data
 ### Other Files
 Various parts of MABE output their own files. These are managed by their related part. Here are some examples:
 <UL>
-<LI>[Wire Brains](Brain-Wire) can record the state of a wire brain which displays how current flows thought the brain
-<LI>[BerryWorld](World-Berry) can record the state of the world which can help define the strategy organisms are using.
+<LI><a href="Brain-Wire">Wire Brains<a> can record the state of a wire brain which displays how current flows thought the brain
+<LI><a href="World-Berry">Berry World<a> can record the state of the world which can help define the strategy organisms are using.
