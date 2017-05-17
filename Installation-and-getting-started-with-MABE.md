@@ -81,7 +81,7 @@ update: 20   maxFitness: 47.4667
 List the contents of this directory you will see two new files (note on windows, ls = dir).
 <pre> 
 > ls
-ave.csv  dominant.csv  MABE
+ave.csv  max.csv  MABE
 </pre>
 Open ave.csv in your editor of choice. You will see that the first line lists column names and the following lines list values.
 <pre>
@@ -96,8 +96,8 @@ If you run MABE with the '-s' command line option, MABE will generate settings f
 <pre>./MABE -s</pre>
 If you look at the contents of your directory now, you will see some new settings files. Settings files end with ".cfg"<BR>
 <pre>>ls<BR>
-ave.csv       MABE          settings_organism.cfg
-dominant.csv  settings.cfg  settings_world.cfg
+ave.csv  MABE  settings_organism.cfg
+max.csv  settings.cfg  settings_world.cfg
 </pre>
 Open "settings_world.cfg" and you will see something like this:
 <pre>
@@ -115,11 +115,10 @@ Open "settings_world.cfg" and you will see something like this:
 % ARCHIVIST_DEFAULT
   aveFileColumns = []                      # (string) data to be saved into average file (must be values that can generate an average). If empty, MABE will try to figure it out
   aveFileName = ave.csv                    # (string) name of average file (saves population averages)
-  dominantFileName = dominant.csv          # (string) name of dominant file (saves data on dominant organism)
-  dominantFileShowAllLists = 1             # (bool) lists named 'all'* in data map will be averaged and added to file. if true, raw 'all'* lists will also be added to the file
+  maxFileName = max.csv                    # (string) name of max file (saves data on organism with max "score" as determined by Optimizer)
 <etc...>
 </pre>
-The settings files contain all of the possible settings for MABE. Looking though these files is a great way to see what MABE can do.
+The settings files contain all of the possible settings for MABE. Looking through these files is a great way to see what MABE can do.
 ### Loading Settings Files
 If you want MABE to use the parameters settings from files, you must use the "-f" command line option.
 <pre>
@@ -129,11 +128,11 @@ or you could run:
 <pre>
 ./MABE -f settings*
 </pre>
-If a parameter is defined in more than one file, the last instance of the variable will set the parameter. In this case, the order in which the files are listed would matter, and you would not be able to use "settnigs*".
+If a parameter is defined in more than one file, the last instance of the variable will set the parameter. In this case, the order in which the files are listed would matter, and you would not be able to use "settings*".
 ### Command Line Settings
 You can also set parameters on the command line using the "-p" command line option. For example, if you wanted to set the randomSeed to 102, popSize to 240 and the brainType to Wire, you could run the following:
 <pre>./MABE -p GLOBAL-randomSeed 102 GLOBAL-popSize 250 BRAIN-brainType Wire</pre>
-You can use the "-f" and "-p" options together, parameters set on the command line will overwrite parameters set in files. Additionally, you can use the "-s" option with both "-f" and "-p". The settings files generated will contain the state of parameters after all files and the command line have been read.
+You can use the "-f" and "-p" options together, parameters set on the command line will overwrite parameters set in files. Additionally, you can use the "-s" option with both "-f" and "-p". The settings files generated will contain the state of parameters after all files and the command line details have been read.
 ### Generating More Data
 Run the following:
 <pre>
@@ -144,6 +143,6 @@ Now that we have some more data, we can visualize this in a graph.<BR>In order t
 You can find guides online to help install both of these. It is advisable to install the latest version of python (version 3.0 or later as opposed to 2). Once you have python and matplotlib, try running: 
 <pre>../BasicMarkovBrainTemplate-master/PythonTools/MGraph.py</pre>
 After a few seconds, you should see a couple of plots pop open showing your data.<BR>
-[For more about graphing click here](Python-Tools)
+[For more about graphing click here](MGraph)
 ### Go Forth! Do Science!
 That's it, you are up and running. Do let us know what awesome things you do with MABE! Please contact us if you need any help or find any errors!
