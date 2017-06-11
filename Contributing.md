@@ -57,7 +57,7 @@
                     ## go to https://github.com/Hintzelab/MABE and create a new pull request, but change the comparing branch to ‘development’
 
     ## Odds and ends
-        ## Preserver history: When github merge branches, it uses the following command, which you should too if you perform a CLI merge
+        ## Preserve history: When github merge branches, it uses the following command, which you should too if you perform a CLI merge
             git merge --no-ff otherBranchName
 
         ## If you are in the middle of changes (uncommitted changes) but must switch to a different branch to address a different issue, you can stash your changes temporarily:
