@@ -1,7 +1,7 @@
 [home](home)<BR>
 [welcome](welcome)<BR>
 [license](license)<BR>
-[developers](Contributing)<BR>
+[developer contributions](Contributing)<BR>
 <BR>
 [Installation and quick start](Installation-and-getting-started-with-MABE)<BR>
 &nbsp;&nbsp;[Setting up from cmd line](Setup-Command-Line)<BR>
