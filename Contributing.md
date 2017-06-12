@@ -12,8 +12,8 @@
 
         ## get public MABE repo on to local machine
             ## Option A) as a public contributor
-            git remote add public https://github.com/Hintzelab/MABE.git
-            git fetch public
+                git remote add public https://github.com/Hintzelab/MABE.git
+                git fetch public
 
             ## Option B) as a core developer in Hintzelab
                 git remote add public git@github.com:Hintzelab/MABE.git
