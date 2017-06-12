@@ -11,13 +11,13 @@
             git config user.email an@email.address
 
         ## get public MABE repo on to local machine
-            ## as a public contributor
+            ## Option A) as a public contributor
             git remote add public https://github.com/Hintzelab/MABE.git
             git fetch public
 
-        ## as a core developer in Hintzelab
-            git remote add public git@github.com:Hintzelab/MABE.git
-            git fetch public
+            ## Option B) as a core developer in Hintzelab
+                git remote add public git@github.com:Hintzelab/MABE.git
+                git fetch public
 
         ## get personal MABE or personal fork on to local machine (this can be an empty repo made on github)
             git remote add personal git@github.com:YOUR_USERNAME/MABE.git
@@ -48,11 +48,11 @@
                 ## repeat the above steps until there are no new changes
 
             ## Pushing your branch
-                ## as pubic contributor
+                ## Option A) as pubic contributor
                     git push personal world-blockCooperation ## back up on personal repo if desired at any time
                     ## got to your github MABE fork and create a new pull request, but change the comparing branch to ‘development’
 
-                ## as a core developer
+                ## Option B) as a core developer
                     git push public world-blockCooperation
                     ## go to https://github.com/Hintzelab/MABE and create a new pull request, but change the comparing branch to ‘development’
 
