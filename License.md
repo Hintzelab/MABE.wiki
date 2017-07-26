@@ -1,11 +1,11 @@
 ## Plain English Summary:
-This is a non commercial academic license which grants you the right to use, extend, and/or modify MABE for academic (and personal) projects, as long as you provide the proper attribution if/when you publish or share MABE. You may not use MABE commercially without first obtaining permission from Michigan State University. If you are interested in a commercial license, please contact MSU Technologies (msut@msu.edu).
+This is a non-commercial academic license which grants you the right to use, extend, and/or modify MABE for academic (and personal) projects, as long as you provide the proper attribution if/when you publish or share MABE. You may not use MABE commercially without first obtaining permission from Michigan State University. If you are interested in a commercial license, please contact MSU Technologies (msut@msu.edu).
 
 We are very interested in helping you succeed with your work, as well as we are always seeking collaborators, and we want to facilitate collaboration and code usage. So please contact us for help, collaborations, and if you publish code, we want to talk with you about code integration, so that others can benefit from your work as well.
 
 Downloading this code means you agree to the terms and conditions of the attached license. It is critical that you understand what this license means and how it may impact your research plans. Please contact your technology transfer office or your office of the general counsel for review of the terms prior to downloading. Once you download this code, you and your institution have agreed to be bound by the terms of the license.
 
-MSU, Arend Hintze, Clifford Bohm, and Chris Adami are not liable for anything involving the code that you download.
+MSU, Arend Hintze, Clifford Bohm, and Chris Adami are not liable for anything involving the code that you download. (So if you evolve [Skynet](https://en.wikipedia.org/wiki/Skynet_(Terminator)), that's on you!)
 
 ## MICHIGAN STATE UNIVERSITY ACADEMIC SOFTWARE USE AGREEMENT
 The Parties to this Agreement are: Michigan State University, 325 East Grand River, Suite 350, East Lansing, Michigan 48823 (hereinafter referred to as "MSU") and the recipient of the Software (as defined below) (hereinafter referred to as “LICENSEE”) and is effective as of the date the Software in whole or part, is downloaded (“Effective Date”).
