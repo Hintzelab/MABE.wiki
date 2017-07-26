@@ -1,9 +1,10 @@
 ### Before we get started...
 MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials on line (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, edit files, and run programs before you go to the next step.
 <BR><BR>
-In order to use some functions of MABE (the build tool and graphing) you will need to install python. We suggest python 3 or later. You can find python at [www.python.org](www.python.org). When you install python, you should also install the following libraries: matplotlib, pandas, numpy and, scipy.
+In order to use some functions of MABE (the build tool and graphing), you will need to install python. We suggest Python 3 or later. You can find Python at [www.python.org](www.python.org). When you install Python, you should also install the following libraries: matplotlib, pandas, numpy and, scipy.
 ### Running MABE on windows
-Unfortunately the command line on windows computers works differently then mac, linux and unix. While there are comparable commands between windows and mac/linux/unix computers, they have different names. This page is written from the mac/linux/unix point of view. For the most part, the issues can be resolved by using a file browser for navigation and file copying and visual studio for compiling when working in windows. This approach is simple and intuitive, and we strongly recommend it.<BR><BR>
+Unfortunately, the command line on windows computers works differently than Mac, Linux, and UNIX. While there are comparable commands between windows and Mac/Linux/UNIX computers, they have different names. This page is written from the Mac/Linux/Unix point of view. For the most part, the issues can be resolved by using a file browser for navigation and file copying and visual studio for compiling when working in windows. This approach is simple and intuitive, and we strongly recommend it.<BR><BR>
+You can also install a terminal with UNIX style commands on a PC. GitBash (which can be installed when you install Git) is pretty good.<BR><BR>
 The only other difference you will need to be aware of is that on windows you will run MABE from the command line with "MABE.exe" as apposed to "./MABE".
 ### Download MABE
 In order to use MABE, you must first download the code from github.
