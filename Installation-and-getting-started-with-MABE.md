@@ -9,7 +9,7 @@ The only other difference you will need to be aware of is that on windows you wi
 ### Download MABE
 In order to use MABE, you must first download the code from github.
 <OL>
-<LI> Go to the github page for MABE: <a href="https://github.com/ahnt/MABE/">https://github.com/ahnt/MABE</a> 
+<LI> Go to the GitHub page for MABE: <a href="https://github.com/Hintzelab/MABE/">https://github.com/Hintzelab/MABE</a> 
 <LI> Click on the button labeled "Clone or download" on the right side of the screen.
 <LI> A drop down menu will appear-- click on "Download ZIP"<BR>
 <i>This automatically downloads a compressed version of all of the MABE code.</i>
