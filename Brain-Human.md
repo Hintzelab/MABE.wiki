@@ -1,6 +1,6 @@
 When the update() method is called, the program waits for a response from a user. In essence the user sees the inputs that a brain sees and provides the outputs.
 
-###raw input vs. Action Map
+### raw input vs. Action Map
 
 <DL>
 <DT>raw input
