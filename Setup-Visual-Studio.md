@@ -1,4 +1,4 @@
-##### If you have not already downloaded MABE, click [here.](Installation-and-getting-started-with-MABE#download-mabe)
+#### If you have not already downloaded MABE, click [here.](Installation-and-getting-started-with-MABE#download-mabe)
 <BR><BR>
 Once you have the MABE code on your computer:
 <OL>
