@@ -24,3 +24,5 @@ cd learningMABE
 cp ../BasicMarkovBrainTemplate-master/MABE .
 </pre>
 Note, if you are on a windows computer, these commands will be different and you are probably better off using a file browser (because, you know, windows).
+
+Now that you have MABE installed, you can head back to the [quick start guide)[Installation-and-getting-started-with-MABE#running-mabe]
