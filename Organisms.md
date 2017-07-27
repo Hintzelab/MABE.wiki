@@ -1,6 +1,6 @@
 An organism is a container for a [genome](Genomes) and a [brain](Brains) along with methods to produce offspring and track lineage.
 
-###Organism Variables:
+### Organism Variables:
 <UL>
 <LI>ID - a unique identifier
 <LI>dataMap - a <a href="DataMap">DataMap</a> used to store data for output
@@ -9,7 +9,7 @@ An organism is a container for a [genome](Genomes) and a [brain](Brains) along w
 <LI>ancestors - list of the IDs of organisms in the last intervals data files who are ancestors of this organism
 <LI>parents - a list of pointers to this organism's parent(s)
 </UL>
-###Organism interface
+### Organism interface
 <DL>
 <DT><pre>shared_ptr&lt;Organism> makeMutatedOffspringFrom(shared_ptr&lt;Organism> parent)</pre>
 <DD>creates an new organism by copying the parents genome and then applying mutations.
