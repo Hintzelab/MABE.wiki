@@ -1,6 +1,5 @@
-### Wire Brains<BR>
 [[images/BRAINS/MABE_BRAIN_WIRE.png]]
-
+### Wire Brains<BR>
 Wire Brains are cellular automatons that approximate electrical current flowing through wires. Inputs are delivered to the wire brain by setting 'input' cells to a charged state. Some number of brain updates are run during which the charge radiates through the brain. Output cells are observed and determine the brain's output.
 The figure above shows a 2 dimensional (flat) wire brain with 2 inputs, 2 outputs, and 1 hidden node. Wire Brains are usually 3 dimensional (cubes or rectangles) which allows for more processing power and allows for more room for inputs, outputs, and hidden node connects.
 ### Building Wire Brains
@@ -25,7 +24,7 @@ There are 3 ways to build a wire brain
 <DD>Wire brains can be setup to allow negative charges. In this case, inputs can deliver positive or negative change. To determine if a cell becomes changed, the charge of the neighbors is summed.
 <DT>longer decay
 <DD>take 2 or more brain updates to decay
-
+</DL>
 ### Wire Brain Parameters
 see settings file.
 
