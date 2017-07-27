@@ -11,7 +11,7 @@ Archivists collect, maintain, record and retrieve data. Different types of Archi
 </DL>
 
 <H3>when does the Archivist record data?</H3>
-Archivists use [sequences](sequence) (e.g. dataSequence, genomeSequence) to determine how often data is recorded. If an interval was set to :10 then data would be recorded every 10 updates (0,10,20,...).
+Archivists use <a href="sequence">sequences</a> (e.g. dataSequence, genomeSequence) to determine how often data is recorded. If an interval was set to :10 then data would be recorded every 10 updates (0,10,20,...).
 Some Archivists delay output until some condition is reached. In these archivists, intervals still determine the number of samples to be recorded and when in "update time" these samples will be recorded but may delay the actual time when the data is saved.
 <H3>selecting an Archivist</H3>
 Archivists are selected in the settings files.<BR><BR>
