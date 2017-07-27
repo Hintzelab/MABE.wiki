@@ -1,4 +1,4 @@
-###Neuron Gate
+### Neuron Gate
 [[images/BRAINS/NEURON_GATE.png]]
 
 <table style="width:100%">
@@ -57,8 +57,8 @@ Possible DChB actions:
 <LI>CCh = CCh - Ch
 <LI>CCh = CCh / 2
 </UL>
-###wiring Threshold and/or Delivery Charge to nodes
+### wiring Threshold and/or Delivery Charge to nodes
 As indicated by the dashed arrows, the user may forgo setting Threshold and or Delivery Charge ranges, and opt instead to let these values be determined directly from nodes. This allows for plasticity as the function of the neuron can change during an organisms lifetime.
 
-###Threshold Type
+### Threshold Type
 By default neurons will fire only when Current Charge is  more extreme than Threshold (i.e. if Threshold is positive, Current Charge must be greater, if Threshold is negative, Current Charge must be less). If a user wishes they may also allow for neurons which fire when Threshold is more extreme then Current Charge. In another words, neurons that will fire unless a signal inhibits them.
