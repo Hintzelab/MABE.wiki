@@ -26,6 +26,7 @@ Once you have the MABE code on your computer:
 ./MABE.exe
 </pre>
 </OL>
-You can now return to the [Installation and getting started Quick start guide](Installation-and-getting-started-with-MABE#running-mabe)
+<BR><BR>
+Now that you have MABE installed, you can head back to the [quick start guide](Installation-and-getting-started-with-MABE#running-mabe)
 
-<b>since you are windows, where the quick start guide tells you to use ./MABE to run MABE, you will use ./MABE.exe</b>
+<b>Remember that since you are on windows, where the quick start guide tells you to use ./MABE to run MABE, you will use ./MABE.exe</b>
