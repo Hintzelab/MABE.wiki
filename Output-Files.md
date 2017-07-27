@@ -12,7 +12,6 @@ MABE generates csv formatted output files
 <DD>genome files contain the genomes for either all organisms a population, or some subset (depending on the <a href="Archivists">archivist<a> and settings being used).
 <DT>snapshotData and snapshotGenome files
 <DD>these files are produced if you have switched on writeSnapshotDataFiles and/or writeSnapshotGenomeFiles in the default archivist. These files contain data and/or genomes for all organisms in the population.
-</pre>
 </DL> 
 
 ### Line of Decent vs. Snapshot and Snapshot with Delay files
