@@ -42,7 +42,7 @@ If you are writing a world, you will need to be familiar with a few brain functi
 ### Programming Brains
 If you wish to write your own brain, you will need to be aware of a few more details.
 <UL>
-<LI>Brain Construction - brain constructors are generally used to a) localize parameters, b) set up elements of brains (allocated space for memory, defining internal logic or wiring) and, c) set <a href="Archivists-aveFileColumns"> aveFileColumns</a>
+<LI>Brain Construction - brain constructors are generally used to a) localize parameters, b) set up elements of brains (allocated space for memory, defining internal logic or wiring) and, c) set <a href="Archivists-popFileColumns"> popFileColumns</a>
 <LI>description() - this is a function which returns a human readable description of a brain.
 <LI>getStats() - is called when an organism is constructed to collect information about this brain which is integrated into the organism DataMap.
 <LI>makeBrainFromGenome() - returns a (shared pointer to a) brain built from a given genome
