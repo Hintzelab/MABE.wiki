@@ -5,7 +5,7 @@ The sequence function generates lists of numbers.
   <dt>x-y</dt>
   <dd>sequence will contain x to y. (e.g. seq("4-7") = 4,5,6,7</dd>
   <dt>x-y:z</dt>
-  <dd>sequence will contain x to y on z. (e.g. seq("4-60:5") = 4,14,24,34,44,55</dd>
+  <dd>sequence will contain x to y on z. (e.g. seq("4-60:5") = 4,14,24,34,44,54</dd>
   <dt>:z</dt>
   <dd>sequence will contain 0 to updates on z. (e.g. seq(":10") = 0,10,20,30,40,50,60,...</dd>
   <dt>x:z</dt>
