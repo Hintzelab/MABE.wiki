@@ -13,7 +13,7 @@ Genomes all provide methods to produce mutated copies from single or multiple pa
 <DT><a href="Genome-Multi">Multi-Genome</a>
 <DD>a genome with one or more non-circular chromosomes which can be multi ploidy
 </DL>
-<H3>[Genome Handlers](Genome-Handlers)</H3>
+<H3>Genome Handlers</H3>
 [Genome Handlers](Genome-Handlers) are created by genomes upon request. A genome may have multiple genome handlers at the same time. Genome Handlers are used to interact with the Genome which created them (reading, writing, etc). In addtion to allowing random access to genomes, genome handlers standardize the interface between genomes and the rest of the code.
 <H3>Mutations</H3>
 Different types of genomes allow different methods of mutation. Provided here is a summary of common mutation methods. Different genome types may provide different mutation options.
