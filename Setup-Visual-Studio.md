@@ -1,7 +1,6 @@
-First you need to download MABE.<BR>
-If you have not already done so, click [here.](Installation-and-getting-started-with-MABE#download-mabe)
+If you have not already downloaded MABE, click [here.](Installation-and-getting-started-with-MABE#download-mabe)
 <BR><BR>
-Once you have the code on your computer:
+Once you have the MABE code on your computer:
 <OL>
 <LI> open Visual Studio (you will need a version with supports c++11 i.e. Visual Studio 15 Community).
 <LI> in the "File" menu, click on "New" and then "Project from Existing Code ..."
@@ -18,7 +17,7 @@ Once you have the code on your computer:
 <LI> select "Build Solution"
 <LI> ... this should generate "x64/Release/MABE.exe", the executable file
 </OL>
-###Copy MABE to a more useful location
+### Copy the MABE executable to a more useful location
 <OL>
 <LI> make a new folder where you would like to run MABE (this is where MABE will write files by default)
 <LI> copy MABE.exe from x64/Release to your new folder.
