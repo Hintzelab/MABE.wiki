@@ -1,9 +1,9 @@
 Genome handlers provide a standardized method to interact with different types of genomes.
 
-###What is a Genome Handler?
+### What is a Genome Handler?
 A genome handler can be though of as a read head on a tape recorder. A genome handler points to a site in a genome. If you ask a genome handler to write data, it will write to that location and advance to the next site. The same is true if you ask the genome handler to read a value.
 
-###Genome Handler state
+### Genome Handler state
 In addition to pointing to a site in a genome, a genome handler has 3 additional properties which make up the genome handlers state.
 <UL>
 <LI>read direction - the genome handler can be set to read forward or backwards. The read direction can be changed by calling setReadDirection().
@@ -11,7 +11,7 @@ In addition to pointing to a site in a genome, a genome handler has 3 additional
 <LI>EOC - End of Choromosome. If the genome handler passes the end of a chromosome, the EOC flag will be set to true. (Note that what exactly a chromosome is, is defined by a genome).
 </UL>
 
-###Genome Handler Interface
+### Genome Handler Interface
 <pre>void resetEOG()</pre>
 reset End of Genome flag.
 <pre>void resetEOC()</pre>
