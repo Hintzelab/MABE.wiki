@@ -84,9 +84,9 @@ The SSwD Archivist provides pruned ancestry, which can be used to generate prune
 <H3>Which Archivist should you use?!</H3>
 <DL>
 <DT>Default
-<DD>If you are only interested in basic information.
+<DD>If you are only interested in basic information and/or if you want snapshots with all data.
 <DT>LODwAP
-<DD>If you are only interested in the "best" evolved organism and their ancestors
+<DD>If you are only interested in the "best" evolved organism and their ancestors and reproduction is asexual
 <DT>SSwD
 <DD>If you are interested in being able to analyse phylogeny and/or diversity, and want a good general idea about what's happening, but don't want to deal with absolutely all of the data!
 </DL>
