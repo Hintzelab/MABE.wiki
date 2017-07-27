@@ -4,7 +4,7 @@ If you have not already done so, click [here.](Installation-and-getting-started-
 Once you have the code on your computer:
 <OL>
 <LI> open Visual Studio (you will need a version with supports c++11 i.e. Visual Studio 15 Community).
-<LI> in the "File" menu, click on "New" and then "Project from Existing Code"
+<LI> in the "File" menu, click on "New" and then "Project from Existing Code ..."
 <LI> make sure that the project type is set to Visual C++
 <LI> click next
 <LI> set "Project file location" to the local copy of MABE
@@ -26,7 +26,6 @@ Once you have the code on your computer:
 <pre>
 ./MABE.exe
 </pre>
-<LI> MABE should run and exit after 20 updates. 
 </OL>
 You can now return to the [Installation and getting started Quick start guide](Installation-and-getting-started-with-MABE#running-mabe)
 
