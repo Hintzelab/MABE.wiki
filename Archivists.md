@@ -20,14 +20,14 @@ Archivists are selected in the settings files.<BR><BR>
   outputMethod = Default                   # (string) output method, [Default, LODwAP (Line of Decent with Aggressive Pruning), SSwD (SnapShot with Delay)]
 </pre>
 <H3>default Archivist</H3>
-The default Archivist records <b>ave.csv</b> and <b>dominant.csv</b>. 
+The default Archivist records <b>pop.csv</b> and <b>max.csv</b>. 
 <BR><BR>
 The default Archivist can also be setup to save <b>snapshotData</b> and <b>snapshotGenome</b> files. A snapshot stores data for the entire population as it exists at a given interval. snapshotData files also contain linage data which can be used to graph phylogenies. 
 <pre>
 % ARCHIVIST_DEFAULT
   aveFileColumns = []                      # (string) data to be saved into average file (must be values that can generate an average). If empty, MABE will try to figure it out
-  aveFileName = ave.csv                    # (string) name of average file (saves population averages)
-  dominantFileName = dominant.csv          # (string) name of dominant file (saves data on dominant organism)
+  aveFileName = pop.csv                    # (string) name of pop file (saves population averages)
+  dominantFileName = max.csv          # (string) name of max file (saves data on dominant organism)
   dominantFileShowAllLists = 1             # (bool) lists named 'all'* in data map will be averaged and added to file. if true, raw 'all'* lists will also be added to the file
   realtimeFilesInterval = 10               # (int) How often to write to realtime data files
   snapshotDataFilePrefix = snapshotData    # (string) prefix for name of snapshot genome file (stores genomes)
@@ -40,7 +40,7 @@ The default Archivist can also be setup to save <b>snapshotData</b> and <b>snaps
   writeSnapshotGenomeFiles = 0             # (bool) if true, snapshot genome files will be written (with all genomes for entire population)
 </pre>
 <H3>other Archivist Types</H3>
-Both "Line of Decent with Aggressive Pruning" (LODwAP) and "Snapshot with Delay" (SSwD) Archivists extend the Default Archivist, so even if you are using one of these archivists, you can still generate ave, dominant, snapshotData and snapshotGenome files.
+Both "Line of Decent with Aggressive Pruning" (LODwAP) and "Snapshot with Delay" (SSwD) Archivists extend the Default Archivist, so even if you are using one of these archivists, you can still generate pop, max, snapshotData and snapshotGenome files.
 <hr>
 <DL>
 <DT>Line Of Descent with Aggressive Pruning (LODwAP)
