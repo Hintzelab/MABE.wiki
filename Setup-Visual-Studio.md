@@ -25,6 +25,7 @@
 </pre>
 </OL>
 <BR><BR>
+<br style="clear:left;"/>
 Now that you have MABE installed, you can head back to the [quick start guide](Installation-and-getting-started-with-MABE#running-mabe)
 <BR><BR>
 <b>Remember that since you are on windows, where the quick start guide tells you to use ./MABE to run MABE, you will use ./MABE.exe</b>
