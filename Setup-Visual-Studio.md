@@ -1,5 +1,4 @@
 #### If you have not already downloaded MABE, click [here.](Installation-and-getting-started-with-MABE#download-mabe)
-Once you have the MABE code on your computer:
 <OL>
 <LI> open Visual Studio (you will need a version with supports c++11 i.e. Visual Studio 15 Community).
 <LI> in the "File" menu, click on "New" and then "Project from Existing Code"
