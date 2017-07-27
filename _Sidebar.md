@@ -24,9 +24,11 @@ Using MABE<BR>
 &nbsp;&nbsp;[Wire Brain](Brain-Wire)<BR>
 &nbsp;&nbsp;[Human Brain](Brain-Human)<BR>
 &nbsp;&nbsp;[ConstantValues Brain](Brain-ConstantValues)<BR>
+&nbsp;&nbsp;[CGP(cartesian genetic programming) Brain](Brain-CGP)<BR>
+&nbsp;&nbsp;[Genetic Programing Brain](Brain-GeneticPrograming)<BR>
+&nbsp;&nbsp;[IPD (Iterated Prisoner's Dilemma) Brain](Brain-IPD)<BR>
 <BR>
 &nbsp;&nbsp;[Artificial Neural Networks](Brain-ANN)<BR>
-&nbsp;&nbsp;[Genetic Programming](Brain-GP)<BR>
 <BR>
 [Genomes](Genomes)<BR>
 &nbsp;&nbsp;[Circular Genome](Genome-Circular)<BR>
