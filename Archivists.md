@@ -7,7 +7,7 @@ Archivists collect, maintain, record and retrieve data. Different types of Archi
 <DT>DataMap
 <DD>Archivists save data sorted in organisms <a href="DataMap">DataMap</a>. Any data added to a DataMap will by default be recorded.
 <DT>non-DataMap
-<DD>Archivists have special rules for recording other types of objects. These will are automatically configured by the particular objects in question(i.e. <a href="Genomes">genomes</a> have their own output rules which are defined by the type of genome you are using).
+<DD>Archivists have special rules for recording other types of objects. These are automatically configured by the particular objects in question(i.e. <a href="Genomes">genomes</a> have their own output rules which are defined by the type of genome you are using).
 </DL>
 
 <H3>when does the Archivist record data?</H3>
