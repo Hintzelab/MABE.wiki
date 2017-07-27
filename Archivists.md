@@ -11,7 +11,7 @@ Archivists collect, maintain, record and retrieve data. Different types of Archi
 </DL>
 
 <H3>when does the Archivist record data?</H3>
-Archivists use intervals (e.g. data interval, genome interval) to determine how often data is recorded. If an interval was set to 10 then data would be recorded every 10 updates (0,10,20,...).
+Archivists use [sequences](sequence) (e.g. dataSequence, genomeSequence) to determine how often data is recorded. If an interval was set to :10 then data would be recorded every 10 updates (0,10,20,...).
 Some Archivists delay output until some condition is reached. In these archivists, intervals still determine the number of samples to be recorded and when in "update time" these samples will be recorded but may delay the actual time when the data is saved.
 <H3>selecting an Archivist</H3>
 Archivists are selected in the settings files.<BR><BR>
@@ -25,62 +25,78 @@ The default Archivist records <b>pop.csv</b> and <b>max.csv</b>.
 The default Archivist can also be setup to save <b>snapshotData</b> and <b>snapshotGenome</b> files. A snapshot stores data for the entire population as it exists at a given interval. snapshotData files also contain linage data which can be used to graph phylogenies. 
 <pre>
 % ARCHIVIST_DEFAULT
-  aveFileColumns = []                      # (string) data to be saved into average file (must be values that can generate an average). If empty, MABE will try to figure it out
-  aveFileName = pop.csv                    # (string) name of pop file (saves population averages)
-  dominantFileName = max.csv          # (string) name of max file (saves data on dominant organism)
-  dominantFileShowAllLists = 1             # (bool) lists named 'all'* in data map will be averaged and added to file. if true, raw 'all'* lists will also be added to the file
-  realtimeFilesInterval = 10               # (int) How often to write to realtime data files
-  snapshotDataFilePrefix = snapshotData    # (string) prefix for name of snapshot genome file (stores genomes)
-  snapshotDataInterval = 100               # (int) How often to save a snapshot data file
-  snapshotGenomeFilePrefix = snapshotGenome # (string) prefix for name of snapshot data file (stores everything but genomes)
-  snapshotGenomeInterval = 1000            # (int) How often to save a snapshot genome file
-  writeAveFile = 1                         # (bool) Save data to average file?
-  writeDominantFile = 1                    # (bool) Save data to dominant file?
-  writeSnapshotDataFiles = 0               # (bool) if true, snapshot data files will be written (with all non genome data for entire population)
-  writeSnapshotGenomeFiles = 0             # (bool) if true, snapshot genome files will be written (with all genomes for entire population)
+  maxFileName = max.csv                      # (string) name of max file (saves data on organism with max "score" as determined by Optimizer)
+  popFileColumns = []                        # (string) data to be saved into average file (must be values that can generate an average). If empty, MABE will try to figure it out
+  popFileName = pop.csv                      # (string) name of population data file (saves population averages)
+  realtimeSequence = :10                     # (string) How often to write to realtime data files. (format: x = single value, x-y = x to y, x-y:z = x to y on x, :z = from 0 to
+                                             #    updates on z, x:z = from x to 'updates' on z) e.g. '1-100:10, 200, 300:100'
+  snapshotDataFilePrefix = snapshotData      # (string) prefix for name of snapshot data file
+  snapshotDataSequence = :100                # (string) How often to save a realtime snapshot data file. (format: x = single value, x-y = x to y, x-y:z = x to y on x, :z = from 0
+                                             #    to updates on z, x:z = from x to 'updates' on z) e.g. '1-100:10, 200, 300:100'
+  snapshotOrganismFilePrefix = snapshotOrganisms # (string) prefix for name of snapshot organism file
+  snapshotOrganismSequence = :1000           # (string) How often to save a realtime snapshot genome file. (format: x = single value, x-y = x to y, x-y:z = x to y on x, :z = from
+                                             #    0 to updates on z, x:z = from x to 'updates' on z) e.g. '1-100:10, 200, 300:100'
+  writeMaxFile = 1                           # (bool) Save data to Max file?
+  writePopFile = 1                           # (bool) Save data to average file?
+  writeSnapshotDataFiles = 0                 # (bool) if true, snapshot data files will be written (with all non genome data for entire population)
+  writeSnapshotOrganismsFiles = 0            # (bool) if true, snapshot organism files will be written (with all organisms for entire population)
 </pre>
 <H3>other Archivist Types</H3>
 Both "Line of Decent with Aggressive Pruning" (LODwAP) and "Snapshot with Delay" (SSwD) Archivists extend the Default Archivist, so even if you are using one of these archivists, you can still generate pop, max, snapshotData and snapshotGenome files.
 <hr>
 <DL>
 <DT>Line Of Descent with Aggressive Pruning (LODwAP)
-<DD>Line of descent defines the kinship relation between an individual and the individual's progenitors. Given an organism, the line of descent is the list containing that organisms parent and their parents parent, and their parents parents parent... etc. To save on memory, LODwAP periodically will check to see if intervals have coalesced (that is, if there is only one organism with surviving offspring), output any information up to that interval, and then erase unneeded data from memory.
+<DD>Line of descent defines the kinship relation between an individual and the individual's progenitors. Given an organism, the line of descent is the list containing that organisms parent and their parents' parent, and their parents' parents' parent... etc. To save on memory, LODwAP periodically will check to see if there has been coalescence (that is, is there is only one organism with surviving offspring), output any information up to that interval, and then erase unneeded data from memory.
 <BR><BR>
-LOD <b>can not be used with sexual reproduction</b> as a simple Line of Descent can not be computed.
+LOD <b>can not be used with sexual reproduction</b> as a simple Line of Descent can not be computed when organisms have more than one parent.
 <BR><BR>
 If <b>speciation</b> occurs in a LODwAP run this will not be visible in the output files. One species LOD will be visible and all others will be lost. In addition, if speciation occurs in a long run, it may cause memory issues (because coalescence will not occur, data can not be saved to disk and deleted from memory!)
 <BR><BR>
 In addition to the files generated by the default archivist, LODwAP also saves:
 <DL>
-<DT>data.csv
-<DD>contains data for organisms on the line of decent. data.csv will contain one line for each update being recorded (as defined by data_interval)
-<DT>genome.csv
-<DD>contains genomes for organisms on the line of decent. genome.csv will contain one line for each update being recorded (as defined by genome_interval) 
+<DT>LOD_data.csv
+<DD>contains data for organisms on the line of descent. LOD_data.csv will contain one line for each update being recorded (as defined by dataSequence)
+<DT>LOD_organism.csv
+<DD>contains data (any data related to genomes, brains which can not be found in parameters) for organisms on the line of descent. LOD_organism.csv will contain one line for each update being recorded (as defined by genome_interval) 
 </DD>
 </DL>
-<b>terminate after</b> - With LODwAP MABE will continue running even after you reach updates (the parameter the tells MABE when to stop running) until there is coalescence at updates. (i.e. a single most recent conman ancestor for the current population). Since coalescence can take a long time, the parameter <b>terminate_after</b> defines how long you are willing to wait for coalescence. once updates + terminateafter is reached the program will end. Any LOD based files that have not yet been written will be written assuming that a random organism in the current population is most recent common ancestor.
+<b>terminate after</b> - With LODwAP MABE will continue running even after you reach updates (the parameter the tells MABE when to stop running) until there is coalescence at updates. (i.e. a single most recent common ancestor for the current population). Since coalescence can take a long time, the parameter <b>terminate_after</b> defines how long you are willing to wait for coalescence. once updates + terminateafter is reached MABE will stop running. Any LOD based files that have not yet been written will be written assuming that a random organism in the current population is the most recent common ancestor.
 </DL>
 <pre>
 % ARCHIVIST_LODWAP
-  dataFileConvertAllLists = 1              # (bool) if true, lists named 'all'* in data map will be averaged and added to file
-  dataFileName = data.csv                  # (string) name of genome file (stores genomes for line of decent)
-  dataFileShowAllLists = 1                 # (bool) if true, lists named 'all'* in data map will be saved
-  dataInterval = 100                       # (int) How often to write to data file
-  genomeFileName = genome.csv              # (string) name of data file (stores everything but genomes)
-  genomeInterval = 1000                    # (int) How often to write genome file
-  pruneInterval = 100                      # (int) How often to attempt to prune LOD and actually write out to files
-  terminateAfter = 100                     # (int) how long to run after updates (to get better coalescence)
-  writeDataFile = 1                        # (bool) if true, a data file will be written
-  writeGenomeFile = 1                      # (bool) if true, a genome file will be written
+  dataFileName = LOD_data.csv                # (string) name of genome file (stores genomes for line of decent)
+  dataSequence = :100                        # (string) How often to write to data file. (format: x = single value, x-y = x to y, x-y:z = x to y on x, :z = from 0 to updates on z,
+                                             #    x:z = from x to 'updates' on z) e.g. '1-100:10, 200, 300:100'
+  genomeFileName = LOD_organism.csv          # (string) name of data file (stores everything but genomes)
+  organismSequence = :1000                   # (string) How often to write genome file. (format: x = single value, x-y = x to y, x-y:z = x to y on x, :z = from 0 to updates on z,
+                                             #    x:z = from x to 'updates' on z) e.g. '1-100:10, 200, 300:100'
+  pruneInterval = 100                        # (int) How often to attempt to prune LOD and actually write out to files
+  terminateAfter = 100                       # (int) how long to run after updates (to get allow time for coalescence)
+  writeDataFile = 1                          # (bool) if true, a data file will be written
+  writeOrganismFile = 1                      # (bool) if true, a organism file will be written
 </pre>
 <hr>
 <DL>
 <DT>Snapshot with Delay (SSwD)
 <DD>The Snapshot with Delay Archivist generates the same type of data  found in the  default Snapshot files(snapshotData_[update].csv and snapshotGenome_[update].csv), but before writing data and genome files, some number of updates are allowed to run (the delay). Only organisms who have surviving offspring after the delay are saved to file.
 <BR><BR>
-The SSwD Archivist provides pruned ancestry, which can be used to generate pruned phylogenies. This pruning process removes short branches from the phylogeny which are generally not interesting and also take up a lot of disk space!
+The SSwD Archivist provides pruned ancestry, which can be used to generate pruned phylogenies. This pruning process removes short branches from the phylogeny which are generally not interesting and also take up a lot of disk space.
 </DD>
 </DL>
+<pre>
+% ARCHIVIST_SSWD
+  cleanupInterval = 100                      # (int) How often to cleanup old checkpoints
+  dataDelay = 10                             # (int) when using Snap Shot with Delay output Method, how long is the delay before saving data
+  dataFilePrefix = SSwD_data                 # (string) name of genome file (stores genomes)
+  dataSequence = :100                        # (string) when to save a data file (format: x = single value, x-y = x to y, x-y:z = x to y on x, :z = from 0 to updates on z, x:z =
+                                             #    from x to 'updates' on z) e.g. '1-100:10, 200, 300:100'
+  organismDelay = 10                         # (int) when using Snap Shot with Delay output Method, how long is the delay before saving organisms
+  organismFilePrefix = SSwD_organism         # (string) name of data file (stores everything but organism file data)
+  organismSequence = :1000                   # (string) when to save a organism file (format: x = single value, x-y = x to y, x-y:z = x to y on x, :z = from 0 to updates on z, x:z
+                                             #    = from x to 'updates' on z) e.g. '1-100:10, 200, 300:100'
+  writeDataFiles = 1                         # (bool) if true, data files will be written
+  writeOrganismFiles = 1                     # (bool) if true, genome files will be written
+</pre>
 <H3>Which Archivist should you use?!</H3>
 <DL>
 <DT>Default
@@ -90,15 +106,3 @@ The SSwD Archivist provides pruned ancestry, which can be used to generate prune
 <DT>SSwD
 <DD>If you are interested in being able to analyse phylogeny and/or diversity, and want a good general idea about what's happening, but don't want to deal with absolutely all of the data!
 </DL>
-<pre>
-% ARCHIVIST_SSWD
-  cleanupInterval = 100                    # (int) How often to cleanup old checkpoints
-  dataFilePrefix = data                    # (string) name of genome file (stores genomes)
-  dataInterval = 100                       # (int) How often to save a data file
-  dataIntervalDelay = 10                   # (int) when using Snap Shot with Delay output Method, how long is the delay before saving data
-  genomeFilePrefix = genome                # (string) name of data file (stores everything but genomes)
-  genomeInterval = 1000                    # (int) How often to save a genome file
-  genomeIntervalDelay = 10                 # (int) when using Snap Shot with Delay output Method, how long is the delay before saving genomes
-  writeDataFiles = 1                       # (bool) if true, data files will be written
-  writeGenomeFiles = 1                     # (bool) if true, genome files will be written
-</pre>
