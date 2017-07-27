@@ -3,7 +3,7 @@
 Wire Brains are cellular automatons that approximate electrical current flowing through wires. Inputs are delivered to the wire brain by setting 'input' cells to a charged state. Some number of brain updates are run during which the charge radiates through the brain. Output cells are observed and determine the brain's output.
 The figure above shows a 2 dimensional (flat) wire brain with 2 inputs, 2 outputs, and 1 hidden node. Wire Brains are usually 3 dimensional (cubes or rectangles) which allows for more processing power and allows for more room for inputs, outputs, and hidden node connects.
 
-*** While we have run a number of tests using them, please note that the Wire Brain code is very experimental, and has not been rigorously tested.  Use at your own risk.
+*** While we have run a number of tests using Wire Brains, please note that the Wire Brain code is very experimental, and has not been rigorously tested.  Use at your own risk.
 ### Building Wire Brains
 There are 3 ways to build a wire brain
 <DL>
