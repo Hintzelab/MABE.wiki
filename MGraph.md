@@ -23,6 +23,6 @@ For example to create a graph with food1, food2, score and switches graphed agai
 <pre>python PythonTools/MGraph.py -files ave -data food1_AVE food2_AVE score_AVE switches_AVE -combineData -pltStyle randomLine"</pre>
 [[images/PYTHON/MABE_CustomGraph.png]]
 ### MGraph.py -h option
-run mkGraphsFromDefaultRun.py with the "-h" option to see all of the options
+We continue to add features to MGraph.py. To see all of the options run MGraph.py with the "-h" option.
 <pre>python PythonTools/MGraph.py -h
 </pre>
