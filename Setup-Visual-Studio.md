@@ -16,7 +16,7 @@ Once you have the MABE code on your computer:
 <LI> select "Build Solution"
 <LI> this should generate "x64/Release/MABE.exe", the executable file
 </OL>
-### test
+<H3> test
 ### Copy the MABE executable to a more useful location
 <OL>
 <LI> make a new folder where you would like to run MABE (this is where MABE will write files by default)
