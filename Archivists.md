@@ -2,24 +2,24 @@ Archivists collect, maintain, record and retrieve data. Different types of Archi
 
 [Click here for information relating to the contents of output files.](Output-Files)<BR><BR>
 
-###what data does the Archivist record
+<H3>what data does the Archivist record</H3>
 <DL>
 <DT>DataMap
-<DD>Archivists save data sorted in organsims <a href="DataMap">DataMap</a>. Any data added to a DataMap will by default be recorded.
+<DD>Archivists save data sorted in organisms <a href="DataMap">DataMap</a>. Any data added to a DataMap will by default be recorded.
 <DT>non-DataMap
-<DD>Archivists have special rules for recording other types of objects . These will are automatically configured by the particular objects in question(i.e. <a href="Genomes">genomes</a> have their own output rules which are defined by the type of genome you are using).
+<DD>Archivists have special rules for recording other types of objects. These will are automatically configured by the particular objects in question(i.e. <a href="Genomes">genomes</a> have their own output rules which are defined by the type of genome you are using).
 </DL>
 
-###when does the Archivist record data?
+<H3>when does the Archivist record data?</H3>
 Archivists use intervals (e.g. data interval, genome interval) to determine how often data is recorded. If an interval was set to 10 then data would be recorded every 10 updates (0,10,20,...).
-Some Archivists delay output until some condition is reached. In these archivists, intervals still determine the number of samples to be recorded and when in "update time" these samples will be record, but may delay the actually time when the data is saved.
-###selecting an Archivist
+Some Archivists delay output until some condition is reached. In these archivists, intervals still determine the number of samples to be recorded and when in "update time" these samples will be recorded but may delay the actual time when the data is saved.
+<H3>selecting an Archivist</H3>
 Archivists are selected in the settings files.<BR><BR>
 <pre>
 % ARCHIVIST
   outputMethod = default                   # (string) output method, [default, LODwAP (Line of Decent with Aggressive Pruning), SSwD (SnapShot with Delay)]
 </pre>
-###default Archivist
+<H3>default Archivist</H3>
 The default Archivist records <b>ave.csv</b> and <b>dominant.csv</b>. 
 <BR><BR>
 The default Archivist can also be setup to save <b>snapshotData</b> and <b>snapshotGenome</b> files. A snapshot stores data for the entire population as it exists at a given interval. snapshotData files also contain linage data which can be used to graph phylogenies. 
@@ -39,7 +39,7 @@ The default Archivist can also be setup to save <b>snapshotData</b> and <b>snaps
   writeSnapshotDataFiles = 0               # (bool) if true, snapshot data files will be written (with all non genome data for entire population)
   writeSnapshotGenomeFiles = 0             # (bool) if true, snapshot genome files will be written (with all genomes for entire population)
 </pre>
-###other Archivist Types
+<H3>other Archivist Types</H3>
 Both "Line of Decent with Aggressive Pruning" (LODwAP) and "Snapshot with Delay" (SSwD) Archivists extend the Default Archivist, so even if you are using one of these archivists, you can still generate ave, dominant, snapshotData and snapshotGenome files.
 <hr>
 <DL>
