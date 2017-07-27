@@ -3,7 +3,7 @@
 Once you have the MABE code on your computer:
 <OL>
 <LI> open Visual Studio (you will need a version with supports c++11 i.e. Visual Studio 15 Community).
-<LI> in the "File" menu, click on "New" and then "Project from Existing Code ..."
+<LI> in the "File" menu, click on "New" and then "Project from Existing Code"
 <LI> make sure that the project type is set to Visual C++
 <LI> click next
 <LI> set "Project file location" to the local copy of MABE
