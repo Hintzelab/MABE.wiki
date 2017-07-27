@@ -17,7 +17,7 @@ Some Archivists delay output until some condition is reached. In these archivist
 Archivists are selected in the settings files.<BR><BR>
 <pre>
 % ARCHIVIST
-  outputMethod = default                   # (string) output method, [default, LODwAP (Line of Decent with Aggressive Pruning), SSwD (SnapShot with Delay)]
+  outputMethod = Default                   # (string) output method, [Default, LODwAP (Line of Decent with Aggressive Pruning), SSwD (SnapShot with Delay)]
 </pre>
 <H3>default Archivist</H3>
 The default Archivist records <b>ave.csv</b> and <b>dominant.csv</b>. 
