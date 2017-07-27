@@ -1,13 +1,12 @@
-First you need to download MABE.<BR>
-If you have not already done so, click [here](Installation-and-getting-started-with-MABE#download-mabe).
+If you have not already downloaded MABE, click [here](Installation-and-getting-started-with-MABE#download-mabe).
 In addition, you must have a working version of Python (we recommend that you use the latest version/3.0 or later)
 <BR><BR>
 Once you have the code on your computer:
-⋅⋅⋅Navigate to the directory where you saved the code
-⋅⋅⋅Copy the following command to the command line and press enter
+   Navigate to the directory where you saved the code
+   Copy the following command to the command line and press enter
 <pre>python PythonTools/MBuild.py</pre>
 <i>MABE takes a minute or two to compile, so now might be a good time to grab a cup of coffee.</i>
-⋅⋅⋅That's it!
+   That's it!
 
 
 ### Getting a C++ compiler
