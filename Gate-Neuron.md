@@ -57,8 +57,8 @@ Possible DChB actions:
 <LI>CCh = CCh - Ch
 <LI>CCh = CCh / 2
 </UL>
-sss
-### wiring Threshold and/or Delivery Charge to nodes
+
+<H3> wiring Threshold and/or Delivery Charge to nodes </H3>
 As indicated by the dashed arrows, the user may forgo setting Threshold and or Delivery Charge ranges, and opt instead to let these values be determined directly from nodes. This allows for plasticity as the function of the neuron can change during an organisms lifetime.
 
 ### Threshold Type
