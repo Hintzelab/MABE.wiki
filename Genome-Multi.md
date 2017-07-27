@@ -1,5 +1,5 @@
 A Multi Genome is a genome with one or more non-circular chromosomes. Multi genomes can be multi ploidy by setting chromosome_ploidy to a value greater then one. The total number of chromosomes in  multi genome is chromosome_sets times chromosome_ploidy. For example, chromosome_sets = 3 and chromosome_ploidy = 2 would define a genome with 6 chromosomes.
-###Reproduction - Sexual vs Asexual <i>and</i> Crossover vs. Recombination
+### Reproduction - Sexual vs Asexual <i>and</i> Crossover vs. Recombination
 Parents must have the same values for chromosome_sets and chromosome_ploidy.
 <DL>
 <DT>Asexual (and any value for chromosome_ploidy)
@@ -9,9 +9,9 @@ Parents must have the same values for chromosome_sets and chromosome_ploidy.
 <DT>Sexual and chromosome_ploidy > 1
 <DD>each parent performs crossover between all of the chromosomes in each of their chromosome sets, in order to generate one new chromosome per set. Then each parent contributes those new chromosome to the corresponding chromosome set in the offspring. The resulting genome is then subjected to mutations.
 </DL>
-###Incomplete Features (what happens at the end of a chromosome!)
+### Incomplete Features (what happens at the end of a chromosome!)
 If the end of a chromosome is reached while a gene is being read, the genome handler will stop reading and report that the end of chromosome was reached. Generally (in the case of Markov Brains) this will stop gene translation, and the resulting element will no be constructed. This behavior was chosen as it appears to be alogus with biology and may be useful in studying telomere shortening.
-###Options
+### Options
 <pre>
 % GENOME_MULTI
   chromosomeSizeInitial = 5000             # (int) starting size for all chromosomes in genome (inital genome size will be chromosomeSizeInitial * chromosome_sets * chromosome_ploidy)
