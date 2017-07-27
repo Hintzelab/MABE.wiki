@@ -103,7 +103,6 @@ max.csv  settings.cfg  settings_world.cfg
 Open "settings_world.cfg" and you will see something like this:
 <pre>
 % GLOBAL
-  groupNameSpaces = []                     # (string) name spaces (also names) of groups to be created (in addition to the defualt no name space group.)
   mode = run                               # (string) mode to run MABE in [run,test]
   outputDirectory = ./                     # (string) where files will be written
   popSize = 100                            # (int) number of genomes in the populaiton
@@ -115,7 +114,7 @@ Open "settings_world.cfg" and you will see something like this:
 
 % ARCHIVIST_DEFAULT
   aveFileColumns = []                      # (string) data to be saved into average file (must be values that can generate an average). If empty, MABE will try to figure it out
-  aveFileName = ave.csv                    # (string) name of average file (saves population averages)
+  aveFileName = pop.csv                    # (string) name of average file (saves population averages)
   maxFileName = max.csv                    # (string) name of max file (saves data on organism with max "score" as determined by Optimizer)
 <etc...>
 </pre>
@@ -140,9 +139,9 @@ Run the following:
 ./MABE -p GLOBAL-updates 100
 </pre>
 ### Generating Graphs
-Now that we have some more data, we can visualize this in a graph.<BR>In order to make graphs you will need to have python and matplotlib (a graphing package for python) installed.
-You can find guides online to help install both of these. It is advisable to install the latest version of python (version 3.0 or later as opposed to 2). Once you have python and matplotlib, try running: 
-<pre>../BasicMarkovBrainTemplate-master/PythonTools/MGraph.py</pre>
+Now that we have some more data, we can visualize this in a graph.<BR>In order to make graphs you will need to have Python and matplotlib (a graphing package for Python) installed.
+You can find guides online to help install both of these. It is advisable to install the latest version of Python (version 3.0 or later as opposed to 2). Once you have Python and matplotlib, try running: 
+<pre>python PythonTools/MGraph.py</pre>
 After a few seconds, you should see a couple of plots pop open showing your data.<BR>
 [For more about graphing click here](MGraph)
 ### Go Forth! Do Science!
