@@ -14,7 +14,7 @@ Genomes all provide methods to produce mutated copies from single or multiple pa
 <DD>a genome with one or more non-circular chromosomes which can be multi ploidy
 </DL>
 <H3>Genome Handlers</H3>
-[Genome Handlers](Genome-Handlers) are created by genomes upon request. A genome may have multiple genome handlers at the same time. Genome Handlers are used to interact with the Genome which created them (reading, writing, etc). In addtion to allowing random access to genomes, genome handlers standardize the interface between genomes and the rest of the code.
+<a href="Genome-Handlers">Genome Handlers</a> are created by genomes upon request. A genome may have multiple genome handlers at the same time. Genome Handlers are used to interact with the Genome which created them (reading, writing, etc). In addtion to allowing random access to genomes, genome handlers standardize the interface between genomes and the rest of the code.
 <H3>Mutations</H3>
 Different types of genomes allow different methods of mutation. Provided here is a summary of common mutation methods. Different genome types may provide different mutation options.
 <UL>
@@ -39,7 +39,7 @@ When sexual reproduction is invoked then either crossover or recombination is us
 </UL>
 <H3>Genome Variables</H3>
 <UL>
-<LI>dataMap - a <a href="Utility-DataMap">DataMap</a> used to store data for output
+<LI>dataMap - a <a href="DataMap">DataMap</a> used to store data for output
 <LI>genomeFileColumns - a list of columns used by the archivist when writing genomes to file
 <LI>aveFileColumns - a list of columns of values that are interesting (as determined by each derived genome type). Used by Archivist when writing ave files.
 </UL>
