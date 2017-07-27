@@ -3,12 +3,12 @@
 Markov Brains are collections of gates (which in turn are mini-brains).
 Usually, in a single Markov Brain update, all of the brains gates are run in parallel; Gates read from Nodes and write to Nodes Next.
 
-###MARKOV BRAIN GATES
+### MARKOV BRAIN GATES
 [[images/BRAINS/MABE_BRAIN_MARKOV_GATE.png]]
 
 Gates have inputs and outputs which connect to brain nodes. Like Brains, gates read inputs, process the inputs and produce outputs. Gates can have arbitrary numbers of inputs and outputs, which will be defined by the gate type.
 
-##MARKOV BRAIN GATE TYPES
+### MARKOV BRAIN GATE TYPES
 Markov Brains are collections of gates. The gates within a single brain may be of different types. User defined gates can be added trivially.
 <DL>
 <DT>Deterministic Gate
@@ -36,10 +36,10 @@ Markov Brains are collections of gates. The gates within a single brain may be o
 <DD>Like Deterministic gates, but includes a user defined error rate. When an error occurs, the input value is changed so a different set out outputs is delivered from the gates internal lookup table.
 </DL>
 
-###Markov Brain Parameters
+### Markov Brain Parameters
 see settings file.
 
-###Markov Brain Variables
+### Markov Brain Variables
 Markov Brains inherit the variables from [Brains](Brains#brain-variables) and have the following additional variables
 
 <UL>
