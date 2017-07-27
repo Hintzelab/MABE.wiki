@@ -25,7 +25,7 @@ There are 3 ways to build a wire brain
 <DT>longer decay
 <DD>take 2 or more brain updates to decay
 </DL>
-### Wire Brain Parameters
+<H3> Wire Brain Parameters</H3>
 see settings file.
 
 ### Wire Brain Variables
