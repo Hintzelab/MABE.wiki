@@ -11,8 +11,7 @@ to run MGraph.py enter:
 <pre>
 python [path to your MABE code]/PythonTools/MGraph.py
 </pre>
-If you run MGraph.py in a directory where you have run MABE, graphs will automatically be generated from the pop.csv and max.csv files. These graphs are generated for every column in ave.csv, in addition, the same columns from dominant.csv are also graphed.
-<pre>python PythonTools/MGraph.py</pre>
+If you run MGraph.py in a directory where you have run MABE, graphs will automatically be generated from the pop.csv and max.csv files. These graphs are generated for every column in pop.csv, in addition, the same columns from max.csv are also graphed.
 After a few seconds, you should see images like these...
 [[images/PYTHON/MABE_Graph_Ave.png]]
 
