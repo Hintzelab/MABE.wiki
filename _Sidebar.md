@@ -57,7 +57,8 @@ Utilities<BR><BR>
 &nbsp;&nbsp;[Parameters](Parameters)<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;[Parameters Name Space](Parameters-Name-Space)<BR>
 &nbsp;&nbsp;&nbsp;&nbsp;[Adding Parameters to Code](Adding-Parameters)<BR><BR>
-&nbsp;&nbsp;[ParametersTable](ParametersTable)<BR>
+&nbsp;&nbsp;[ParametersTable](ParametersTable)<BR><BR>
+&nbsp;&nbsp;[seq()](sequence)<BR>
 <BR>
 [PythonTools](PythonTools)<BR>
 &nbsp;&nbsp;[MBuild](MBuild)<BR>
