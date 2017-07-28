@@ -12,7 +12,7 @@ optimizeValue = POW[1.05,DM_AVE[score]]
 
 another example...
 <pre>
-optimizeValue = DM_AVE[score]*(10-DM_AVE[gates])
+optimizeValue = (DM_AVE[score]*(10-DM_AVE[gates]))
 </pre> 
 ... sets optimizeValue to the score in the DataMap of the organism being evaluated times 10 minus the number of gates in that organism (assumes that the organism has gates - i.e. markov brains). That is optimization should be based on score and having fewer gates.
 
