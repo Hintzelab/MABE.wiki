@@ -6,12 +6,26 @@ each optimizer will define parameters which determine what values will be optimi
 Optimizers will usually use an MTree for the optimizeValue parameter. This allows the user to determine what elements from organisms [DataMaps](DataMap) will be used and how.
 
 ### Asexual vs. Sexual Reproduction
-Asexual optimizers select single parent organisms and then use them to generate offspring with are collected into a new population. Sexual optimizers select two or more parents and generate offspring from these. In either case, in the code, generally, this is handled with a call to makeMutatedOffspring(), which in turn manages coping organisms, recombination, mutations, etc. based on the type of genome and brain being used.
+Asexual optimizers generate offspring from a single parent. Sexual optimizers select two or more parents and generate offspring from these. In either case, in the code, generally, this is handled with a call to makeMutatedOffspringFrom() when there is only a single parent or makeMutatedOffspringFromMany() when there is more than one parent. Both of these functions manage the process of generating child organisms, as well as performing recombination, mutations, constructing new brains, etc. based on the type of genomes and brains being used.
 
 ### Optimizer Types
 <DL>
-<DT>GA
-<DD>Selects a single parent organism at a time and then calls <a href="Organisms#critical-organism-interface">makeMutatedOffspringFrom()</a> with this organism to produce a new organism which is added to a new population. Parents are selected with a method that makes is more likely that organisms with high score relitive to the population will reproduce, but still allows for the change that even the worst organism may reproduce.
+<DT>SIMPLE
+<DD>This is the default optimizer and provides some basic functionality and flexibility.
+<pre>
+% OPTIMIZER_SIMPLE
+  elitismCount = 1                           # (string) number of mutated offspring added to next population for each elite organism (MTree)
+  elitismRange = 0                           # (string) number of elite organisms (i.e. if 5, then best 5) (MTree)
+  numberParents = 1                          # (int) number of parents used to produce offspring
+  optimizeValue = POW[1.05,DM_AVE[score]]    # (string) value to optimize (MTree)
+  selectionMethod = Roulette()               # (string) how are parents selected? options: Roulette(),Tournament(size=SIZE)
+  selfRate = 0                               # (string) value between 0 and 1, likelihood that an organism will survive (MTree)
+  surviveRate = 0                            # (string) value between 0 and 1, likelihood that an organism will self (ignored if numberParents = 1) (MTree)
+</pre>
+<UL>
+<LI>elitismCount and elitismRange determine if there will be elitism (i.e. are the best organisms guaranteed to produce offspring) the elitimRange determines how many organisms will be considered elites (i.e. 3 would indicate the 3 best) and elitismCount determines how many offspring each of the elites is guaranteed (they may have more, if they are selected as a parent later). Note that offspring produced by elitism in SimpleOptimizer always have one parent (even if numberParents is set to a different value)
+<LI>elitismCount and elitismRange determine if there will be elitism (i.e. are the best organisms guaranteed to produce offspring) the elitimRange determines how many organisms will be considered elites (i.e. 3 would indicate the 3 best) and elitismCount determines how many offspring each of the elites is guaranteed (they may have more, if they are selected as a parent later). Note that offspring produced by elitism in SimpleOptimizer always have one parent (even if numberParents is set to a different value)
+</UL>
 <DT>Tournament
 <DD>Selects a single parent organism at a time and then calls <a href="Organisms#critical-organism-interface">makeMutatedOffspringFrom()</a> with this organism to produce a new organism which is added to a new population. To select each parent organism a number of organisms are selected at random from the population. From this selection, the organism with the highest score is used as the parent. 
 <DT>Tournament2
