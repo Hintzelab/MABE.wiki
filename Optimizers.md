@@ -3,7 +3,7 @@ Optimizers are used in conjugation with single generation worlds (or within mult
 ### optimizeValue
 each optimizer will define parameters which determine what values will be optimized. Most commonly, this parameter will be called 'optimizeValue'. Optimizers may be created that optimize on more than one term (i.e. multi-objective) and these optimizers will define parameters as needed.
 
-Optimizers will usually use an MTree for the optimizeValue parameter. This allows the user to determine what elements from organisms [DataMaps](DataMap]) will be used and how.
+Optimizers will usually use an MTree for the optimizeValue parameter. This allows the user to determine what elements from organisms [DataMaps](DataMap) will be used and how.
 
 ### Asexual vs. Sexual Reproduction
 Asexual optimizers select single parent organisms and then use them to generate offspring with are collected into a new population. Sexual optimizers select two or more parents and generate offspring from these. In either case, in the code, generally, this is handled with a call to makeMutatedOffspring(), which in turn manages coping organisms, recombination, mutations, etc. based on the type of genome and brain being used.
