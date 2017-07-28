@@ -1,5 +1,7 @@
 The sequence function (seq) generates lists of numbers.
 Sequence is primarily used to allow users to define parameters which define things like output intervals. For example, a user could set a seq of :10 for the ARCHIVIST_DEFAULT-realtimeSequence which would mean that they wish to write realtime files (pop.csv and max.csv) every 10 update. If a user feels that they need higher resolution data later in the run they could set seq to: 0-8000:1000,8000-10000:10 (i.e. 0 to 8,000 on 1,000s and 8,000 to 10,000 on 10s)
+
+### usage
 <dl>
   <dt>x</dt>
   <dd>sequence will contain a single value. e.g. seq("5") = 1)</dd>
