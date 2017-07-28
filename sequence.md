@@ -14,7 +14,7 @@ Sequence is primarily used to allow users to define parameters which define thin
   <dt>x:z</dt>
   <dd>sequence will contain x to updates on z. e.g. seq("1500:10") = 1500,1510,1520,1530,1540,1550,1560,...</dd>
   <dt>, (comma)</dt>
-  <dd>append to sequences. e.g. seq("0:15#2,5:25#4") = 0,2,4,6,8,10,12,14 + 5,9,13,17 = 0,2,4,5,6,8,9,10,12,13,14,17</dd>
+  <dd>append to sequences. e.g. seq("0-15:2,5-25:4") = 0,2,4,6,8,10,12,14 + 5,9,13,17 = 0,2,4,5,6,8,9,10,12,13,14,17</dd>
 </dl>
 
 ### For Programmers, the sequence function signature looks like:
