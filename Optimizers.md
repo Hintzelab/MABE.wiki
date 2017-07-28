@@ -3,7 +3,7 @@ Optimizers are used in conjugation with single generation worlds (or within mult
 ### optimizeValue
 each optimizer will define parameters which determine what values will be optimized. Most commonly, this parameter will be called 'optimizeValue'. Optimizers may be created that optimize on more than one term (i.e. multi-objective) and these optimizers will define parameters as needed.
 
-Optimizers will usually use an MTree for the optimizeValue parameter. This allows the user to determine what elements from organisms [DataMaps](DataMap) will be used and how.
+Optimizers will usually use an MTree for the optimizeValue parameter. This allows the user to determine what elements from organisms <a href="DataMap">DataMaps</a> will be used and how.
 
 ### Asexual vs. Sexual Reproduction
 Asexual optimizers generate offspring from a single parent. Sexual optimizers select two or more parents and generate offspring from these. In either case, in the code, generally, this is handled with a call to makeMutatedOffspringFrom() when there is only a single parent or makeMutatedOffspringFromMany() when there is more than one parent. Both of these functions manage the process of generating child organisms, as well as performing recombination, mutations, constructing new brains, etc. based on the type of genomes and brains being used.
@@ -25,7 +25,7 @@ Asexual optimizers generate offspring from a single parent. Sexual optimizers se
 <UL>
 <LI>elitismCount and elitismRange determine if there will be elitism (i.e. are the best organisms guaranteed to produce offspring) the elitimRange determines how many organisms will be considered elites (i.e. 3 would indicate the 3 best) and elitismCount determines how many offspring each of the elites is guaranteed (they may have more, if they are selected as a parent later). Note that offspring produced by elitism in SimpleOptimizer always have one parent (even if numberParents is set to a different value)
 <LI>numberParents sets the number of parents which will be used to produce offspring. All parents will be selected by the same method. It is possible that two or more parents of an offspring are the same organism.
-<LI>optimizeValue defines the value that will be associated with each organism and used by the selectionMethod to select parents. optimizeValue is an [MTree](MTree) which means that you can set this parameter with a formula which can consider values from an organsims [DataMaps](DataMap), parameters and the current update. [click here for more on MTree](MTree)
+<LI>optimizeValue defines the value that will be associated with each organism and used by the selectionMethod to select parents. optimizeValue is an <a href="MTree">MTree</a> which means that you can set this parameter with a formula which can consider values from an organsims <a href="DataMap">DataMaps</a>, parameters and the current update. <a href="click here for more on MTree">MTree</a>
 </UL>
 <DT>Tournament
 <DD>Selects a single parent organism at a time and then calls <a href="Organisms#critical-organism-interface">makeMutatedOffspringFrom()</a> with this organism to produce a new organism which is added to a new population. To select each parent organism a number of organisms are selected at random from the population. From this selection, the organism with the highest score is used as the parent. 
