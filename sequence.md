@@ -4,17 +4,17 @@ Sequence is primarily used to allow users to define parameters which define thin
 ### usage
 <dl>
   <dt>x</dt>
-  <dd>sequence will contain a single value. e.g. seq("5") = 1)</dd>
+  <dd>sequence will contain a single value. <i>e.g. seq("5") = 1)</i></dd>
   <dt>x-y</dt>
-  <dd>sequence will contain x to y. e.g. seq("4-7") = 4,5,6,7</dd>
+  <dd>sequence will contain x to y. <i>e.g. seq("4-7") = 4,5,6,7</i></dd>
   <dt>x-y:z</dt>
-  <dd>sequence will contain x to y on z. e.g. seq("4-60:5") = 4,9,14,19,24,29,34,39,44,49,54,59</dd>
+  <dd>sequence will contain x to y on z. <i>e.g. seq("4-60:5") = 4,9,14,19,24,29,34,39,44,49,54,59</i></dd>
   <dt>:z</dt>
-  <dd>sequence will contain 0 to updates on z. e.g. seq(":10") = 0,10,20,30,40,50,60,...</dd>
+  <dd>sequence will contain 0 to updates on z. <i>e.g. seq(":10") = 0,10,20,30,40,50,60,...</i></dd>
   <dt>x:z</dt>
-  <dd>sequence will contain x to updates on z. e.g. seq("1500:10") = 1500,1510,1520,1530,1540,1550,1560,...</dd>
+  <dd>sequence will contain x to updates on z. <i>e.g. seq("1500:10") = 1500,1510,1520,1530,1540,1550,1560,...</i></dd>
   <dt>, (comma)</dt>
-  <dd>append to sequences. e.g. seq("0-15:2,5-25:4") = 0,2,4,6,8,10,12,14 + 5,9,13,17 = 0,2,4,5,6,8,9,10,12,13,14,17</dd>
+  <dd>append to sequences. <i>e.g. seq("0-15:2,5-25:4") = 0,2,4,6,8,10,12,14 + 5,9,13,17 = 0,2,4,5,6,8,9,10,12,13,14,17</i></dd>
 </dl>
 
 ### For Programmers, the sequence function signature looks like:
@@ -23,7 +23,7 @@ inline vector<int> seq(const string seqStr, int defaultMax = -1, bool addZero = 
 </pre>
 <UL>
 <LI>seqStr is the sequence definition
-<LI>defaultMax is the max value allowed in the sequence (i.e. if :5 is used with defualtMax = 30 then the result will be 0,5,10,15,20,25,30)
+<LI>defaultMax is the max value allowed in the sequence <i>(i.e. if :5 is used with defualtMax = 30 then the result will be 0,5,10,15,20,25,30)</i>
 <LI>addZero false does nothing, true will add 0 to the sequence being produced.
 </UL>
 
