@@ -17,7 +17,8 @@ Sequence is primarily used to allow users to define parameters which define thin
   <dd>append to sequences. <i>e.g. seq("0-15:2,5-25:4") = 0,2,4,6,8,10,12,14 + 5,9,13,17 = 0,2,4,5,6,8,9,10,12,13,14,17</i></dd>
 </dl>
 
-### For Programmers, the sequence function signature looks like:
+### For Programmers
+The sequence function signature looks like:
 <pre>
 inline vector<int> seq(const string seqStr, int defaultMax = -1, bool addZero = false)
 </pre>
