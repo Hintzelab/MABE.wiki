@@ -1,3 +1,5 @@
+### THIS PAGE IS OUT OF DATA, BERRY WORLD HAS ADDITIONAL FEATURES (SUCH AS MAPS) WHICH ARE NOT SHOWN HERE
+
 Berry World allows investigation of topics related to foraging, intensive contrast(win stay/lose shift).
 <BR><BR>
 Berry World defines a grid. Each space on the grid is either:
