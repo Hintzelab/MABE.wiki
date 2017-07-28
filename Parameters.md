@@ -1,12 +1,12 @@
 Parameters provide a method for users to define how MABE will operate. Parameters control things like how long MABE will run, how large a population will be, what kinds of genomes and brains will be used along with literally hundreds of other options. The simplest way to change a parameter, is to just change the parameter in a settings file.
-###Creating Settings Files
+### Creating Settings Files
 If you run MABE with the '-s' command line option, MABE will generate settings files.
 <pre>
 ./MABE -s
 </pre>
 If any files settings are being loaded (see -f option below), or if any parameters are defined on the command line, then the new settings files will incorporate values from the loaded files and command line.
 
-###Using Settings Files
+### Using Settings Files
 The "-f" option tells MABE to load settings files.
 <pre>
 ./MABE -f settings.cfg settings_organism.cfg settings_world.cfg
@@ -39,7 +39,7 @@ BRAIN_WIRE-decayDuration = 3
 
 We find some users to "avoid" config files, and instead set the parameters as defaults. While that is technically working, you run into two problems: Updating code could override your parameters, and transfering parts of your code or experiment becomes more difficult. As a way out, you can use the obove method and leave everything default, and only create a file with the parameters changed. This file can also be transferred easily, or kept to document the experiments you ran.
 
-###Command line parameters
+### Command line parameters
 Any Parameter in a .cfg file can also be set on the command line by using the -p option followed by the parameter name and value.
 The parameter popSize appears like this in settings.cfg:
 <pre>
@@ -50,7 +50,7 @@ If you wanted to set popSize on the command line you would run:
 <pre>./MABE -p GLOBAL-popSize 500</pre>
 After -p, you can list any number of parameters in any order.
 <pre>./MABE -p GLOBAL-popSize 500 GLOBAL-randomSeed 102 GLOBAL-updates 5000 BRAIN-brainType Markov</pre>
-###Command line vs. settings.cfg vs. default settings
+### Command line vs. settings.cfg vs. default settings
 Parameters set on the command line override parameters set in .cfg files... which override default settings (values that MABE defines in the code).
-###Parameters Tables
+### Parameters Tables
 ParametersTable is a data structure with is used to store and manage parameters. [Click here for a detailed description of how ParametersTables.](ParametersTable)
