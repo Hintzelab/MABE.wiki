@@ -1,3 +1,5 @@
+### THIS WORLD DOES NOT SHIP WITH DEFAULT MABE, The version of the code is out of date, but could be brought up to current standards with out too much effort. If you are interested in getting the code for this world, please contact us.
+
 <h2>ComplexiPhi World</h2>
 
 This world is also known as the "blocky catch world. It implements the so called active categorical perception task defined by Beer (1996, 2003) which we used in several publications already (Marstaller 2013, Albantakis 2014, Schossau 2015). In this environment we use small and large blocks and throw them at the agent, and the agent has to navigate in such a way that it has to catch the small ones, and avoid the large ones. All of this happens in a 2d world, resembling the game pong quite a bit.
