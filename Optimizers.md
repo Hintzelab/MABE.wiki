@@ -25,7 +25,15 @@ Asexual optimizers generate offspring from a single parent. Sexual optimizers se
 <UL>
 <LI>elitismCount and elitismRange determine if there will be elitism (i.e. are the best organisms guaranteed to produce offspring) the elitimRange determines how many organisms will be considered elites (i.e. 3 would indicate the 3 best) and elitismCount determines how many offspring each of the elites is guaranteed (they may have more, if they are selected as a parent later). Note that offspring produced by elitism in SimpleOptimizer always have one parent (even if numberParents is set to a different value)
 <LI>numberParents sets the number of parents which will be used to produce offspring. All parents will be selected by the same method. It is possible that two or more parents of an offspring are the same organism.
+<LI>optimizeValue defines the value that will be associated with each organism and used by the selectionMethod to select parents. optimizeValue is an <a href="MTree">MTree</a> which means that you can set this parameter with a formula which can consider values from an organisms <a href="DataMap">DataMaps</a>, parameters and the current update. <a href="MTree">click here for more on MTree</a>
+<LI>selectionMethod determins how parents are selected:
+<UL>
+<LI>Roulette - in order to select parents, the roulette method uses a proportional selection method where an organisms relitive optimizeValue to the rest of the population determines it's probabilty to mate.
+<LI>Tournament - in order to select parents, the tournament method repeatady randomly generates groups of organisms (containing SIZE organisms) and selects the organism from that group with the highest optimizeValue.
 <LI>optimizeValue defines the value that will be associated with each organism and used by the selectionMethod to select parents. optimizeValue is an <a href="MTree">MTree</a> which means that you can set this parameter with a formula which can consider values from an organsims <a href="DataMap">DataMaps</a>, parameters and the current update. <a href="MTree">click here for more on MTree</a>
+
+
+
 </UL>
 <DT>Tournament
 <DD>Selects a single parent organism at a time and then calls <a href="Organisms#critical-organism-interface">makeMutatedOffspringFrom()</a> with this organism to produce a new organism which is added to a new population. To select each parent organism a number of organisms are selected at random from the population. From this selection, the organism with the highest score is used as the parent. 
