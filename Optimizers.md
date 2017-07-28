@@ -10,7 +10,7 @@ Asexual optimizers generate offspring from a single parent. Sexual optimizers se
 
 ### Optimizer Types
 <DL>
-<DT>SIMPLE
+<DT>Simple
 <DD>This is the default optimizer and provides some basic functionality and flexibility. Simple Optimizer takes the current population and generates a new population (with size determined by popSize) which can consist of new offspring as well as surviving organisms.
 <pre>
 % OPTIMIZER_SIMPLE
@@ -34,7 +34,7 @@ Asexual optimizers generate offspring from a single parent. Sexual optimizers se
 <LI>selfRate defines the probability that an organism will produce an offspring asexually (even though numberParents > 1). selfRate is set with an an <a href="MTree">MTree</a>.
 <LI>SurviveRate defines the probability that an organism will survive to the next update. survival is determined before selection and reproduction. surviveRate is set with an an <a href="MTree">MTree</a>.
 </UL>
-<DT>VARIABLE_METHOD
+<DT>VariableMethod
 <DD>(in development) allows for sexual selection 
 <DT>(multi objective)
 <DD>not implemented yet
