@@ -17,7 +17,7 @@ The purpose of MABE is two fold:
 <LI> To support academic research into topics related to evolution:
 <UL class="columns" data-columns=2>
 <LI> genetic dynamics
-<LI> halpiod vs. diploid
+<LI> haploid vs. diploid
 <LI> behavior
 <LI> intelligence
 <LI> sex and sexual selection
