@@ -24,8 +24,8 @@ The purpose of MABE is two fold:
 </UL>
 <LI> To provide insight into evolution and evolutionary processes
 </OL>
-<T3> seeef
-</T3>
+<T> seeef
+</T>
 To support the first aim, MABE has been designed to allow users to change the way that MABE works in order to support their particular experiments and simplify expanding experiments. MABE is broken into parts which can be recombined (i.e. pick any genome, brain and a world and MABE will work). This modularity, combined with access to various parameters, is sufficient for many experiments. For those experiments that require additional functionality, MABE includes instruction guides and examples to help users add parameters or design their own new parts.
 
 To support the second aim, [MABE encourages users to document parameters](Parameters) as they add them. As a result, MABE auto generates configuration files with usage messages. This allows a user to start experimenting with MABE without needing to do significant setup.
