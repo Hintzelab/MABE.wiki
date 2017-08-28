@@ -53,4 +53,6 @@ After -p, you can list any number of parameters in any order.
 ### Command line vs. settings.cfg vs. default settings
 Parameters set on the command line override parameters set in .cfg files... which override default settings (values that MABE defines in the code).
 ### Parameters Tables
-ParametersTable is a data structure with is used to store and manage parameters. [Click here for a detailed description of how ParametersTables.](ParametersTable)
+ParametersTable is a data structure with is used to store and manage parameters. Parameters links are used to interface with ParametersTables.<BR>
+[Click here for more on using ParametersLinks in code](Adding-Parameters)<BR>
+[Click here for a detailed description of ParametersTables](ParametersTable)<BR>
