@@ -7,23 +7,23 @@ In a config file where ever we want to set a value in the sheep name space we wo
 <pre>
 %GLOBAL
   popSize = 150
-  + sheep
+  + sheep::
     popSize = 100
-  - (sheep)
-  + wolf
+  - (sheep::)
+  + wolf::
     popSize = 10
-  - (wolf)
+  - (wolf::)
 </pre>
 Alternatively we could create the following config file
 <pre>
 %
 GLOBAL-popSize = 150
-+ sheep
++ sheep::
   GLOBAL-popSize = 100
-- (sheep)
-+ wolf
+- (sheep::)
++ wolf::
   GLOBAL-popSize = 10
-- (wolf)
+- (wolf::)
 </pre>
 Lastly, you could create a settings file like this:
 <pre>
@@ -39,5 +39,5 @@ wolf::GLOBAL-popSize = 10<BR>
 ### Name Space on the command line
 Name space works with the "-p" option:
 <pre>
-./MABE -p sheep::GLOBAL-popSize 100 wolf::GLOBAL-popSize 10
+./MABE -p GLOBAL-popSize 150 sheep::GLOBAL-popSize 100 wolf::GLOBAL-popSize 10
 </pre>
