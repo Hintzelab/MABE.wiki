@@ -31,7 +31,7 @@ In MABE all parameters names are made up of two parts, a category name, and a 'p
 <BR><BR>
 ### Working with Parameters in code
 ParametersLinks (PLs) provide the interface to set parameter values and get parameter values.<BR><BR>
-At this point, you should be farmiliar with Mabe Parameter name spaces (if not: (Parameters-Name-Space)[Parameters-Name-Space]).
+At this point, you should be farmiliar with Mabe Parameter name spaces (if not: [Parameters-Name-Space](Parameters-Name-Space)).
 <BR><BR>
 
 
