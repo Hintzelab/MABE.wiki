@@ -43,6 +43,6 @@ Name space works with the "-p" option:
 </pre>
 
 ## Name Space Inheritance
-If a parameter is requested with namespace and it can not be found, MABE will start a search for that parameter. The search will be conducted based on name space. Name spaces end in '::', but they can also contain '::' internally. If a parameter was searched for in the name space sheep::sleepy:: and it was not found, MABE would search next in sheep:: and lastly in root::
+If a parameter is requested with a name space and it can not be found, MABE will start a search for that parameter. The search will be conducted based on name space. Name spaces end in '::', but they can also contain '::' internally. If a parameter was searched for in the name space sheep::big:: and it was not found, MABE would search next in sheep:: and lastly in root::
 <BR><BR>
 root:: indicates the top level, and since everything is a child of "root::" we leave it off. When you see "root::" (in a config file for example) it denotes that MABE should use the top level version of the parameter.
