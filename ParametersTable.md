@@ -1,6 +1,6 @@
-<b>The following is a more detailed description of the ParametersTable class. This Page assumes you have read the pages on [Parameters](Parameters) and [Parameters Name Space](Parameters-Name-Space).</b><BR><BR>
-This more detailed description describes how parameters are implemented in MABE, but ParametersLinks (PLs) provides an interface to Parameters, and so unless you are doing something extreme, the following information should not be anything you need to worry about.<BR><BR>
-ParametersTable is a class with allows MABE to store and manipulate parameters. At the core, a ParametersTable contains a look up table of parameter names to values.<BR>Parameters are designed to be fast when reading at the expense of being relatively slow for some write operations.
+<b>The following is a more detailed description of the ParametersTable class. This Page assumes you have read the pages on [Parameters](Parameters) and [Parameters Name Space](Parameters-Name-Space).<BR><BR>
+This more detailed description describes how parameters are implemented in MABE, but ParametersLinks (PLs) provides an interface to Parameters, and so unless you are doing something extreme, the following information should not be anything you need to worry about.<BR><BR></b>
+ParametersTable is a class which allows MABE to store and manipulate parameters. At the core, a ParametersTable contains a look up table of parameter names to values.<BR>Parameters are designed to be fast when reading at the expense of being relatively slow for some write operations.
 ### Parameter Value Types
 Values in parameter tables can be bool, string, int or double.
 ### set and lookup
