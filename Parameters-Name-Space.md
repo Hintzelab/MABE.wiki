@@ -49,13 +49,13 @@ root:: indicates the top level, and since everything is a child of "root::" we l
 
 ## Inheritance Example
 
-if these parameters were set:
-GLOBAL-popSize = 45
--GLOBAL-popSize = 20
-sheep::big::GLOBAL-popSize = 10
-
-then:
-sheep::big::GLOBAL-popSize would be 10
-sheep::small::GLOBAL-popSize would be 20 (inherited from sheep::)
-wolf::bitey::small::GLOBAL-popSize would be 45 (inherited from root::)
+if these parameters were set:<BR>
+GLOBAL-popSize = 45<BR>
+sheep::GLOBAL-popSize = 20<BR>
+sheep::big::GLOBAL-popSize = 10<BR>
+<BR>
+then:<BR>
+sheep::big::GLOBAL-popSize would be 10<BR>
+sheep::small::GLOBAL-popSize would be 20 (inherited from sheep::)<BR>
+wolf::bitey::small::GLOBAL-popSize would be 45 (inherited from root::)<BR>
 
