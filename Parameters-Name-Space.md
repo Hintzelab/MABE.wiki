@@ -50,12 +50,12 @@ root:: indicates the top level, and since everything is a child of "root::" we l
 ## Inheritance Example
 
 if these parameters were set:<BR>
-  GLOBAL-popSize = 45<BR>
-  sheep::GLOBAL-popSize = 20<BR>
-  sheep::big::GLOBAL-popSize = 10<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;GLOBAL-popSize = 45<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;sheep::GLOBAL-popSize = 20<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;sheep::big::GLOBAL-popSize = 10<BR>
 <BR>
 then:<BR>
-  sheep::big::GLOBAL-popSize would be 10<BR>
-  sheep::small::GLOBAL-popSize would be 20 (inherited from sheep::)<BR>
-  wolf::bitey::small::GLOBAL-popSize would be 45 (inherited from root::)<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;sheep::big::GLOBAL-popSize would be 10<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;sheep::small::GLOBAL-popSize would be 20 (inherited from sheep::)<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;wolf::bitey::small::GLOBAL-popSize would be 45 (inherited from root::)<BR>
 
