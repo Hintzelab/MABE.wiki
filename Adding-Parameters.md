@@ -1,12 +1,12 @@
-Adding parameters in MABE is simple.<BR><BR>
+Adding parameters in MABE is simple!<BR><BR>
 
 <OL>
 <LI> Add a static ParameterLink to your class to your .h file.
 <LI> Add a call to Parameters::register_parameter to your .cpp file.
-<LI> Integrate parameter into code.
+<LI> Use the parameter in your code.
 </OL>
 
-###Add a static ParameterLink to your class to your .h file.
+### Add a static ParameterLink to your class to your .h file.
 Add a static shared_ptr to a ParameterLink of the correct type to the class that will use that parameter (the most).
 <pre>
 static shared_ptr&lt;ParameterLink&lt;int>> WorldSizePL;
