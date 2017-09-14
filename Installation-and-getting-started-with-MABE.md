@@ -14,7 +14,7 @@ In order to use MABE, you must first download the code from github.
 <LI> A drop down menu will appear-- click on "Download ZIP"<BR>
 <i>This automatically downloads a compressed version of all of the MABE code.</i>
 <LI> When the download is complete, open it.
-<LI> You should see a window with one folder called "BasicMarkovBrainTemplate-master". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
+<LI> You should see a window with one folder called "FIX ME". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
 </OL>
 
 
