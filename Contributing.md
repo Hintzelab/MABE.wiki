@@ -31,7 +31,7 @@
                 ## Example new world:
                 git checkout -b world-blockCooperation development
                 ## Example hotfix:
-                git checkout -b hotfix-updateWikiLink
+                git checkout -b hotfix-updateWikiLink development
 
             ## Create desired changes
 
