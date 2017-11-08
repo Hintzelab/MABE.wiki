@@ -1,21 +1,141 @@
 ### Before we get started...
-MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials on line (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, edit files, and run programs before you go to the next step.
-<BR><BR>
-In order to use some functions of MABE (the build tool and graphing), you will need to install python. We suggest Python 3 or later. You can find Python at [www.python.org](www.python.org). When you install Python, you should also install the following libraries: matplotlib, pandas, numpy and, scipy.
-### Running MABE on windows
-Unfortunately, the command line on windows computers works differently than Mac, Linux, and UNIX. While there are comparable commands between windows and Mac/Linux/UNIX computers, they have different names. This page is written from the Mac/Linux/Unix point of view. For the most part, the issues can be resolved by using a file browser for navigation and file copying and visual studio for compiling when working in windows. This approach is simple and intuitive, and we strongly recommend it.<BR><BR>
-You can also install a terminal with UNIX style commands on a PC. GitBash (which can be installed when you install Git) is pretty good.<BR><BR>
+MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials on line (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, and run programs before you go to the next step.
+
+### Dependencies
+If you have the dependencies below already, then continue to [Downloading and Running](), otherwise go to how to install and setup the dependencies for your computer: [Windows Guide](), [Mac OSX Guide](), or the [Linux Guide]()
+* **Python3** (installation will be covered in the section of this guide for your computer)
+In order to use some functions of MABE (the build tool and graphing), you will need to install python v3. Specifically you will need the following libraries: `matplotlib`, `pandas`, `numpy`, and `scipy`.
+* **C++14 Compiler** (installation will be covered in the section of this guide for your computer)
+
+## **Windows** Guide to Installing and Configuring the Dependencies
+
+You will need a way to edit c++ code files, and a compiler to convert them into computer programs.
+Choose one and follow that portion of the guide below. Once finished, continue to [Downloading and Running]():
+* **Dev-C++ and the MinGW compiler** (*recommended*)
+  - Typical installs require &lt;1.2 GB of hard disk space (99% of this is for the compiler tools)
+* **Microsoft Visual Studio 2017** (compiler included)
+  - Typical installs require 20-50 GB of hard disk space ([system requirements](https://www.visualstudio.com/en-us/productinfo/vs2017-system-requirements-vs))
+
+### Dev-C++ and MinGW
+
+**1. Download**
+* [Dev-C++ IDE](http://www.bloodshed.net/dev/devcpp.html) (2.4 MB) Be sure to get the version _executable only_ *without* MinGW (because you'll install a necessary much more recent version using MSYS2)
+* [MSYS2](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version.
+
+**2. Install Dev-C++**
+* All defaults are okay. Just say 'Yes' or 'OK' to everything.
+
+**3. Install MSYS2 (GCC 7.x)**
+* All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
+* Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
+* Run the following commands and press enter when asked a Y/n question. (Note the Capital 'S' in the commands).
+
+```bash
+pacman -Syu
+```
+* Now close the window (you may need to kill the application).
+* Open msys2 again to type more commands.
+```bash
+pacman -Syu
+pacman -S mingw-w64-x86_64-gcc gdb
+```
+
+**4. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
+* Run `Command Prompt` as Administrator.
+  - Open the Windows/Start Menu and type `cmd`.
+  - Right-click on Command Prompt and select `Run as administrator`.
+* type exactly or copy and paste `copy C:\msys64\home\%username%\* %UserProfile%` but change the msys64 path if yours is different.
+* type exactly or copy and paste `rmdir /S C:\msys64\home\%username%` but change the msys64 path if yours is different.
+* type exactly or copy and paste `mklink /J "C:\msys64\home\jory" %UserProfile%` but change the msys64 path if yours is different.
+* Finish by typing `pacman -Fy`
+
+**5. Configure Dev-C++** to work with the latest MinGW compiler
+* Open Dev-C++ and set up any first-time preferences to your liking.
+* If it doesn't ask you about a compiler, then open the window by clicking on:
+  - Tools > Compiler Options...
+* Click the right-most plus button, the tooltip for this button says "*add a compiler set by folder*"
+* Locate the msys64 folder (where you installed it; usually `C:\msys64`), and select the mingw64 folder inside it, then click OK.
+* Click the Directories tab.
+* Click the lower-right browse-for-folder icon and navigate to and select msys64/usr/bin (usually `C:\msys64\usr\bin`).
+* Click Add.
+* Click the Programs tab.
+* Change `mingw32-make.exe` to `make.exe`
+* Click Okay.
+
+**6. Verify Everything Works**
+* In Dev-C++, go to `File` &gt; `New` &gt; `Project`
+* Select the Tab named `Console`
+* Pick `Hello World` and name the project something. Click Okay.
+* Press F11 to initiate both a compile & run. (See Execute Menu for the associated menu item)
+* You should see the program run and say `hello world` on the screen meaning your environment is setup correctly.
+
+Continue to [Installing Python]()
+
+### Microsoft Visual Studio 2017
+
+**1. Download**
+* Download the **Community Edition** from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
+
+**2. Install**
+* When asked about which Workloads to install (optional components), select **Desktop development with C++** and continue.
+
+**3. Install MSYS2 (GCC 7.x)**
+* All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
+* Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
+* Run the following commands and press enter when asked a Y/n question. (Note the Capital 'S' in the commands).
+
+```bash
+pacman -Syu
+```
+* Now close the window (you may need to kill the application).
+* Open msys2 again to type more commands.
+```bash
+pacman -Syu
+```
+
+**4. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
+* Run `Command Prompt` as Administrator.
+  - Open the Windows/Start Menu and type `cmd`.
+  - Right-click on Command Prompt and select `Run as administrator`.
+* type exactly or copy and paste `copy C:\msys64\home\%username%\* %UserProfile%` but change the msys64 path if yours is different.
+* type exactly or copy and paste `rmdir /S C:\msys64\home\%username%` but change the msys64 path if yours is different.
+* type exactly or copy and paste `mklink /J "C:\msys64\home\jory" %UserProfile%` but change the msys64 path if yours is different.
+* Finish by typing `pacman -Fy`
+
+Continue to [Installing Python]()
+
+### Installing Python3 on Windows
+
+**1. Download**
+* Download [from here](https://conda.io/miniconda.html) the Python 3.x 64-bit installer, unless you know you need something else. 
+
+**2. Install** by running the installer.
+* All defaults are okay.
+* When it asks if it should automatically add to the path, say `yes`.
+
+**3. Add python to the MSYS2 path**
+* open an MSYS2 terminal (Windows menu, type `msys2`)
+* open the `.bashrc` file by typing: `notepad .bashrc`
+* A
+
 The only other difference you will need to be aware of is that on windows you will run MABE from the command line with "MABE.exe" as apposed to "./MABE".
-### Download MABE
+
+## Mac OSX Guide to Installing and Configuring Dependencies
+
+**(Coming Soon...)**
+
+## Linux Guide to Installing and Configuring Dependencies
+
+**(Coming Soon...)**
+
+## Downloading and Running MABE
 In order to use MABE, you must first download the code from github.
-<OL>
-<LI> Go to the GitHub page for MABE: <a href="https://github.com/Hintzelab/MABE/">https://github.com/Hintzelab/MABE</a> 
-<LI> Click on the button labeled "Clone or download" on the right side of the screen.
-<LI> A drop down menu will appear-- click on "Download ZIP"<BR>
-<i>This automatically downloads a compressed version of all of the MABE code.</i>
-<LI> When the download is complete, open it.
-<LI> You should see a window with one folder called "FIX ME". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
-</OL>
+1. Go to the GitHub page for MABE: <a href="https://github.com/Hintzelab/MABE/">https://github.com/Hintzelab/MABE</a> 
+2. Click on the button labeled "Clone or download" on the right side of the screen.
+3. A drop down menu will appear-- click on "Download ZIP"<BR>
+4. This automatically downloads a compressed version of all of the MABE code.
+5. When the download is complete, open it.
+6. You should see a window with one folder called "FIX ME". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
 
 
 ### Compiling Mabe
