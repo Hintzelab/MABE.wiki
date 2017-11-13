@@ -48,7 +48,7 @@
                 ## repeat the above steps until there are no new changes
 
             ## Pushing your branch
-                ## Option A) as pubic contributor
+                ## Option A) as public contributor
                     git push personal world-blockCooperation ## back up on personal repo if desired at any time
                     ## got to your github MABE fork and create a new pull request, but change the comparing branch to ‘development’
 
