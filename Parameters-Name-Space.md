@@ -9,10 +9,10 @@ In a config file where ever we want to set a value in the sheep name space we wo
   popSize = 150
   + sheep::
     popSize = 100
-  - (sheep::)
+  - # sheep::
   + wolf::
     popSize = 10
-  - (wolf::)
+  - # wolf::
 </pre>
 Alternatively we could create the following config file
 <pre>
@@ -20,10 +20,10 @@ Alternatively we could create the following config file
 GLOBAL-popSize = 150
 + sheep::
   GLOBAL-popSize = 100
-- (sheep::)
+- # sheep::
 + wolf::
   GLOBAL-popSize = 10
-- (wolf::)
+- # wolf::
 </pre>
 Lastly, you could create a settings file like this:
 <pre>
