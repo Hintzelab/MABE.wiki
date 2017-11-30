@@ -26,39 +26,37 @@
         ## set up basic development branch
             git checkout -b development --track public/development
 
-        ## Contributing
-            ## Create a feature-, hotfix-*, etc. branch
-                ## Start on development branch
-                ## Example new world:
-                git checkout -b feature-world-blockCooperation
-                ## Example hotfix:
-                git checkout -b hotfix-updateWikiLink
+    ## Contributing
+        ## Create a feature-, hotfix-*, etc. branch
+            ## Start on development branch
+            ## Example new world:
+            git checkout -b feature-world-blockCooperation
+            ## Example hotfix:
+            git checkout -b hotfix-updateWikiLink
 
-            ## Create desired changes
+        ## Create desired changes
 
-            ## Commit your changes in separable chunks if possible
-                git add <list of files here>
-                git commit -m “short summary message for this chunk”
-                ## repeat as necessary for each chunk
+        ## Commit your changes in separable chunks if possible
+            git add <list of files here>
+            git commit -m “short summary message for this chunk”
+            ## repeat as necessary for each chunk
 
-            ## Ready to push to public, but first pull in latest development changes
-                git checkout development
-                git pull public development
-                git checkout feature-world-blockCooperation
-                git merge development
-                ## (resolve conflicts, if any, as usual)
-                ## repeat the above steps until there are no new changes
+        ## Ready to push to public, but first pull in latest development changes
+            git checkout development              # switch to dev so next command works
+            git pull public development           # updates your local copy of public/development
+            git checkout YOUR-BRANCH-NAME         # switch back to your branch
+            git merge development                 # bring into your branch any changes others have made
+            ## (resolve conflicts, if any, as usual)
+            ## repeat the above steps until there are no new changes
 
-            ## Pushing your branch
-                git checkout feature-world-blockCooperation
+        ## Pushing your branch
+            ## Option A) as public contributor
+                git push personal HEAD ## back up on personal repo if desired at any time
+                ## got to your github MABE fork and create a new pull request, but change the comparing branch to ‘development’
 
-                ## Option A) as public contributor
-                    git push personal HEAD ## back up on personal repo if desired at any time
-                    ## got to your github MABE fork and create a new pull request, but change the comparing branch to ‘development’
-
-                ## Option B) as a core developer
-                    git push public HEAD
-                    ## go to https://github.com/Hintzelab/MABE and create a new pull request, but change the comparing branch to ‘development’
+            ## Option B) as a core developer
+                git push public HEAD
+                ## go to https://github.com/Hintzelab/MABE and create a new pull request, but change the comparing branch to ‘development’
 
     ## Odds and ends
         ## Preserve history: When github merges branches, it uses the following command, which you should too if you perform a CLI merge
