@@ -2,18 +2,19 @@
 MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials on line (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, and run programs before you go to the next step.
 
 ### Dependencies
-If you have the dependencies below already, then continue to [Downloading and Running](), otherwise go to how to install and setup the dependencies for your computer: [Windows Guide](), [Mac OSX Guide](), or the [Linux Guide]()
+If you have the dependencies below already and know what you're doing, then continue to [Downloading and Running](#Downloading-and-Running-MABE), but most users will just follow these guides linked below: [Windows Guide](#Windows-Guide-to-Installing-and-Configuring-the-Dependencies), [Mac OSX Guide](#Mac-OSX-Guide-to-Installing-and-Configuring-Dependencies), or the [Linux Guide](#Linux-Guide-to-Installing-and-Configuring-Dependencies)
+* A linux-like **terminal**.
 * **Python3** (installation will be covered in the section of this guide for your computer)
 In order to use some functions of MABE (the build tool and graphing), you will need to install python v3. Specifically you will need the following libraries if you are providing your own python: `matplotlib`, `pandas`, `numpy`, and `scipy`.
-* **C++14 Compiler** (installation will be covered in the section of this guide for your computer)
+* **C++14 Compiler**
 
 ## **Windows** Guide to Installing and Configuring the Dependencies
 
 You will need a way to edit c++ code files, and a compiler to convert them into computer programs.
-Choose one and follow that portion of the guide below. Once finished, continue to [Downloading and Running]():
-* **Dev-C++ and the MinGW compiler** (*recommended*)
+Choose one and follow that portion of the guide below. Once finished, continue to [Installing Python on Windows](#Installing-Python3-on-Windows):
+* **Dev-C++ and the MinGW compiler** (*recommended*) [Jump to guide](#Installing-Dev-C++,-MinGW,-and-Terminal-on-Windows)
   - Typical installs require &lt;1.2 GB of hard disk space (99% of this is for the compiler tools)
-* **Microsoft Visual Studio 2017** (compiler included)
+* **Microsoft Visual Studio 2017** (compiler included) [Jump to guide](#Installing-Microsoft-Visual-Studio-2017-&-Terminal-on-Windows)
   - Typical installs require 20-50 GB of hard disk space ([system requirements](https://www.visualstudio.com/en-us/productinfo/vs2017-system-requirements-vs))
 
 ### Installing Dev-C++, MinGW, and Terminal on Windows
@@ -40,7 +41,7 @@ pacman -Syu --noconfirm
 pacman -S --needed --noconfirm git base-devel mingw-w64-x86_64-toolchain gdb man nano vim emacs
 ```
 * Close the window.
-* **Important** Any time you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
+* **Important** Any time you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
 
 **4. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
 * Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
@@ -70,7 +71,7 @@ pacman -S --needed --noconfirm git base-devel mingw-w64-x86_64-toolchain gdb man
 * Press F11 to initiate both a compile & run. (See Execute Menu for the associated menu item)
 * You should see the program run and say `hello world` on the screen meaning your environment is setup correctly.
 
-Continue to [Installing Python on Windows]()
+Continue to [Installing Python on Windows](#Installing-Python3-on-Windows)
 
 ### Installing Microsoft Visual Studio 2017 & Terminal on Windows
 
@@ -106,7 +107,7 @@ pacman -S --needed --noconfirm git man nano vim emacs
 * Type `HOME` and `%USERPROFILE%` for Variable Name and Variable Value respectively.
 * Click OK on all the windows to close them.
 
-Continue to [Installing Python on Windows]()
+Continue to [Installing Python on Windows](#Installing-Python3-on-Windows)
 
 ### Installing Python3 on Windows
 
@@ -128,7 +129,7 @@ Continue to [Installing Python on Windows]()
   * `export PATH=/c/Miniconda3:/c/Miniconda3/Scripts:$PATH`
 * Type `source .bashrc`
 
-Continue to [Downloading and Running MABE]()
+Continue to [Downloading and Running MABE](#Downloading-and-Running-MABE)
 
 
 ## Mac OSX Guide to Installing and Configuring Dependencies
@@ -155,7 +156,7 @@ Continue to [Downloading and Running MABE]()
 * Open a terminal
 * type `xcode-select --install` and follow the prompts to install the command line tools.
 
-Continue to [Downloading and Running MABE]()
+Continue to [Downloading and Running MABE](#Downloading-and-Running-MABE)
 
 ## Linux Guide to Installing and Configuring Dependencies
 
@@ -164,7 +165,7 @@ If you're running linux, then most everything should be pretty easy.
 * Make sure to install the required python packages listed under 'dependencies' at the top of this guide.
 * Make sure you are running GCC at least v6.2. If not, then upgrade by your favorite means: `gcc --version`
 
-Continue to [Downloading and Running MABE]()
+Continue to [Downloading and Running MABE](#Downloading-and-Running-MABE)
 
 ## Downloading and Running MABE
 In order to use MABE, you must first download the code from github.
