@@ -4,7 +4,7 @@ MABE is a command line program (at least for now) which means that you use it fr
 ### Dependencies
 If you have the dependencies below already, then continue to [Downloading and Running](), otherwise go to how to install and setup the dependencies for your computer: [Windows Guide](), [Mac OSX Guide](), or the [Linux Guide]()
 * **Python3** (installation will be covered in the section of this guide for your computer)
-In order to use some functions of MABE (the build tool and graphing), you will need to install python v3. Specifically you will need the following libraries: `matplotlib`, `pandas`, `numpy`, and `scipy`.
+In order to use some functions of MABE (the build tool and graphing), you will need to install python v3. Specifically you will need the following libraries if you are providing your own python: `matplotlib`, `pandas`, `numpy`, and `scipy`.
 * **C++14 Compiler** (installation will be covered in the section of this guide for your computer)
 
 ## **Windows** Guide to Installing and Configuring the Dependencies
@@ -16,11 +16,11 @@ Choose one and follow that portion of the guide below. Once finished, continue t
 * **Microsoft Visual Studio 2017** (compiler included)
   - Typical installs require 20-50 GB of hard disk space ([system requirements](https://www.visualstudio.com/en-us/productinfo/vs2017-system-requirements-vs))
 
-### Dev-C++ and MinGW
+### Installing Dev-C++, MinGW, and Terminal on Windows
 
 **1. Download**
-* [Dev-C++ IDE](http://www.bloodshed.net/dev/devcpp.html) (2.4 MB) Be sure to get the version _executable only_ *without* MinGW (because you'll install a necessary much more recent version using MSYS2)
-* [MSYS2](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version.
+* Download the Dev-C++ IDE from [http://www.bloodshed.net/dev/devcpp.html](http://www.bloodshed.net/dev/devcpp.html) (2.4 MB) Be sure to get the version _executable only_ *without* MinGW (because you'll install a necessary much more recent version using MSYS2)
+* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version, in which case edit the follow commands as necessary [rare].
 
 **2. Install Dev-C++**
 * All defaults are okay. Just say 'Yes' or 'OK' to everything.
@@ -28,26 +28,27 @@ Choose one and follow that portion of the guide below. Once finished, continue t
 **3. Install MSYS2 (GCC 7.x)**
 * All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
 * Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
-* Run the following commands and press enter when asked a Y/n question. (Note the Capital 'S' in the commands).
+* Run the following commands (copy and paste them).
 
 ```bash
-pacman -Syu
+pacman -Syu --noconfirm
 ```
 * Now close the window (you may need to kill the application).
 * Open msys2 again to type more commands.
 ```bash
-pacman -Syu
-pacman -S mingw-w64-x86_64-gcc gdb
+pacman -Syu --noconfirm
+pacman -S --needed --noconfirm git base-devel mingw-w64-x86_64-toolchain gdb man nano vim emacs
 ```
+* Close the window.
+* **Important** Any time you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
 
 **4. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
-* Run `Command Prompt` as Administrator.
-  - Open the Windows/Start Menu and type `cmd`.
-  - Right-click on Command Prompt and select `Run as administrator`.
-* type exactly or copy and paste `copy C:\msys64\home\%username%\* %UserProfile%` but change the msys64 path if yours is different.
-* type exactly or copy and paste `rmdir /S C:\msys64\home\%username%` but change the msys64 path if yours is different.
-* type exactly or copy and paste `mklink /J "C:\msys64\home\jory" %UserProfile%` but change the msys64 path if yours is different.
-* Finish by typing `pacman -Fy`
+* Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
+* Type `SystemPropertiesAdvanced` and click OK
+* Click the Environment Variables button near the bottom.
+* Click the New... button in the upper half of the window.
+* Type `HOME` and `%USERPROFILE%` for Variable Name and Variable Value respectively.
+* Click OK on all the windows to close them.
 
 **5. Configure Dev-C++** to work with the latest MinGW compiler
 * Open Dev-C++ and set up any first-time preferences to your liking.
@@ -69,64 +70,101 @@ pacman -S mingw-w64-x86_64-gcc gdb
 * Press F11 to initiate both a compile & run. (See Execute Menu for the associated menu item)
 * You should see the program run and say `hello world` on the screen meaning your environment is setup correctly.
 
-Continue to [Installing Python]()
+Continue to [Installing Python on Windows]()
 
-### Microsoft Visual Studio 2017
+### Installing Microsoft Visual Studio 2017 & Terminal on Windows
 
 **1. Download**
 * Download the **Community Edition** from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
+* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version, in which case edit the follow commands as necessary [rare].
 
-**2. Install**
+**2. Install Visual Studio 2017**
 * When asked about which Workloads to install (optional components), select **Desktop development with C++** and continue.
 
 **3. Install MSYS2 (GCC 7.x)**
 * All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
 * Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
-* Run the following commands and press enter when asked a Y/n question. (Note the Capital 'S' in the commands).
+* Run the following commands (copy and paste them).
 
 ```bash
-pacman -Syu
+pacman -Syu --noconfirm
 ```
 * Now close the window (you may need to kill the application).
 * Open msys2 again to type more commands.
 ```bash
-pacman -Syu
+pacman -Syu --noconfirm
+pacman -S --needed --noconfirm git man nano vim emacs
 ```
+* Close the window.
+* **Important** Any time you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
 
 **4. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
-* Run `Command Prompt` as Administrator.
-  - Open the Windows/Start Menu and type `cmd`.
-  - Right-click on Command Prompt and select `Run as administrator`.
-* type exactly or copy and paste `copy C:\msys64\home\%username%\* %UserProfile%` but change the msys64 path if yours is different.
-* type exactly or copy and paste `rmdir /S C:\msys64\home\%username%` but change the msys64 path if yours is different.
-* type exactly or copy and paste `mklink /J "C:\msys64\home\jory" %UserProfile%` but change the msys64 path if yours is different.
-* Finish by typing `pacman -Fy`
+* Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
+* Type `SystemPropertiesAdvanced` and click OK
+* Click the Environment Variables button near the bottom.
+* Click the New... button in the upper half of the window.
+* Type `HOME` and `%USERPROFILE%` for Variable Name and Variable Value respectively.
+* Click OK on all the windows to close them.
 
-Continue to [Installing Python]()
+Continue to [Installing Python on Windows]()
 
 ### Installing Python3 on Windows
 
 **1. Download**
-* Download [from here](https://conda.io/miniconda.html) the Python 3.x 64-bit installer, unless you know you need something else. 
+* Download the Miniconda Python3 installer from [https://conda.io/miniconda.html](https://conda.io/miniconda.html) the one called Python 3.x 64-bit, unless you know you need something else. 
+* Download the Notepad++ text editor from [https://notepad-plus-plus.org/download](https://notepad-plus-plus.org/download), the one called *Notepad++ Installer 64-bit x64*.
 
-**2. Install** by running the installer.
+**2. Install Notepad++** by running the installer.
+* All defaults are okay. You can disable context menu integration if you don't want it to show on right-clicked files.
+
+**3. Install Python3** by running the installer.
 * All defaults are okay.
-* When it asks if it should automatically add to the path, say `yes`.
+* When it asks if it should automatically add to the path, say **`No`**.
 
-**3. Add python to the MSYS2 path**
-* open an MSYS2 terminal (Windows menu, type `msys2`)
-* open the `.bashrc` file by typing: `notepad .bashrc`
-* A
+**4. Make the terminal aware of python**
+* open the terminal (Windows menu, type `mingw` in search; it's the 64-bit one)
+* open the `.bashrc` file by typing: `start notepad++ .bashrc`
+* Add the following line (copy paste) anywhere in the file, save, and close.
+  * `export PATH=/c/Miniconda3:/c/Miniconda3/Scripts:$PATH`
+* Type `source .bashrc`
 
-The only other difference you will need to be aware of is that on windows you will run MABE from the command line with "MABE.exe" as apposed to "./MABE".
+Continue to [Downloading and Running MABE]()
+
 
 ## Mac OSX Guide to Installing and Configuring Dependencies
 
-**(Coming Soon...)**
+**1. Update OSX** to the latest version through the App Store
+
+**2. Install or Update XCode** to the latest version through the App Store
+
+**3. Install Python3**
+* Download the Miniconda Python3 installer **into your home folder** from [https://conda.io/miniconda.html](https://conda.io/miniconda.html) the one called Python 3.x 64-bit, unless you know you need something else. 
+* Open the terminal by finder or presseing COMMAND+Space: type `terminal` and press enter.
+* In the terminal, type `bash Miniconda` and press the TAB key to finish the rest of the filename, then press enter.
+* The installer will start, press enter key, q key (or read the license to the end), then type `yes` and press enter.
+* It will ask if you want to prepend the install location to PATH; answer **`No`**
+* Allow python to be activated by:
+  * In the terminal, open the bash profile file by typing `open -a TextEdit ~/.bash_profile`
+  * Add the following line at the top of the file `alias mcpython='export PATH="$HOME/Miniconda3/bin:$PATH"' #`
+  * Save and close
+* Restart the terminal
+* Activate python by typing `mcpython`
+* Install required packages by typing `conda install -y numpy matplotlib pandas scipy`
+
+**4. Install Command Line Tools for XCode**
+* Open a terminal
+* type `xcode-select --install` and follow the prompts to install the command line tools.
+
+Continue to [Downloading and Running MABE]()
 
 ## Linux Guide to Installing and Configuring Dependencies
 
-**(Coming Soon...)**
+If you're running linux, then most everything should be pretty easy.
+* Make sure you have python3 available: in a terminal try `python --version` or `python3 --version` to check which version you have. Try both. If neither is v3, then install python3 by your favorite means.
+* Make sure to install the required python packages listed under 'dependencies' at the top of this guide.
+* Make sure you are running GCC at least v6.2. If not, then upgrade by your favorite means: `gcc --version`
+
+Continue to [Downloading and Running MABE]()
 
 ## Downloading and Running MABE
 In order to use MABE, you must first download the code from github.
@@ -136,7 +174,6 @@ In order to use MABE, you must first download the code from github.
 4. This automatically downloads a compressed version of all of the MABE code.
 5. When the download is complete, open it.
 6. You should see a window with one folder called "FIX ME". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
-
 
 ### Compiling Mabe
 In order to run MABE, you must create an executable by compiling the code. You can choose to compile MABE on the command line or with a program.<BR>
