@@ -12,10 +12,10 @@ In order to use some functions of MABE (the build tool and graphing), you will n
 
 You will need a way to edit c++ code files, and a compiler to convert them into computer programs.
 Choose one and follow that portion of the guide below. Once finished, continue to [Installing Python on Windows](#installing-python3-on-windows):
-* **Dev-C++ and the MinGW compiler** (*recommended*) [Jump to guide](#installing-dev-c-mingw-and-terminal-on-windows)
-  - Typical installs require &lt;1.2 GB of hard disk space (99% of this is for the compiler tools)
-* **Microsoft Visual Studio 2017** (compiler included) [Jump to guide](#installing-microsoft-visual-studio-2017--terminal-on-windows)
+* **Microsoft Visual Studio 2017** (*easier to set up, but a much longer download*) [Jump to guide](#installing-microsoft-visual-studio-2017--terminal-on-windows)
   - Typical installs require 20-50 GB of hard disk space ([system requirements](https://www.visualstudio.com/en-us/productinfo/vs2017-system-requirements-vs))
+* **Dev-C++ and the MinGW compiler** (*a much smaller download, but a few more setup steps*) [Jump to guide](#installing-dev-c-mingw-and-terminal-on-windows)
+  - Typical installs require &lt;1.2 GB of hard disk space (99% of this is for the compiler tools)
 
 ### Installing Dev-C++, MinGW, and Terminal on Windows
 
