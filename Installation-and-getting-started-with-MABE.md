@@ -177,17 +177,20 @@ In order to use MABE, you must first download the code from github.
 6. You should see a window with one folder called "FIX ME". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
 
 ### Compiling Mabe
-In order to run MABE, you must create an executable by compiling the code. You can choose to compile MABE on the command line or with a program.<BR>
-[Click here to set up MABE from the command line](Setup-Command-Line)<BR>
-[Click here to set up MABE with Xcode](Setup-Xcode)<BR>
-[Click here to set up MABE with Visual Studio](Setup-Visual-Studio)<BR>
+In order to run MABE, you must create an executable by compiling the code. You can choose to compile MABE on the command line or with a program. Popular editors will often know how to use a compiler for you, so to make this easier there is a tool called `MBuild` which will create a project file for your editor of choice.<BR>
+* See the options by running `python PythonTools/MBuild.py -h` where 'h' stands for 'help'.
+* Now generate your project if using:
+  * Visual Studio: `python PythonTools/MBuild.py -g vs`
+  * XCode: `python PythonTools/MBuild.py -g xcode`
+  * Dev-c++: `python PythonTools/MBuild.py -g devcpp`
+  * and so on.
+* Open the generated project file named `MABE` that now exists in the same folder by double-clicking it.
+* Using your IDE to start the compiler and create the executable. This is usually under the `Build` or `Project` menu and is usually called `Build`.
  
 ### Running MABE
 Navigate to the directory containing your MABE executable and enter the following on the command line:
 <pre>./MABE</pre>
-or, if you are on a windows computer:
-<pre>MABE.exe</pre>
-In either case you should see something like this:
+you should see something like this:
 <pre>
 
 
