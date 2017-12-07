@@ -38,7 +38,9 @@ pacman -Syu --noconfirm
 * Open msys2 again to type more commands.
 ```bash
 pacman -Syu --noconfirm
-pacman -S --needed --noconfirm git base-devel mingw-w64-x86_64-toolchain gdb man nano vim emacs
+pacman -S --needed --noconfirm git \
+base-devel mingw-w64-x86_64-toolchain \
+gdb man nano vim emacs
 ```
 * Close the window.
 * **Important** Any time you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
@@ -94,7 +96,8 @@ pacman -Syu --noconfirm
 * Open msys2 again to type more commands.
 ```bash
 pacman -Syu --noconfirm
-pacman -S --needed --noconfirm git man nano vim emacs
+pacman -S --needed --noconfirm git \
+man nano vim emacs
 ```
 * Close the window.
 * **Important** Any time you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
