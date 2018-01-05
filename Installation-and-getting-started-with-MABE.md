@@ -2,31 +2,75 @@
 MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials on line (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, and run programs before you go to the next step.
 
 ### Dependencies
-If you have the dependencies below already and know what you're doing, then continue to [Downloading and Running](#downloading-and-running-mabe), but most users will just follow these guides linked below: [Windows Guide](#windows-guide-to-installing-and-configuring-the-dependencies), [Mac OSX Guide](#mac-osx-guide-to-installing-and-configuring-dependencies), or the [Linux Guide](#linux-guide-to-installing-and-configuring-dependencies)
-* A linux-like **terminal**.
-* **Python3** (installation will be covered in the section of this guide for your computer)
-In order to use some functions of MABE (the build tool and graphing), you will need to install python v3. Specifically you will need the following libraries if you are providing your own python: `matplotlib`, `pandas`, `numpy`, and `scipy`.
-* **C++14 Compiler**
+Mabe requires a set of software to be installed. The following sections detail which software to install and how to configure them. Pick and follow the appropriate guide for your system below: 
+* [Windows Guide](#windows-guide-to-installing-and-configuring-the-dependencies)
+* [Mac OSX Guide](#mac-osx-guide-to-installing-and-configuring-dependencies)
+* [Linux Guide](#linux-guide-to-installing-and-configuring-dependencies)
+
+_For experienced users, the following is the required software._
+* _A linux-like **terminal**._
+* _**Python3** (installation will be covered in the section of this guide for your computer)_
+_In order to use some functions of MABE (the build tool and graphing), you will need to install python v3. Specifically you will need the following libraries if you are providing your own python: `matplotlib`, `pandas`, `numpy`, and `scipy`._
+* _**C++14 Compiler**_
 
 ## **Windows** Guide to Installing and Configuring the Dependencies
 
 You will need a way to edit c++ code files, and a compiler to convert them into computer programs.
-Choose one and follow that portion of the guide below. Once finished, continue to [Installing Python on Windows](#installing-python3-on-windows):
+There are two ways to achieve this; pick whichever one suits your needs:
 * **Microsoft Visual Studio 2017** (*easier to set up, but a much longer download*) [Jump to guide](#installing-microsoft-visual-studio-2017--terminal-on-windows)
   - Typical installs require 20-50 GB of hard disk space ([system requirements](https://www.visualstudio.com/en-us/productinfo/vs2017-system-requirements-vs))
 * **Dev-C++ and the MinGW compiler** (*a much smaller download, but a few more setup steps*) [Jump to guide](#installing-dev-c-mingw-and-terminal-on-windows)
   - Typical installs require &lt;1.2 GB of hard disk space (99% of this is for the compiler tools)
 
+### Installing Microsoft Visual Studio 2017 & Terminal on Windows
+
+**1. Install Visual Studio 2017**
+* Download the **Community Edition** from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
+* Run the installer and...
+* When asked about which Workloads to install (optional components), select **Desktop development with C++** and continue to the next step.
+
+**2. Install MSYS2 (GCC 7.x)**
+* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version, in which case edit the follow commands as necessary [rare].
+* Run the installer and...
+* All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
+* Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
+* Run the following commands (copy and paste them).
+
+```bash
+pacman -Syu --noconfirm
+```
+* Now close the window (you may need to kill the application).
+* Open msys2 again to type more commands.
+```bash
+pacman -Syu --noconfirm
+pacman -S --needed --noconfirm git \
+man nano vim emacs
+```
+* Close the window.
+* **Important** Any time you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
+* Continue to the next step.
+
+**3. Set the default home directory** to be the same as your usual one. This is optional, but if you skip this then you can only access your Windows home directory by typing `cd /c/Users/YOURNAME` (where your should replace `YOURNAME` with your username). After making this change, you can access your home directory by typing `cd ~` and it will be the default directory when you open the terminal.
+* Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
+* Type `SystemPropertiesAdvanced` and click OK
+* Click the Environment Variables button near the bottom.
+* Click the New... button in the upper half of the window.
+* Type `HOME` and `%USERPROFILE%` for Variable Name and Variable Value respectively.
+* Click OK on all the windows to close them.
+
+Continue to [Installing Python on Windows](#installing-python3-on-windows)
+
 ### Installing Dev-C++, MinGW, and Terminal on Windows
 
-**1. Download**
-* Download the Dev-C++ IDE from [http://www.bloodshed.net/dev/devcpp.html](http://www.bloodshed.net/dev/devcpp.html) (2.4 MB) Be sure to get the version _executable only_ *without* MinGW (because you'll install a necessary much more recent version using MSYS2)
-* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version, in which case edit the follow commands as necessary [rare].
-
-**2. Install Dev-C++**
+**1. Install Dev-C++**
+* Download the Dev-C++ IDE (the one WITHOUT compiler!) from [http://orwelldevcpp.blogspot.com](http://sourceforge.net/projects/orwelldevcpp/files/Setup%20Releases/Dev-Cpp%205.11%20No%20Compiler%20Setup.exe/download) (2 MB) Be sure to get the version _executable only_ *without* MinGW (because you'll install a necessary much more recent version using MSYS2)
+* Run the installer and...
 * All defaults are okay. Just say 'Yes' or 'OK' to everything.
+* Continue to the next step.
 
-**3. Install MSYS2 (GCC 7.x)**
+**2. Install MSYS2 (GCC 7.x)**
+* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version, in which case edit the follow commands as necessary [rare].
+* Run the installer and...
 * All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
 * Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
 * Run the following commands (copy and paste them).
@@ -44,88 +88,53 @@ gdb man nano vim emacs
 ```
 * Close the window.
 * **Important** Any time you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
+* Continue to the next step.
 
-**4. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
+**3. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
 * Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
 * Type `SystemPropertiesAdvanced` and click OK
 * Click the Environment Variables button near the bottom.
 * Click the New... button in the upper half of the window.
 * Type `HOME` and `%USERPROFILE%` for Variable Name and Variable Value respectively.
 * Click OK on all the windows to close them.
+* Continue to the next step.
 
-**5. Configure Dev-C++** to work with the latest MinGW compiler
+**4. Configure Dev-C++** to work with the latest MinGW compiler
 * Open Dev-C++ and set up any first-time preferences to your liking.
 * If it doesn't ask you about a compiler, then open the window by clicking on:
   - Tools > Compiler Options...
 * Click the right-most plus button, the tooltip for this button says "*add a compiler set by folder*"
 * Locate the msys64 folder (where you installed it; usually `C:\msys64`), and select the mingw64 folder inside it, then click OK.
-* Click the Directories tab.
-* Click the lower-right browse-for-folder icon and navigate to and select msys64/usr/bin (usually `C:\msys64\usr\bin`).
-* Click Add.
 * Click the Programs tab.
-* Change `mingw32-make.exe` to `make.exe`
+* Change `mingw32-make.exe` to be the full path which by default is `C:\msys64\usr\bin\make.exe` unless you changed it during install.
 * Click Okay.
+* Continue to the next step.
 
-**6. Verify Everything Works**
+**5. Verify Everything Works**
 * In Dev-C++, go to `File` &gt; `New` &gt; `Project`
 * Select the Tab named `Console`
 * Pick `Hello World` and name the project something. Click Okay.
 * Press F11 to initiate both a compile & run. (See Execute Menu for the associated menu item)
 * You should see the program run and say `hello world` on the screen meaning your environment is setup correctly.
 
-Continue to [Installing Python on Windows](#installing-python3-on-windows)
-
-### Installing Microsoft Visual Studio 2017 & Terminal on Windows
-
-**1. Download**
-* Download the **Community Edition** from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
-* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version, in which case edit the follow commands as necessary [rare].
-
-**2. Install Visual Studio 2017**
-* When asked about which Workloads to install (optional components), select **Desktop development with C++** and continue.
-
-**3. Install MSYS2 (GCC 7.x)**
-* All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
-* Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
-* Run the following commands (copy and paste them).
-
-```bash
-pacman -Syu --noconfirm
-```
-* Now close the window (you may need to kill the application).
-* Open msys2 again to type more commands.
-```bash
-pacman -Syu --noconfirm
-pacman -S --needed --noconfirm git \
-man nano vim emacs
-```
-* Close the window.
-* **Important** Any time you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
-
-**4. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
-* Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
-* Type `SystemPropertiesAdvanced` and click OK
-* Click the Environment Variables button near the bottom.
-* Click the New... button in the upper half of the window.
-* Type `HOME` and `%USERPROFILE%` for Variable Name and Variable Value respectively.
-* Click OK on all the windows to close them.
-
-Continue to [Installing Python on Windows](#installing-python3-on-windows)
+Continue to [Installing Python3 on Windows](#installing-python3-on-windows)
 
 ### Installing Python3 on Windows
 
-**1. Download**
-* Download the Miniconda Python3 installer from [https://conda.io/miniconda.html](https://conda.io/miniconda.html) the one called Python 3.x 64-bit, unless you know you need something else. 
+**1. Install Notepad++**.
 * Download the Notepad++ text editor from [https://notepad-plus-plus.org/download](https://notepad-plus-plus.org/download), the one called *Notepad++ Installer 64-bit x64*.
-
-**2. Install Notepad++** by running the installer.
+* Run the installer and...
 * All defaults are okay. You can disable context menu integration if you don't want it to show on right-clicked files.
+* Continue to the next step.
 
-**3. Install Python3** by running the installer.
+**2. Install Python3**.
+* Download the Miniconda Python3 installer from [https://conda.io/miniconda.html](https://conda.io/miniconda.html) the one called Python 3.x 64-bit, unless you know you need something else. 
+* Run the installer and...
 * All defaults are okay.
 * When it asks if it should automatically add to the path, say **`No`**.
+* Continue to the next step.
 
-**4. Make the terminal aware of python**
+**3. Make the terminal aware of python**
 * open the terminal (Windows menu, type `mingw` in search; it's the 64-bit one)
 * open the `.bashrc` file by typing: `start notepad++ .bashrc`
 * Add the following line (copy paste) anywhere in the file, save, and close.
