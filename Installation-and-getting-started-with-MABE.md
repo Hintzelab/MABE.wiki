@@ -138,7 +138,7 @@ Continue to [Installing Python3 on Windows](#installing-python3-on-windows)
 * open the terminal (Windows menu, type `mingw` in search; it's the 64-bit one)
 * open the `.bashrc` file by typing: `start notepad++ .bashrc`
 * Add the following line (copy paste) anywhere in the file, save, and close.
-  * `export PATH=/c/Miniconda3:/c/Miniconda3/Scripts:$PATH`
+  * `export PATH=/c/USERS/[YOUR USER NAME]/Miniconda3:/c/USERS/[YOUR USER NAME]/Miniconda3/Scripts:$PATH`
 * Type `source .bashrc`
 
 Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
