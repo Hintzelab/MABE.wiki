@@ -136,10 +136,11 @@ Continue to [Installing Python3 on Windows](#installing-python3-on-windows)
 
 **3. Make the terminal aware of python**
 * open the terminal (Windows menu, type `mingw` in search; it's the 64-bit one)
-* open the `.bashrc` file by typing: `start notepad++ .bashrc`
+* open the `.bash_profile` file by typing: `start notepad++ .bash_profile`
 * Add the following line (copy paste) anywhere in the file, save, and close.
-  * `export PATH=/c/USERS/[YOUR USER NAME]/Miniconda3:/c/USERS/[YOUR USER NAME]/Miniconda3/Scripts:$PATH`
-* Type `source .bashrc`
+  * `export PATH=/c/Users/[YOUR USER NAME]/Miniconda3:/c/Users/[YOUR USER NAME]/Miniconda3/Scripts:$PATH`
+  * An example: `export PATH=/c/Users/Carmack/Miniconda3:/c/Users/Carmack/Miniconda3/Scripts:$PATH`
+* Type `source .bash_profile`
 
 Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
 
@@ -175,7 +176,8 @@ Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
 If you're running linux, then most everything should be pretty easy.
 * Make sure you have python3 available: in a terminal try `python --version` or `python3 --version` to check which version you have. Try both. If neither is v3, then install python3 by your favorite means.
 * Make sure to install the required python packages listed under 'dependencies' at the top of this guide.
-* Make sure you are running GCC at least v6.2. If not, then upgrade by your favorite means: `gcc --version`
+* Make sure you are running GCC at least v6.2 and the g++ package. If not, then upgrade by your favorite means: `gcc --version`.
+* On debian-like systems, the install command is `sudo apt-get install g++` though you may need to update first `sudo apt-get update`
 
 Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
 
