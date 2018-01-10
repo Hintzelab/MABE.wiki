@@ -4,10 +4,6 @@
 [developer contributions](Contributing)<BR>
 <BR>
 [Installation and quick start](Installation-and-getting-started-with-MABE)<BR>
-&nbsp;&nbsp;[Setting up from cmd line](Setup-Command-Line)<BR>
-&nbsp;&nbsp;[Setting up a Xcode project](Setup-Xcode)<BR>
-&nbsp;&nbsp;[Setting up a Visual Studio project](Setup-Visual-Studio)<BR><BR>
-&nbsp;&nbsp;[Notes on updating MABE](Updating-Mabe)<BR>
 <BR>
 Using MABE<BR>
 &nbsp;&nbsp;[Using Settings Files](Installation-and-getting-started-with-MABE#generating-settings-files)<BR>
