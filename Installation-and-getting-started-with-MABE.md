@@ -188,7 +188,7 @@ In order to use MABE, you must first download the code from github.
 3. A drop down menu will appear-- click on "Download ZIP"<BR>
 4. This automatically downloads a compressed version of all of the MABE code.
 5. When the download is complete, open it.
-6. You should see a window with one folder called "FIX ME". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
+6. Inside, you should see a single folder called "MABE-master". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
 
 ### Compiling Mabe
 In order to run MABE, you must create an executable by compiling the code. You can choose to compile MABE on the command line or with a program. Popular editors will often know how to use a compiler for you, so to make this easier there is a tool called `MBuild` which will create a project file for your editor of choice.<BR>
@@ -199,11 +199,11 @@ In order to run MABE, you must create an executable by compiling the code. You c
   * Dev-c++: `python PythonTools/MBuild.py -g devcpp`
   * and so on.
 * Open the generated project file named `MABE` that now exists in the same folder by double-clicking it.
-* Using your IDE to start the compiler and create the executable. This is usually under the `Build` or `Project` menu and is usually called `Build`.
+* Using your IDE, start the compiler and create the executable. This is usually under the `Build` or `Project` menu and is usually called `Build`.
  
 ### Running MABE
-Navigate to the directory containing your MABE executable and enter the following on the command line:
-<pre>./MABE</pre>
+Open the terminal ("Msys minGW-64 bit" on Windows). Navigate to the directory containing your MABE executable and enter the following on the command line:
+<pre>./mabe</pre>
 you should see something like this:
 <pre>
 
