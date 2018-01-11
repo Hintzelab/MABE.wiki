@@ -187,13 +187,21 @@ Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
 In order to use MABE, you must first download the code from GitHub. In these instructions, you will simply be downloading the git repository. (If you want to be able to make git commits - don't worry if you don't know what that means - then you will want to follow the instructions here: [developer contributions](Contributing))
 1. Go to the GitHub page for MABE: <a href="https://github.com/Hintzelab/MABE/">https://github.com/Hintzelab/MABE</a> 
 2. Click on the button labeled "Clone or download" on the right side of the screen.
-3. A drop down menu will appear-- click on "Download ZIP"<BR>
+3. A drop-down menu will appear-- click on "Download ZIP"<BR>
 4. This automatically downloads a compressed version of all of the MABE code.
-5. When the download is complete, open it.
-6. Inside, you should see a single folder called "MABE-master". Click and drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
+5. When the download is complete, open it (it should appear at the bottom of the web browser, if not, you will need to find it in the downloads folder).
+6. Once you open the download, you should see a single folder called "MABE-master". Drag this folder to your desktop (or where ever you would like to keep MABE on your computer.)
 
 ### Compiling Mabe
-In order to run MABE, you must create an executable by compiling the code. You can choose to compile MABE on the command line or with a program. Popular editors will often know how to use a compiler for you, so to make this easier there is a tool called `MBuild` which will create a project file for your editor of choice.<BR>
+In order to run MABE, you must first create an executable by compiling the code. You can choose to compile MABE on the command line or with a program (i.e. an Interactive Development Environment or an IDE). IDEs know how to compile code and they can help edit code.
+
+You should use the IDE option if you are on a PC, you want to be able to edit code.
+You should use command line option if you are not on a PC and you just want to run MABE.
+
+## Compiling MABE on the command line
+
+
+`MBuild` which will create a project file for your editor of choice.<BR>
 * See the options by running `python PythonTools/MBuild.py -h` where 'h' stands for 'help'.
 * Now generate your project if using:
   * Visual Studio: `python PythonTools/MBuild.py -g vs`
