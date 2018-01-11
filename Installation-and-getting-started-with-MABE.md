@@ -1,5 +1,5 @@
 ### Before we get started...
-MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials on line (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, and run programs before you go to the next step.
+MABE is a command line program (at least for now) which means that you use it from the command line. If you are not familiar with working on the command line there are many tutorials online (e.g. www.davidbaumgold.com/tutorials/command-line/). You should be able to navigate directories, and run programs before you go to the next step.
 
 ### Dependencies
 Mabe requires a set of software to be installed. The following sections detail which software to install and how to configure them. Pick and follow the appropriate guide for your system below: 
@@ -32,10 +32,10 @@ There are two ways to achieve this; pick whichever one suits your needs:
 * When asked about which Workloads to install (optional components), select **Desktop development with C++** and continue to the next step.
 
 **2. Install MSYS2 (GCC 7.x)**
-* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version, in which case edit the follow commands as necessary [rare].
+* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32-bit version, in which case edit the following commands as necessary [rare].
 * Run the installer and...
 * All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
-* Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
+* Select 'Run MSYS2' on the final screen, or launch it using the shortcut installed in Start.
 * Run the following commands (copy and paste them).
 
 ```bash
@@ -49,7 +49,7 @@ pacman -S --needed --noconfirm git \
 man nano vim emacs
 ```
 * Close the window.
-* **Important** Any time you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
+* **Important** Anytime you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
 * Continue to the next step.
 
 **3. Set the default home directory** to be the same as your usual one. This is optional, but if you skip this then you can only access your Windows home directory by typing `cd /c/Users/YOURNAME` (where your should replace `YOURNAME` with your username). After making this change, you can access your home directory by typing `cd ~` and it will be the default directory when you open the terminal.
@@ -71,10 +71,10 @@ Continue to [Installing Python on Windows](#installing-python3-on-windows)
 * Continue to the next step.
 
 **2. Install MSYS2 (GCC 7.x)**
-* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32 bit version, in which case edit the follow commands as necessary [rare].
+* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32-bit version, in which case edit the following commands as necessary [rare].
 * Run the installer and...
 * All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
-* Select 'Run MSYS2' on the final screen, or luanch it using the shortcut installed in Start.
+* Select 'Run MSYS2' on the final screen, or launch it using the shortcut installed in Start.
 * Run the following commands (copy and paste them).
 
 ```bash
@@ -200,23 +200,32 @@ You should use command line option if you are not on a PC and you just want to r
 
 #### Compiling MABE on the command line
 
+* Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
+* on the command line type:
+<pre>pythonTools/mbuild.py</pre>
+* mbuild will compile MABE, when it's done, go to [running-mabe](#running-mabe)
 
-`MBuild` which will create a project file for your editor of choice.<BR>
-* See the options by running `python PythonTools/MBuild.py -h` where 'h' stands for 'help'.
+#### Compiling MABE with an IDE
+
+`mbuild` can be used create a project file for your editor of choice.<BR>
+* Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
+* See the IDE options by running `python pythonTools/mbuild.py -h` where 'h' stands for 'help'.
 * Now generate your project if using:
-  * Visual Studio: `python PythonTools/MBuild.py -g vs`
-  * XCode: `python PythonTools/MBuild.py -g xcode`
-  * Dev-c++: `python PythonTools/MBuild.py -g devcpp`
+  * Visual Studio: `python pythonTools/mbuild.py -g vs`
+  * XCode: `python pythonTools/mbuild.py -g xcode`
+  * Dev-c++: `python pythonTools/mbuild.py -g devcpp`
   * and so on.
-* Open the generated project file named `MABE` that now exists in the same folder by double-clicking it.
+* Open the generated project file named `MABE.*` (the name will depend on the IDE) that now exists in the same folder by double-clicking it in a file browser or opening it from within your IDE.
+* configure your IDE (if you are using visual studio, change x84 to x64 and change Debug to Release) 
 * Using your IDE, start the compiler and create the executable. This is usually under the `Build` or `Project` menu and is usually called `Build`.
  
 ### Running MABE
 Open the terminal ("Msys minGW-64 bit" on Windows). Navigate to the directory containing your MABE executable and enter the following on the command line:
 <pre>./mabe</pre>
-you should see something like this:
+unless you are on a PC and compiled with visual studio, then it's:
+<pre>x64/Release/mabe.exe</pre>
+you should see:
 <pre>
-
 
 	MM   MM      A       BBBBBB    EEEEEE
 	MMM MMM     AAA      BB   BB   EE
@@ -227,106 +236,162 @@ you should see something like this:
 	Modular    Agent      Based    Evolver
 
 
-	http://hintzelab.msu.edu/MABE
+	https://github.com/HintzeLab/MABE
 
 
 	for help run MABE with the "-h" flag (i.e. ./MABE -h).
 
 Using Random Seed: 101
-BerryWorld requires brains with at least 7 nodes.
-    4 Inputs	 nodes 0 to 3
-    3 Outputs	 nodes 4 to 6
-The default group is a population of 100 organisms with Circular<char> genomes and Markov brains.
-Using GA Optimizer
-Using Default Archivist
 
-update: 0   maxFitness: 2.53333
-update: 1   maxFitness: 2.66667
-update: 2   maxFitness: 35.2
-update: 3   maxFitness: 41.1333
-update: 4   maxFitness: 38.9333
-update: 5   maxFitness: 42
-update: 6   maxFitness: 41.8
-update: 7   maxFitness: 39.6
-update: 8   maxFitness: 43.8667
-update: 9   maxFitness: 46.5333
-update: 10   maxFitness: 45.8
-update: 11   maxFitness: 44.4
-update: 12   maxFitness: 47.0667
-update: 13   maxFitness: 44.4
-update: 14   maxFitness: 45.8
-update: 15   maxFitness: 47
-update: 16   maxFitness: 43.8667
-update: 17   maxFitness: 47.2667
-update: 18   maxFitness: 47.4667
-update: 19   maxFitness: 45.9333
-update: 20   maxFitness: 47.4667
+Building group with name space: root::
+
+ building brains...
+  found brain: root::
+    ... building a CGP brain using root:: name space.
+    ..... this brain requires genomes: root::  
+
+ building genomes...
+  found genome: root::
+    ... building a Circular genome using root:: name space.
+
+Finished Building Group: root::   Group name space: root::
+  population size: 100     Optimizer: Simple     Archivist: LODwAP
+
+
+  You are running MABE in run mode.
+
+update: 0   max = 6.000000   ave = 1.810000
+update: 1   max = 6.000000   ave = 2.780000
+update: 2   max = 6.000000   ave = 3.420000
+update: 3   max = 7.000000   ave = 3.750000
+update: 4   max = 7.000000   ave = 4.170000
+update: 5   max = 7.000000   ave = 4.400000
+update: 6   max = 7.000000   ave = 4.760000
+update: 7   max = 7.000000   ave = 4.920000
+update: 8   max = 7.000000   ave = 5.190000
+update: 9   max = 7.000000   ave = 5.480000
+update: 10   max = 7.000000   ave = 5.540000
+update: 11   max = 7.000000   ave = 5.800000
+update: 12   max = 7.000000   ave = 5.730000
+update: 13   max = 8.000000   ave = 5.750000
+update: 14   max = 8.000000   ave = 5.750000
+update: 15   max = 8.000000   ave = 5.890000
+update: 16   max = 8.000000   ave = 5.900000
+update: 17   max = 8.000000   ave = 5.950000
+update: 18   max = 8.000000   ave = 6.070000
+update: 19   max = 8.000000   ave = 6.150000
+update: 20   max = 8.000000   ave = 6.090000
+update: 21   max = 8.000000   ave = 6.320000
+update: 22   max = 8.000000   ave = 6.540000
+update: 23   max = 8.000000   ave = 6.750000
+update: 24   max = 8.000000   ave = 6.760000
+update: 25   max = 8.000000   ave = 6.910000
+update: 26   max = 8.000000   ave = 6.910000
+update: 27   max = 8.000000   ave = 7.000000
+update: 28   max = 8.000000   ave = 7.080000
+update: 29   max = 8.000000   ave = 6.910000
+update: 30   max = 8.000000   ave = 7.080000
+update: 31   max = 8.000000   ave = 7.140000
+update: 32   max = 8.000000   ave = 7.230000
+update: 33   max = 8.000000   ave = 7.170000
+update: 34   max = 8.000000   ave = 7.230000
+update: 35   max = 8.000000   ave = 7.140000
+update: 36   max = 9.000000   ave = 7.290000
+update: 37   max = 9.000000   ave = 7.360000
+update: 38   max = 9.000000   ave = 7.230000
+update: 39   max = 9.000000   ave = 7.360000
+update: 40   max = 8.000000   ave = 7.200000
+update: 41   max = 8.000000   ave = 7.190000
+update: 42   max = 8.000000   ave = 7.180000
+update: 43   max = 8.000000   ave = 7.180000
+update: 44   max = 8.000000   ave = 7.200000
+update: 45   max = 8.000000   ave = 7.060000
+update: 46   max = 8.000000   ave = 6.960000
+update: 47   max = 8.000000   ave = 6.910000
+update: 48   max = 8.000000   ave = 6.900000
+update: 49   max = 8.000000   ave = 6.740000
+update: 50   max = 8.000000   ave = 6.540000
+update: 51   max = 8.000000   ave = 6.650000
+update: 52   max = 8.000000   ave = 6.810000
+update: 53   max = 8.000000   ave = 6.730000
+update: 54   max = 8.000000   ave = 6.580000
+update: 55   max = 8.000000   ave = 6.590000
+update: 56   max = 8.000000   ave = 6.700000
+update: 57   max = 8.000000   ave = 6.750000
+update: 58   max = 8.000000   ave = 6.780000
+update: 59   max = 8.000000   ave = 7.020000
+update: 60   max = 8.000000   ave = 6.920000
+flushing LODwAP: using population[0] as Most Recent Common Ancestor (MRCA)
+Most Recent Common Ancestor/Time to Coalescence was 0 updates ago.
+
 </pre>
 
 ### Output Files
-List the contents of this directory you will see two new files (note on windows, ls = dir).
+List the contents of this directory you will see two new files.
 <pre> 
 > ls
-ave.csv  max.csv  MABE
+pop.csv  max.csv  mabe
 </pre>
-Open ave.csv in your editor of choice. You will see that the first line lists column names and the following lines list values.
+Open pop.csv in your editor of choice. You will see that the first line lists column names and the following lines list values. This file contains the average values for the population at various updates.
 <pre>
-update,score,total,switches,food0,food1,food2,genomeLength,gates,DeterministicGates
-0.000000,0.472000,0.476667,0.003333,148.616667,0.213333,0.263333,10000.000000,6.160000,6.160000
-10.000000,1.800000,1.916667,0.083333,304.516667,1.513333,0.403333,10130.130000,5.730000,5.730000
-20.000000,23.120667,75.106667,37.133333,87.196667,37.526667,37.580000,10160.200000,4.880000,4.880000
+genomeLength_AVE,optimizeValue_AVE,score_AVE,score_VAR,update
+5000.000000,1.810000,1.810000,1.731212,0
+4887.610000,5.540000,5.540000,0.957980,10
+4770.280000,6.090000,6.090000,1.092828,20
+4564.690000,7.080000,7.080000,1.205657,30
+4813.360000,7.200000,7.200000,0.626263,40
+4914.020000,6.540000,6.540000,1.058990,50
 </pre>
-Close ave.csv
+Close pop.csv
 ### Generating Settings Files
 If you run MABE with the '-s' command line option, MABE will generate settings files.
 <pre>./MABE -s</pre>
 If you look at the contents of your directory now, you will see some new settings files. Settings files end with ".cfg"<BR>
 <pre>>ls<BR>
-ave.csv  MABE  settings_organism.cfg
+pop.csv  mabe  settings_organism.cfg
 max.csv  settings.cfg  settings_world.cfg
 </pre>
-Open "settings_world.cfg" and you will see something like this:
+Open "settings.cfg" and you will see something like this:
 <pre>
 % GLOBAL
-  mode = run                               # (string) mode to run MABE in [run,test]
-  outputDirectory = ./                     # (string) where files will be written
-  popSize = 100                            # (int) number of genomes in the populaiton
-  randomSeed = 101                         # (int) seed for random number generator, if -1 random number generator will be seeded randomly
-  updates = 20                             # (int) how long the program will run
+  initPop = 100                              # (string) initial population to start MABE (if it's a number then those many default organisms will be loaded. If it's a file name
+                                             #    with .plf that population loader file is parsed
+  mode = run                                 # (string) mode to run MABE in [run,visualize]
+  outputDirectory = ./                       # (string) where files will be written
+  randomSeed = 101                           # (int) seed for random number generator, if -1 random number generator will be seeded randomly
+  updates = 50                               # (int) how long the program will run
 
 % ARCHIVIST
-  outputMethod = default                   # (string) output method, [default, LODwAP (Line of Decent with Aggressive Pruning), SSwD (SnapShot with Delay)]
+  outputMethod = LODwAP                      # (string) output method, [LODwAP, SSwD, Default]
 
 % ARCHIVIST_DEFAULT
-  aveFileColumns = []                      # (string) data to be saved into average file (must be values that can generate an average). If empty, MABE will try to figure it out
-  aveFileName = pop.csv                    # (string) name of average file (saves population averages)
-  maxFileName = max.csv                    # (string) name of max file (saves data on organism with max "score" as determined by Optimizer)
+  filePrefix = NONE                          # (string) prefix for files saved by this archivst. "NONE" indicates no prefix.
 <etc...>
 </pre>
-The settings files contain all of the possible settings for MABE. Looking through these files is a great way to see what MABE can do.
+The settings files contain all of the possible settings for MABE. Looking through these files is a great way to see what MABE can do. Changing values in these files will change the way that MABE runs.
 ### Loading Settings Files
 If you want MABE to use the parameters settings from files, you must use the "-f" command line option.
 <pre>
-./MABE -f settings.cfg settings_organism.cfg settings_world.cfg
+./mabe -f settings.cfg settings_organism.cfg settings_world.cfg
 </pre>
 or you could run:
 <pre>
-./MABE -f settings*
+./mabe -f settings*
 </pre>
 If a parameter is defined in more than one file, the last instance of the variable will set the parameter. In this case, the order in which the files are listed would matter, and you would not be able to use "settings*".
 ### Command Line Settings
 You can also set parameters on the command line using the "-p" command line option. For example, if you wanted to set the randomSeed to 102, popSize to 240 and the brainType to Wire, you could run the following:
-<pre>./MABE -p GLOBAL-randomSeed 102 GLOBAL-popSize 250 BRAIN-brainType Wire</pre>
+<pre>./MABE -p GLOBAL-randomSeed 102 GLOBAL-initPop 250 BRAIN-brainType Human</pre>
 You can use the "-f" and "-p" options together, parameters set on the command line will overwrite parameters set in files. Additionally, you can use the "-s" option with both "-f" and "-p". The settings files generated will contain the state of parameters after all files and the command line details have been read.
 ### Generating More Data
 Run the following:
 <pre>
-./MABE -p GLOBAL-updates 100
+./mabe -p GLOBAL-updates 100
 </pre>
 ### Generating Graphs
 Now that we have some more data, we can visualize this in a graph.<BR>In order to make graphs you will need to have Python and matplotlib (a graphing package for Python) installed.
-You can find guides online to help install both of these. It is advisable to install the latest version of Python (version 3.0 or later as opposed to 2). Once you have Python and matplotlib, try running: 
-<pre>python PythonTools/MGraph.py</pre>
+You can find guides online to help install both of these. It is advisable to install the latest version of Python (version 3.0 or later as opposed to 2.x). Once you have Python and matplotlib, try running: 
+<pre>python pythonTools/mgraph.py</pre>
 After a few seconds, you should see a couple of plots pop open showing your data.<BR>
 [For more about graphing click here](MGraph)
 ### Go Forth! Do Science!
