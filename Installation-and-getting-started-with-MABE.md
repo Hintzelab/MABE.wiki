@@ -184,7 +184,7 @@ If you're running linux, then most everything should be pretty easy.
 Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
 
 ## Downloading and Running MABE
-In order to use MABE, you must first download the code from github.
+In order to use MABE, you must first download the code from GitHub. In these instructions, you will simply be downloading the git repository. (If you want to be able to make git commits - don't worry if you don't know what that means - then you will want to follow the instructions here: [developer contributions](Contributing))
 1. Go to the GitHub page for MABE: <a href="https://github.com/Hintzelab/MABE/">https://github.com/Hintzelab/MABE</a> 
 2. Click on the button labeled "Clone or download" on the right side of the screen.
 3. A drop down menu will appear-- click on "Download ZIP"<BR>
