@@ -12,6 +12,7 @@ _For experienced users, the following is the required software._
 * _**Python3** (installation will be covered in the section of this guide for your computer)_
 _In order to use some functions of MABE (the build tool and graphing), you will need to install python v3. Specifically you will need the following libraries if you are providing your own python: `matplotlib`, `pandas`, `numpy`, and `scipy`._
 * _**C++14 Compiler**_
+_If you already have the required software you can skip ahead to [Downloading and Running MABE](#downloading-and-running-mabe)_
 
 ## **Windows** Guide to Installing and Configuring the Dependencies
 
@@ -87,10 +88,10 @@ base-devel mingw-w64-x86_64-toolchain \
 gdb man nano vim emacs
 ```
 * Close the window.
-* **Important** Any time you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
+* **Important** Anytime you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
 * Continue to the next step.
 
-**3. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where your should replace `YOURNAME` with your username).
+**3. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where you should replace `YOURNAME` with your username).
 * Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
 * Type `SystemPropertiesAdvanced` and click OK
 * Click the Environment Variables button near the bottom.
