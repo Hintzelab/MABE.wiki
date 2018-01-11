@@ -198,7 +198,7 @@ In order to run MABE, you must first create an executable by compiling the code.
 You should use the IDE option if you are on a PC, you want to be able to edit code.
 You should use command line option if you are not on a PC and you just want to run MABE.
 
-## Compiling MABE on the command line
+#### Compiling MABE on the command line
 
 
 `MBuild` which will create a project file for your editor of choice.<BR>
