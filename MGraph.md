@@ -1,3 +1,6 @@
+# this page is out of data - the command is pythonTools/mgraph.py (most everything else is correct)
+
+
 MABE comes with a Python tool called MGraph.py which can generate graphs from MABE data.
 
 ### Requirements
