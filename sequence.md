@@ -20,7 +20,7 @@ Sequence is primarily used to allow users to define parameters which define thin
 ### For Programmers
 The sequence function signature looks like:
 <pre>
-inline vector/<int/> seq(const string seqStr, int defaultMax = -1, bool addZero = false)
+inline vector$ltint&gt seq(const string seqStr, int defaultMax = -1, bool addZero = false)
 </pre>
 <UL>
 <LI>seqStr is the sequence definition
