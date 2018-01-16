@@ -3,6 +3,8 @@ An organism is a container. Organisms contain one or more [genome](Genomes) and 
 ### Organisms contain:
 <UL>
 <LI>ID - a unique identifier
+<LI>Brains - a list of brains beloinging to this organism
+<LI>Genomes - a list of genomes beloinging to this organism
 <LI>dataMap - a <a href="DataMap">DataMap</a> used to store data for output
 <LI>timeOfBrith - when was this organism created
 <LI>timeOfDeath - when did this orgranism die?
