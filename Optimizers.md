@@ -9,4 +9,4 @@ Optimizers will usually use an <a href="MTree">MTree</a>for the optimizeValue pa
 The primary function of the optimizer is to select parents and produce offspring. Optimizers have full access to the population they are optimizing (including everything in organisms dataMaps). Optimizers add offspring to the current population. This results in a larger population which contains both new and old organisms. This is done so that the Archive process occurs after optimization (so data like the number of offspring can be archived). After the Archive process is done, the Optimizer is called again to clean up the population. The Optimizer must provide a killList which defines the organisms to clean up. In addition, organisms < one update old will not be archived (unless the Archivist is instructed to do so.)
 
 ### Reproduction Asexual and Sexual
-Reproduction is simply the result of calling the makeMutatedOffspringFrom or makeMutatedOffspringFromMany function. See (Organisms)[Organisms] for more on this.
+Reproduction is simply the result of calling the makeMutatedOffspringFrom or makeMutatedOffspringFromMany function. See <a href="Organisms">Organisms</a> for more on this.
