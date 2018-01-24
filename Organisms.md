@@ -13,8 +13,6 @@ An organism is a container. Organisms contain one or more [genome](Genomes) and 
 <LI>parents - a list pointing to this organisms parent(s)
 </UL>
 
-
-# Work In Progress
 <H3>Organism interface</H3>
 <DL>
 <DT><pre>shared_ptr&lt;Organism> makeMutatedOffspringFrom(shared_ptr&lt;Organism> parent)</pre>
@@ -22,3 +20,6 @@ An organism is a container. Organisms contain one or more [genome](Genomes) and 
 <DT><pre>shared_ptr&lt;Organism> makeMutatedOffspringFromMany(vector&lt;shared_ptr&lt;Organism>> from)</pre>
 <DD>creates a new organism by combining features from the parents and applying mutations.
 </DL>
+
+<H3>Genetic Markers</H3>
+We plan to add genetic markers (currently under development in SexyOptimizer) to organisms at some point.
