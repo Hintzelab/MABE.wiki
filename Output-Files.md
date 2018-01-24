@@ -5,7 +5,7 @@ Wile MABE runs it generates data related to each organism. This data is periodic
 ### max.csv
 **max.csv** contains data related to the single organism in the population with the highest "score" (as determined by the <a href="Optimizers">optimizer<a>) at various time points. This file lets you see, in detail, how the best organisms are doing over time.
 ### LOD_data.csv
-**LOD_data.csv** is similar to max.csv, but contains data related to organisms on the line of decent (the collection of progenitors resulting in the current population) of an asexual population. For more on LOD see [Archivists#line-of-descent-with-aggressive-pruning-lodwap](LODwAP).
+**LOD_data.csv** is similar to max.csv, but contains data related to organisms on the line of decent (the collection of progenitors resulting in the current population) of an asexual population. For more on LOD see [LODwAP](Archivists#line-of-descent-with-aggressive-pruning-lodwap).
 ### LOD_organisms.csv files
 **data files** contains data related to the single organism (depending on the [archivist](archivist) and settings being used).<BR><BR>
 **organims files** genome files contain the genomes for either all organisms a population, or some subset (depending on the [archivist](archivist) and settings being used).<BR><BR>
