@@ -13,6 +13,9 @@ Genomes all provide methods to produce mutated copies from single or multiple pa
 <DT><a href="Genome-Multi">Multi-Genome</a>
 <DD>a genome with one or more non-circular chromosomes which can be multi ploidy
 </DL>
+
+<H2>Using Genomes in Code:</H2>
+
 <H3>Genome Handlers</H3>
 <a href="Genome-Handlers">Genome Handlers</a> are created by genomes upon request. A genome may have multiple genome handlers at the same time. Genome Handlers are used to interact with the Genome which created them (reading, writing, etc). In addtion to allowing random access to genomes, genome handlers standardize the interface between genomes and the rest of the code.
 <H3>Mutations</H3>
