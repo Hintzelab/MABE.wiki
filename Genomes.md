@@ -35,22 +35,3 @@ When sexual reproduction is invoked then either crossover or recombination is us
 
 <H3>Genome Handlers</H3>
 <a href="Genome-Handlers">Genome Handlers</a> are created by genomes upon request. A genome may have multiple genome handlers at the same time. Genome Handlers are used to interact with the Genome which created them (reading, writing, etc). In addition to allowing random access to genomes, genome handlers standardize the interface between genomes and the rest of the code. Any module that works will genomes will likely do so through a handler.
-<H4>Create a Genome Handler</H4>
-assuming that we have shared_ptr<AbstractGenome> genome
-<pre>auto genomeHandler = genome->newHandler(genome, true);</pre>
-will create a handler pointing to the first site in genome
-(note: unfortunately we must pass genome into the function so that the handler can have a shared pointer to its genome)
-
-<H4>Write to a Genome Handler</H4>
-This will read an int from the genome in the range of [0,10] and advance the handler on the genome
-<pre>aut value = genomeHandler->readInt(0, 10);</pre>
-This will read a doublefrom the genome in the range of [-1.5,2.0) and advance the handler on the genome
-<pre>aut value = genomeHandler->readDouble(-1.5, 2.0);</pre>
-
-<H4>Read from a Genome Handler</H4>
-This will write a 3 to the genome in the range of [0,10,3] and advance the handler on the genome
-<pre>aut value = genomeHandler->writeInt(0, 10, 3);</pre>
-This will write .23 to the genome in the range of [-1.5,2) and advance the handler on the genome
-<pre>aut value = writeDouble->readDouble(-1.5, 2.0,0.23);</pre>
-
-for now, if you need additional genome handler options, check out the genomes .h file or contact us for help!
