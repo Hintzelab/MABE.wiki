@@ -1,13 +1,15 @@
-MABE generates csv format output files
+Wile MABE runs it generates data related to each organism. This data is periodically saved by an [archivist](archivist) in csv format output files. In addition, depending on the modules and setting in use, non-archivist data files may be saved. The names of files saved by archivists follow certain rules:
 
-### "RealTime" data files - pop.csv and max.csv
-**pop.csv** and **max.csv** contain "real time" information. That is, they contain raw data with the state of a population at the time when data was recorded.<BR><BR>
-**pop.csv** contains data with population averages for various values. The contents of the file are ordered by update. The data saved to the pop.csv file are automatically determined by MABE (each component of MABE tells the Archivist what data they think is interesting). If you wish to display a different set of data in pop.csv you can change this with the <a href="Archivists">archivist<a> parameter "popFileColumns". The data in pop.csv must be average-able (i.e. a list of actions is not averaged and so cannot be written to pop.csv) <BR><BR>
-**max.csv** contains all statistics related to the single organism in the population with the highest "score" (which is determined by the <a href="Optimizers">optimizer<a>. If more than one organism shares the highest score, then one is chosen at random. The contents of the file are ordered by update.
-### data and genome files
-**data files** data files contain the same information as the max.csv files but do so for either all organisms in a population or some subset (depending on the [archivist](archivist) and settings being used).<BR><BR>
-**genome files** genome files contain the genomes for either all organisms a population, or some subset (depending on the [archivist](archivist) and settings being used).<BR><BR>
-**snapshotData and snapshotGenome files** these files are produced if you have switched on writeSnapshotDataFiles and/or writeSnapshotGenomeFiles in the default archivist. These files contain data and/or genomes for all organisms in the population.
+### pop.csv
+**pop.csv** contains population averages for a subset of data at various time points. The data saved to the pop.csv file are automatically determined by MABE (each component of MABE tells the Archivist what data they think is interesting). This file provides a curated view of the evolving population over time.<BR><BR>
+### max.csv
+**max.csv** contains data related to the single organism in the population with the highest "score" (as determined by the <a href="Optimizers">optimizer<a>) at various time points. This file lets you see, in detail, how the best organisms are doing over time.
+### LOD_data.csv
+**LOD_data.csv** is similar to max.csv, but contains data related to organisms on the line of decent (the collection of progenitors resulting in the current population) of an asexual population. For more on LOD see [Archivists#line-of-descent-with-aggressive-pruning-lodwap](LODwAP).
+### LOD_organisms.csv files
+**data files** contains data related to the single organism (depending on the [archivist](archivist) and settings being used).<BR><BR>
+**organims files** genome files contain the genomes for either all organisms a population, or some subset (depending on the [archivist](archivist) and settings being used).<BR><BR>
+**snapshot_data and snapshot_organism files** these files are produced if you have switched on writeSnapshotDataFiles and/or writeSnapshotGenomeFiles in the default archivist. These files contain data and/or genomes for all organisms in the population.
 </DL> 
 
 ### Line of Decent vs. Snapshot and Snapshot with Delay files
