@@ -1,12 +1,4 @@
-In the simplest terms, worlds evaluate organisms. Before we get into details, there are some broad classifications that are useful to understand.
-
-### Single vs. Multi Organism
-<DL>
-<DT>Worlds that evaluate one organism at a time
-<DD>The world is passed one organism at a time to evaluate. Organisms do not affect each other (i.e. a rat in a maze).
-<DT>Worlds that evaluate multiple organisms concurrently
-<DD>Organisms may or may not be able to sense one another, but even if they can not, they may interact by changing world state. Generally, during a world update, each organism is updated once (in a random order). It is also possible to run concurrent worlds such that during a single brain update, an organisms' brain may only partially update (in which case the world would need to include something like a scheduler which manages organisms updates, determines when world events and possibly archiving will occur.)
-</DL>
+In the simplest terms, worlds evaluate organisms. Before we get into details, there are is a broad classifications that are useful to understand.
 
 ### Single vs. Multi Generation
 <DL>
@@ -17,33 +9,18 @@ In the simplest terms, worlds evaluate organisms. Before we get into details, th
 <UL>
 <LI>if an organism has collected a sufficient number of resources they will divide 
 <LI>if two organisms co-locate and both have indicated a willingness to mate with some output pattern, an offspring will be generated
-<LI>an organism will have a random probability to die biased on age
+<LI>an organism will have a random probability to die based on age
 <LI>etc.
 </UL>
 These worlds are more involved as they will be responsible for managing more data and determining when to call an archivist.
 </DL>
 
 ### requirments
-Worlds expect some number of populations (actually (Groups)[Group]) and that each of these groups have organisms with a certain number of genomes and brains. Worlds also expect that each brain will be able to accept a certain number of inputs and deliver a certain number of outputs. Worlds define these requirements with the requiredGroups() function. If you are using a world all you need to know is that MABE takes care of the details (while MABE is starting up, MABE asks the world for its requirements and then builds the Groups, genomes and brains to suit these requirements). If you are writing a world, you will need to write a requiredGroups() function.
+Worlds expect some number of populations (actually <a href="Group">Groups</a>) and that each of these groups have organisms with a certain number of genomes and brains. Worlds also expect that each brain will be able to accept a certain number of inputs and deliver a certain number of outputs. Worlds define these requirements with the requiredGroups() function. If you are using a world all you need to know is that MABE takes care of the details (while MABE is starting up, MABE asks the world for its requirements and then builds the Groups, genomes and brains to suit these requirements). If you are writing a world, you will need to write a requiredGroups() function.
 
-### General World parameters
-These are parameters which all worlds share.
-<UL>
-<LI>debug - if this is true (1) run world in debug mode (if available)
-<LI>worldType - world to be used, [eg, Berry, NumeralClassifier, Test, IPD, SOF]
-</UL>
-
-### Worlds
-MABE base code includes some worlds, more will be added over time, and those that are here will also likely evolve. Since each world is different, they each define their own parameters which you can see by looking at settings_world.cfg. Some examples of existing worlds:
-<UL>
-<LI>Test World - a simple world where organisms are rewarded for outputting ones.
-<LI>Berry World - a grid based world with various food types. The food types rewards may be individually set as well as other features, such as the cost to switch between foods and the replacement rules for food.
-<LI>SOF World - a simple world designed to test Survival of the Flattest (see Evolution of digital organisms at high mutation rates leads to survival of the flattest - http://www.nature.com/nature/journal/v412/n6844/abs/412331a0.html)
-<LI> IPD - iterated prisoner's dilemma (see https://en.wikipedia.org/wiki/Prisoner%27s_dilemma)
-<LI> NumeralClassifierWorld - a world designed to evolve brains capable of classifying hand written numbers.
-<LI> WeedWorld- a world designed to evolve plants in order to study questions related to selfing/outcrossing and domestication/invasion.
-</UL>
-
+### Choosing a World
+choosing a world is as simple as setting the WORLD-worldType parameter in the settings_world.cfg file.
+## For programmers.
 ### Building Worlds
 Worlds are called with the evaluate function. By default, evaluate will call evaluateSolo on each organism in the population. If your world only evaluates a single organism at a time, you can simply override evaluateSolo. If your world must evaluate more than one organism at a time then you will need to override evaluate.
 <BR><BR>
@@ -56,9 +33,9 @@ Next, you need to decide if you're writing a generational world or if your world
 ### Evaluate Flags
 Worlds are accessed through an Evaluate function. This function takes the following arguments.
 <UL>
-<LI>analyse - indicates to world that it should run it's analyse code (generally this consists of code that gathers more detailed and sometimes expensive statistics)
-<LI>visualize - indicates to world that it should run it's visualize code (generally this consists of code that writes files which can be used for visualization tools, python, processing, etc.)
-<LI>debug - indicates to world that it should run it's debug code (generally this consists of code that prints additional information to the screen in order to help with debugging worlds... particularly useful when used with human brain)
+<LI>analyze - indicates to world that it should run its analyze code (generally this consists of code that gathers more detailed and sometimes expensive statistics)
+<LI>visualize - indicates to world that it should run its visualize code (generally this consists of code that writes files which can be used for visualization tools, python, processing, etc.)
+<LI>debug - indicates to world that it should run its debug code (generally this consists of code that prints additional information to the screen in order to help with debugging worlds... particularly useful when used with human brain)
 </UL>
 
 ### requiredGroups()
@@ -79,7 +56,7 @@ A group entry may include one or more genomes and brains
 <pre>
 Sheep,{B:Head,3,5,B:Stomach,2,2,G:Stomach}
 </pre>
-Here a sheep group is defined to have organisms with two brains (Head and Stomach) and one genome (Stomach - which is probably used to determine some thing about how the stomach is defined in these sheep)
+Here a sheep group is defined to have organisms with two brains (Head and Stomach) and one genome (Stomach - which is probably used to determine something about how the stomach is defined in these sheep)
 
 ### popFileColumns 
 <UL>
