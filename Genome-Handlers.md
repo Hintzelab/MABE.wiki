@@ -14,8 +14,8 @@ In addition to pointing to a site in a genome, a genome handler has 3 additional
 ### Genome Handler Interface
 
 Create a Genome Handler
-assuming that we have shared_ptr genome
-auto genomeHandler = genome->newHandler(genome, true);
+assuming that we have &lt;shared_ptr&rt; genome
+<pre>auto genomeHandler = genome->newHandler(genome, true);</pre>
 will create a handler pointing to the first site in genome (note: unfortunately we must pass genome into the function so that the handler can have a shared pointer to its genome)
 
 <pre>void resetEOG()</pre>
