@@ -5,13 +5,13 @@ MBuild automates the process of compiling MABE by using your compiler or creatin
 #### Examples
 * See all the command options
 
-`python pythonTools/mbuild.py -h`
+  `python pythonTools/mbuild.py -h`
 * Generating a visual studio project file
 
-`python pythonTools/mbuild.py -g vs`
+  `python pythonTools/mbuild.py -g vs`
 * Compile directly with mbuild (linux and mac only) using 4 processor cores
 
-`python pythonTools/mbuild.py -p 4`
+  `python pythonTools/mbuild.py -p 4`
 #### Usage
     usage: mbuild.py [-h] [-b FILE] [-c] [-nc] [-g GENERATE] [-pg] [-p PARALLEL]  
                                                                               
