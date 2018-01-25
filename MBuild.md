@@ -3,14 +3,11 @@
 #### Description
 MBuild automates the process of compiling MABE by using your compiler or creating a project file for your editor such as Visual Studio or X Code. It relies on the file `buildOptions.txt` to know what parts of MABE to include in the compilation. See the [buildOptions wiki page]() for more about `buildOptions.txt`. MBuild also generates the necessary `modules.h` header file required for compiling MABE and which must be created from MBuild.
 #### Examples
-* See all the command options
-
+* See all the command options  
   `python pythonTools/mbuild.py -h`
-* Generating a visual studio project file
-
+* Generating a visual studio project file  
   `python pythonTools/mbuild.py -g vs`
-* Compile directly with mbuild (linux and mac only) using 4 processor cores
-
+* Compile directly with mbuild (linux and mac only) using 4 processor cores  
   `python pythonTools/mbuild.py -p 4`
 #### Usage
     usage: mbuild.py [-h] [-b FILE] [-c] [-nc] [-g GENERATE] [-pg] [-p PARALLEL]  
