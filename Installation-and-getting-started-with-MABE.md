@@ -23,6 +23,7 @@ There are two ways to achieve this; pick whichever one suits your needs:
   - Typical installs require 20-50 GB of hard disk space ([system requirements](https://www.visualstudio.com/en-us/productinfo/vs2017-system-requirements-vs))
 * **Dev-C++ and the MinGW compiler** (*a much smaller download, but a few more setup steps*) [Jump to guide](#installing-dev-c-mingw-and-terminal-on-windows)
   - Typical installs require &lt;1.2 GB of hard disk space (99% of this is for the compiler tools)
+* **MinGW and Terminal** &lt;1.2 GB of hard disk space. Use this if you are very comfortable with the linux command line interface. [Jump to guide](#installing-only-mingw-and-terminal-on-windows)
 
 ### Installing Microsoft Visual Studio 2017 & Terminal on Windows
 
@@ -118,6 +119,42 @@ gdb man nano vim emacs
 * Pick `Hello World` and name the project something. Click Okay.
 * Press F11 to initiate both a compile & run. (See Execute Menu for the associated menu item)
 * You should see the program run and say `hello world` on the screen meaning your environment is setup correctly.
+
+Continue to [Installing Python3 on Windows](#installing-python3-on-windows)
+
+### Installing only MinGW and Terminal on Windows
+
+**1. Install MSYS2 (GCC 7.x)**
+* Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32-bit version, in which case edit the following commands as necessary [rare].
+* Run the installer and...
+* All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
+* Select 'Run MSYS2' on the final screen, or launch it using the shortcut installed in Start.
+* Run the following commands (copy and paste them).
+
+```bash
+pacman -Syu --noconfirm
+```
+* Now close the window (you may need to kill the application).
+* Open msys2 again to type more commands.
+```bash
+pacman -Syu --noconfirm
+pacman -S --needed --noconfirm git \
+base-devel mingw-w64-x86_64-toolchain \
+gdb man nano vim emacs
+```
+* Close the window.
+* **Important** Anytime you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
+* Continue to the next step.
+
+**2. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where you should replace `YOURNAME` with your username).
+* Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
+* Type `SystemPropertiesAdvanced` and click OK
+* Click the Environment Variables button near the bottom.
+* Click the New... button in the upper half of the window.
+* Type `HOME` and `%USERPROFILE%` for Variable Name and Variable Value respectively.
+* Click OK on all the windows to close them.
+
+**3. Using** Make sure each time you want to use the terminal to open the shortcut in your start menu called *MSYS2 MinGW 64-bit*
 
 Continue to [Installing Python3 on Windows](#installing-python3-on-windows)
 
