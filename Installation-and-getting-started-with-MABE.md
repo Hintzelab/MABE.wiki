@@ -18,12 +18,12 @@ _If you already have the required software you can skip ahead to [Downloading an
 ## **Windows** Guide to Installing and Configuring the Dependencies
 
 You will need a way to edit c++ code files, and a compiler to convert them into computer programs.
-There are two ways to achieve this; pick whichever one suits your needs:
+There are three ways to achieve this; pick whichever one suits your needs:
 * **Microsoft Visual Studio 2017** (*easier to set up, but a much longer download*) [Jump to guide](#installing-microsoft-visual-studio-2017--terminal-on-windows)
   - Typical installs require 20-50 GB of hard disk space ([system requirements](https://www.visualstudio.com/en-us/productinfo/vs2017-system-requirements-vs))
 * **Dev-C++ and the MinGW compiler** (*a much smaller download, but a few more setup steps*) [Jump to guide](#installing-dev-c-mingw-and-terminal-on-windows)
   - Typical installs require &lt;1.2 GB of hard disk space (99% of this is for the compiler tools)
-* **MinGW and Terminal** &lt;1.2 GB of hard disk space. Use this if you are very comfortable with the linux command line interface. [Jump to guide](#installing-only-mingw-and-terminal-on-windows)
+* **MinGW and Terminal** &lt;1.2 GB of hard disk space. Use this if you are very comfortable with the linux command line interface. You will need to use Notepad++, vim, or another editor to edit files. [Jump to guide](#installing-only-mingw-and-terminal-on-windows)
 
 ### Installing Microsoft Visual Studio 2017 & Terminal on Windows
 
