@@ -53,7 +53,7 @@ man nano vim emacs
 * **Important** Anytime you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
 * Continue to the next step.
 
-**3. Set the default home directory** to be the same as your usual one. This is optional, but if you skip this then you can only access your Windows home directory by typing `cd /c/Users/YOURNAME` (where your should replace `YOURNAME` with your username). After making this change, you can access your home directory by typing `cd ~` and it will be the default directory when you open the terminal.
+**3. Set the default home directory** to be the same as your usual one. This is optional but highly recommended. If you skip this then you can only access your Windows home directory by typing `cd /c/Users/YOURNAME` (where your should replace `YOURNAME` with your username). After making this change, you can access your home directory by typing `cd ~` and it will be the default directory when you open the terminal.
 * Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
 * Type `SystemPropertiesAdvanced` and click OK
 * Click the Environment Variables button near the bottom.
@@ -93,7 +93,7 @@ gdb man nano vim emacs
 * **Important** Anytime you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
 * Continue to the next step.
 
-**3. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where you should replace `YOURNAME` with your username).
+**3. Set the home directory** to be the same as your usual one. This is optional but highly recommended. If you skip this then your home dir is in `/c/Users/YOURNAME` where you should replace `YOURNAME` with your username).
 * Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
 * Type `SystemPropertiesAdvanced` and click OK
 * Click the Environment Variables button near the bottom.
@@ -146,7 +146,7 @@ gdb man nano vim emacs
 * **Important** Anytime you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
 * Continue to the next step.
 
-**2. Set the home directory** to be the same as your usual one (optional, otherwise if you skip this then your home dir is in `/c/Users/YOURNAME` where you should replace `YOURNAME` with your username).
+**2. Set the home directory** to be the same as your usual one. This is optional but highly recommended. If you skip this then your home dir is in `/c/Users/YOURNAME` where you should replace `YOURNAME` with your username).
 * Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
 * Type `SystemPropertiesAdvanced` and click OK
 * Click the Environment Variables button near the bottom.
