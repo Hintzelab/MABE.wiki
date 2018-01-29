@@ -112,6 +112,8 @@ gdb man nano vim emacs
 * Change `mingw32-make.exe` to be the full path which by default is `C:\msys64\usr\bin\make.exe` unless you changed it during install.
 * Click Okay.
 * Continue to the next step.
+* **NOTE:** if you're having problems with steps 5 or opening the generated MABE project file, then try step 4 again, but first reset the settings by deleting ALL configurations as you may have created multiples that are conflicting with each other:
+  - Tools > Compiler Options... Then click the trash can icon (and confirming) until there are no more entries to delete.
 
 **5. Verify Everything Works**
 * In Dev-C++, go to `File` &gt; `New` &gt; `Project`
