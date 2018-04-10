@@ -10,7 +10,7 @@ Mabe requires a set of software to be installed. The following sections detail w
 _For experienced users, the following is the required software._
 * _A linux-like **terminal**._
 * _**Python >= 3.5** (installation will be covered in the section of this guide for your computer)_
-_In order to use some functions of MABE (the build tool and graphing), you will need to install python v3. Specifically you will need the following libraries if you are providing your own python: `matplotlib`, `pandas`, `numpy`, and `scipy`._
+_In order to use some functions of MABE (the build tool and graphing), you will need to install python v3.5 or greater. Specifically you will need the following libraries if you are providing your own python: `matplotlib`, `pandas`, `numpy`, and `scipy`._
 * _**C++14 Compiler**_
 
 _If you already have the required software you can skip ahead to [Downloading and Running MABE](#downloading-and-running-mabe)_
