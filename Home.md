@@ -1,4 +1,4 @@
-[[images/MABELOGO1.png]]
+[[images/MABELOGO1_test.png]]
 
 # MABE (Modular Agent-Based Evolver)
 ### A tool for evolving and analyzing digital brains.
