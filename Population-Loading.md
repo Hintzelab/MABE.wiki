@@ -12,9 +12,92 @@ or directly as a single line of .plf syntax, e.g.
 </pre>
  
 ## .plf syntax
-All variables in a .plf script are collections of populations (think of them like 2D arrays). There is a special variable called MASTER, which is used by MABE to generate the initial population. The script can contain comments; anything following a # is a comment and is ignored. To illustrate .plf script syntax, consider the following directory layout
+All variables in a .plf script are collections of populations (think of them like 2D arrays). There is a special variable called MASTER, which is used by MABE to generate the initial population. MASTER must be a collection of exactly one population. The script can contain comments; anything following a # is a comment and is ignored. To illustrate .plf script syntax, consider the following directory layout
 
 [[images/DirLayout.jpg]]
 
 # Selecting Populations
 All organisms from a single file can be loaded simply by saying
+<pre>
+</pre>
+Note: A single file is treated as a single population.
+ 
+# Appending Populations/Collections
+Multiple populations/collections can be appended to each other. To do this, separate the populations/collections by **:** and enclose all of them in braces **{ }**. e.g.
+<pre>
+</pre>
+ 
+# Wildcards
+File names to be loaded can be wildcarded. In addition, if the expanded wildcard matches multiple valid files, then all the files are appended to each other, creating a collection of files. Hence, the line 
+<pre>
+</pre>
+ is equivalent to the following line
+<pre>
+</pre>
+  
+# Collapsing Collections
+To collapse a collection with multiple populations into a collection with a single population, use the keyword **collapse**, e.g.
+<pre>
+</pre>
+ 
+# Filtering collections
+Populations can be specified more precisely by filtering the collections according to attributes. When a filter is applied to a collection, the filter is applied to each population within that collection, and the results are maintained in the same populations. The available filter keywords are
+
+1. **greatest**
+
+This ranks the organisms according to the numeric values of the specified attribute, and selects the specified number of organisms with the greatest rank, from each population in the collection, e.g.
+<pre>
+</pre>
+ 
+
+2. **least**
+
+This ranks the organisms according to the numeric values of the specified attribute, and selects the specified number of organisms with the least rank, from each population in the collection, e.g.
+<pre>
+</pre>
+ 
+
+3. **any**
+
+This randomly picks the specified number of organisms from each population in the collection e.g.
+<pre>
+</pre>
+ 
+
+4. **match**
+
+This picks only those organisms from each population in the collection, that exactly match the specified attribute e.g.
+<pre>
+</pre>
+Note: **match** does an exact string comparison, so if the attribute has a value "6.30" for an organism, and you try to match "6.3", this attribute will not count as a match. 
+
+5. **\<number\>\*** (duplicate copies)
+
+This copies every organism in each population in the collection, for the specified number of times, e.g.
+<pre>
+</pre>
+ 
+## Creating **default** organisms
+
+The default keyword generates an organism according to the genome/brain type specified in the settings files. In fact, this is a common use case, where MABE is run with a default population of say, 100 organisms. The syntax to do that would simply be,
+<pre>
+</pre>
+
+
+## Errors
+ MASTER must be a collection with exactly one population. The following line is an error, 
+<pre>
+</pre>
+
+If a filter is applied on a collection, that filter must be applicable to every population in the collection.
+<pre>
+</pre>
+
+
+In particular, if a filter specifies a number of organisms to be filtered, then every population in the collection must contain at least those many organisms. 
+<pre>
+</pre>
+
+If a filter specifies a certain attribute, then every organism in every population in the collection must have that attribute. 
+<pre>
+</pre>
