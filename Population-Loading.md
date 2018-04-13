@@ -13,8 +13,12 @@ or directly as a single line of .plf syntax, e.g.
  
 ## .plf syntax
 All variables in a .plf script are collections of populations (think of them like 2D arrays). There is a special variable called MASTER, which is used by MABE to generate the initial population. MASTER must be a collection of exactly one population. The script can contain comments; anything following a # is a comment and is ignored. To illustrate .plf script syntax, consider the following directory layout
+|--mabe
+|--LOD_data.csv
+|--MyData
+   |--LOD_data.csv
 
-[[images/DirLayout.jpg]]
+[[images/DirLayout_smaller.jpg]]
 
 ### Selecting Populations
 All organisms from a single file can be loaded simply by saying
@@ -80,7 +84,7 @@ This copies every organism in each population in the collection, for the specifi
  
 ### Creating **default** organisms
 
-The default keyword generates an organism according to the genome/brain type specified in the settings files. In fact, this is a common use case, where MABE is run with a default population of say, 100 organisms. The syntax to do that would simply be,
+The **default** keyword generates an organism according to the genome/brain type specified in the settings files. In fact, this is a common use case, where MABE is run with a default population of say, 100 organisms. The syntax to do that would simply be,
 <pre> MASTER = default 100
 </pre>
 
