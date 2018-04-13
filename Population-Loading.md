@@ -18,7 +18,10 @@ All variables in a .plf script are collections of populations (think of them lik
 |--MyData
    |--LOD_data.csv
 
-[[images/DirLayout_smaller.jpg]]
+[[images/DirLayout_small.jpg]]
+![dir](
+***
+images/DirLayout_small.jpg)
 
 ### Selecting Populations
 All organisms from a single file can be loaded simply by saying
@@ -123,3 +126,9 @@ In particular, if a filter specifies a number of organisms to be filtered, then 
 If a filter specifies a certain attribute, then every organism in every population in the collection must have that attribute. 
 <pre> var = least 10 by Height from { '*' : default 100 }   # error: default organisms don't have an attribute "Height" 
 </pre>
+
+***
+
+***
+
+***
