@@ -99,6 +99,12 @@
             ## Your branch must be in a CLEAN state (no modified tracked files, nothing staged)
             git subtree pull --prefix=local/clone/path/from/repo/base/here/ --squash https://github.com/someuser/somerepo master
 
-        ## locally modifying the wiki (download the wiki thorugh git clone)
+        ## locally modifying the wiki (download the wiki through git clone; includes images)
             git clone https://github.com/Hintzelab/mabe.wiki
             ## Only changes in the master branch will be public
+
+        ## squash previous commits into one (ex: merge small stupid commits into 1 clean)
+            ## WARNING: never do this on a branch other people may be using
+            git rebase -i HEAD~<number of commits to squash>
+            ## if already on the remote, then you'll need to force it up
+            git push --force public HEAD
