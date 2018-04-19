@@ -108,3 +108,12 @@
             git rebase -i HEAD~<number of commits to squash>
             ## if already on the remote, then you'll need to force it up
             git push --force public HEAD
+
+        ## copy some commits X..Y to another branch (ex: to separate commits by topic)
+            ## WARNING: never do this onto a branch other people may be using
+            ## assuming all branches should be based on development, note commit hashes for X and Y first
+            git checkout development
+            git checkout -b someNewBranch
+            git log  # Note the commit hash of most recent commit (M)
+            git rebase --onto M <commit before X> <Y>
+            git rebase HEAD someNewBranch
