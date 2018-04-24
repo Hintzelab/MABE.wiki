@@ -1,13 +1,13 @@
 DataMap is a utility type within MABE. DataMaps may be used to store arbitrary data, do basic computations on this data, and trivially write the data to file. Several modules in MABE use DataMap, e.g. every organism in MABE has a DataMap associated with it, and whenever an organism is archived, its data is written to file.
 
-## Usage
+## Overview
 A DataMap is basically a map of keys to values. These values can be type bool, int, double, string, or a std::vector of these basic types. In addition, every key has a set of associated output behaviours. The behaviours specify the types of computations that must be done on the data when written to file. Some of these computations can be done at run time as well.   
 A DataMap object is created by saying,
 <pre>
  DataMap my_data;
 </pre>
 
-### Insertion/Deletion
+### Member functions
 
 1. **set**(string s, value v)
 
