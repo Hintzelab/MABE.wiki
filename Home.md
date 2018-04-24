@@ -1,4 +1,4 @@
-[[images/MABELOGO1_test.png]]
+[[images/MABELOGO1.png]]
 
 # MABE (Modular Agent-Based Evolver)
 ### A tool for evolving and analyzing digital brains.
@@ -35,7 +35,7 @@ MABE has been designed to run on Windows, Mac, and Linux. MABE is written in c++
 ---
 Before getting into Details it is useful to get a broad idea of the parts of MABE.
 
-[[images/MABE_Overview.png]]
+[[images/functionalOverview.png]]
 
 Let us consider an experiment involving lab rats being tested in a maze.
 
