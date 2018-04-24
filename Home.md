@@ -35,7 +35,7 @@ MABE has been designed to run on Windows, Mac, and Linux. MABE is written in c++
 ---
 Before getting into Details it is useful to get a broad idea of the parts of MABE.
 
-[[images/functionalOverview.png]]
+[[images/MABE_Overview.png]]
 
 Let us consider an experiment involving lab rats being tested in a maze.
 
