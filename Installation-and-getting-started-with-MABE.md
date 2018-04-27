@@ -234,7 +234,7 @@ In order to use MABE, you must first download the code from GitHub. In these ins
 ### Compiling Mabe
 In order to run MABE, you must first create an executable by compiling the code. You can choose to compile MABE on the command line or with a program (i.e. an Interactive Development Environment or an IDE). IDEs know how to compile code and they can help edit code.
 
-You should use the IDE option if you are on a PC, you want to be able to edit code.
+You should use the IDE option if you are on a PC and you want to be able to edit code.
 You should use command line option if you are not on a PC and you just want to run MABE.
 
 #### Compiling MABE on the command line
