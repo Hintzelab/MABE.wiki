@@ -28,12 +28,21 @@ CGP brains can be built by directly converting a genome or by scanning a genome 
 
 # operators:
 SUM : a + b
+
 MULT : a * b
+
 SUBTRACT: a - b
+
 DIVIDE: a / b (return 0 in the case of a / 0)
+
 SIN : sin(a) (b is ignored)
+
 COS : cos(a) (b is ignored)
+
 THRESH : if (a > b) then b else a
+
 RAND : random value between (a,b)
+
 IF : if (a > 0) ? b : 0
+
 INV : -1 * a (b is ignored)
