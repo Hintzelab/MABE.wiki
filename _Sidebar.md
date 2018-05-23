@@ -22,7 +22,6 @@ Using MABE<BR>
 &nbsp;&nbsp;[ConstantValues Brain](Brain-ConstantValues)<BR>
 &nbsp;&nbsp;[CGP Brain](Brain-CGP)<BR>
 &nbsp;&nbsp;[Genetic Programing Brain](Brain-GeneticPrograming)<BR>
-&nbsp;&nbsp;[IPD Brain](Brain-IPD)<BR>
 <BR>
 &nbsp;&nbsp;[Artificial Neural Networks](Brain-ANN)<BR>
 <BR>
