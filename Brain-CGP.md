@@ -8,6 +8,7 @@ If you are interested in developing other flavors of CGP a) please do and b) ple
 # Parameters
 CGP Brains have the following parameters...
 ```
+% BRAIN_CGP
   availableOperators = [all]                 #(string) which opperators are allowed? all indicates, allow all opperators or, choose from: SUM,MULT,SUBTRACT,DIVIDE,SIN,COS,THRESH,RAND,IF,INV
   buildMode = linear                         #(string) How is the genome converted, "linear" : linear conversion starting at begining of genome, "codon" : start
                                              #  codons locate operator+in1+in2 along with the formula/output index and a location in formula
@@ -41,7 +42,7 @@ COS : cos(a) (b is ignored)
 
 THRESH : if (a > b) then b else a
 
-RAND : random value between (a,b)
+RAND : random value in the range (a,b)
 
 IF : if (a > 0) ? b : 0
 
