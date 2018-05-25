@@ -41,6 +41,7 @@ Using MABE<BR>
 &nbsp;&nbsp;[popFileColumns](Archivists-popFileColumns)<BR>
 <BR>
 [Optimizers](Optimizers)<BR>
+&nbsp;&nbsp;[Lexicase Optimizer](Optimizer-Lexicase)<BR>
 <BR>
 [Worlds](Worlds)<BR>
 &nbsp;&nbsp;[Berry World](World-Berry)<BR>
