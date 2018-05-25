@@ -13,7 +13,7 @@ CGP Brains have the following parameters...
                                              #  codons locate operator+in1+in2 along with the formula/output index and a location in formula
   codonMax = 100                             #(int) if using "genes" buildMode, values will be extracted from genome as integers [0..codonMax] and two sites that
                                              #  add to codonMax defines a start codon
-  hiddenNodes = 30                            #(int) number of hidden nodes
+  hiddenNodes = 8                            #(int) number of hidden nodes
   magnitudeMax = 1000000000.0                #(double) values generated which are larger then this will by clipped
   magnitudeMin = -1000000000.0               #(double) values generated which are smaller then this will by clipped
   operatorsPreFormula = 8                    #(int) number of instructions per formula. Ignored if buildMode is "genes"
