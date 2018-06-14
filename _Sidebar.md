@@ -2,6 +2,7 @@
 [welcome](welcome)<BR>
 [license](license)<BR>
 [developer contributions](Contributing)<BR>
+[consistency testing](https://github.com/Hintzelab/MABE_testing)<BR>
 <BR>
 [Installation and quick start](Installation-and-getting-started-with-MABE)<BR>
 <BR>
