@@ -1,10 +1,11 @@
 [home](home)<BR>
 [welcome](welcome)<BR>
+<BR>
+[Installation and quick start](Installation-and-getting-started-with-MABE)<BR>
+<BR>
 [license](license)<BR>
 [developer contributions](Contributing)<BR>
 [consistency testing](https://github.com/Hintzelab/MABE_testing)<BR>
-<BR>
-[Installation and quick start](Installation-and-getting-started-with-MABE)<BR>
 <BR>
 Using MABE<BR>
 &nbsp;&nbsp;[Using Settings Files](Installation-and-getting-started-with-MABE#generating-settings-files)<BR>
