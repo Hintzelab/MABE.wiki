@@ -241,7 +241,10 @@ You should use command line option if you are not on a PC and you just want to r
 
 * Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
 * on the command line type:
-<pre>pythonTools/mbuild.py</pre>
+<pre>python pythonTools/mbuild.py</pre>
+or
+<pre>python3 pythonTools/mbuild.py</pre>
+depending on your python installation
 * mbuild will compile MABE, when it's done, go to [running-mabe](#running-mabe)
 
 #### Compiling MABE with an IDE
