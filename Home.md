@@ -1,7 +1,7 @@
 [[images/MABELOGO1.png]]
 #### "Any path that narrows future possibilities may become a lethal trap" -The Spacing Guild Handbook
 
-# MABE (Modular Agent-Based Evolver)
+# MABE (Modular Agent-Based Evolution platform)
 ### A tool for evolving and analyzing digital brains.
 
 
