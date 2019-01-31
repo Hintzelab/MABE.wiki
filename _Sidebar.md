@@ -4,6 +4,7 @@
 [Installation and quick start](Installation-and-getting-started-with-MABE)<BR>
 <BR>
 [license](license)<BR>
+[citations](citations)<BR>
 [developer contributions](Contributing)<BR>
 [consistency testing](https://github.com/Hintzelab/MABE_testing)<BR>
 <BR>
