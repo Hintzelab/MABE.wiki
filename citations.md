@@ -1,4 +1,4 @@
-##This page contains a list of publications which have used MABE. <BR>
+## This page contains a list of publications which have used MABE. <BR>
 This page was last updated on 1/31/2019.
 
 [1] Ortiz, A., Bradler, K., & Hintze, A. (2018). Episode forecasting in bipolar disorder: Is energy better than mood? Bipolar disorders.
