@@ -438,7 +438,10 @@ After a few seconds, you should see a couple of plots pop open showing your data
 [For more about graphing click here](MGraph)
 ### Go Forth! Do Science!
 That's it, you are up and running. Do let us know what awesome things you do with MABE! Please contact us if you need any help or find any errors!
-### Configuring Nano Text Editor for cfg syntax highlighting (mac/linux) [optional]
+
+
+### Configuring Nano Text Editor for .cfg file syntax highlighting (mac/linux) [optional]
+If you are using the Nano editor you can use the following configuration to allow for syntax highlighting (i.e. color text to make the config files easier to read).<BR>
 Contributed by Anton Bernatskiy
 Add to your `cfg.nanorc`
 ```bash
