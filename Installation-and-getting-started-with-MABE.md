@@ -386,10 +386,10 @@ genomeLength_AVE,optimizeValue_AVE,score_AVE,score_VAR,update
 </pre>
 Close pop.csv
 ### Generating Settings Files
-Now that you can run MABE, you'll want to be able to change what happens when MABE runs. One way to do this is with configuration files.<BR>
+Now that you can run MABE, you'll want to be able to change what happens when MABE runs. One way to do this is with settings files.<BR>
 If you run MABE with the '-s' command line option, MABE will generate settings files.
 <pre>./MABE -s</pre>
-If you look at the contents of your directory now, you will see some new settings files. Settings files end with ".cfg"<BR>
+If you look at the contents of your directory now, you will see some new settings files. Settings files end with ".cfg" (which stands for configuration).<BR>
 <pre>>ls<BR>
 pop.csv  mabe  settings_organism.cfg
 max.csv  settings.cfg  settings_world.cfg
