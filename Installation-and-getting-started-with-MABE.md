@@ -442,7 +442,7 @@ That's it, you are up and running. Do let us know what awesome things you do wit
 
 ### Configuring Nano Text Editor for .cfg file syntax highlighting (mac/linux) [optional]
 If you are using the Nano editor you can use the following configuration to allow for syntax highlighting (i.e. color text to make the config files easier to read).<BR>
-Contributed by Anton Bernatskiy
+Contributed by Anton Bernatskiy<BR><BR>
 Add to your `cfg.nanorc`
 ```bash
 # MABE .cfg syntax
