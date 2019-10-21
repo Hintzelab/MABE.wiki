@@ -386,6 +386,7 @@ genomeLength_AVE,optimizeValue_AVE,score_AVE,score_VAR,update
 </pre>
 Close pop.csv
 ### Generating Settings Files
+Now that you can run MABE, you'll want to be able to change what happens when MABE runs. One way to do this is with configuration files.<BR>
 If you run MABE with the '-s' command line option, MABE will generate settings files.
 <pre>./MABE -s</pre>
 If you look at the contents of your directory now, you will see some new settings files. Settings files end with ".cfg"<BR>
@@ -435,7 +436,7 @@ Now that we have some more data, we can visualize this in a graph.<BR>In order t
 You can find guides online to help install both of these. It is advisable to install the latest version of Python (version 3.0 or later as opposed to 2.x). Once you have Python and matplotlib, try running: 
 <pre>python pythonTools/mgraph.py</pre>
 (you may need to indicate python3 - i.e. python3 pythonTools/mgraph.py)
-After a few seconds, you should see a couple of plots pop open showing your data.<BR>
+<BR>After a few seconds, you should see a couple of plots pop open showing your data.<BR>
 [For more about graphing click here](MGraph)
 ### Go Forth! Do Science!
 That's it, you are up and running. Do let us know what awesome things you do with MABE! Please contact us if you need any help or find any errors!
