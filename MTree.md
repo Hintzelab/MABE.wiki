@@ -44,6 +44,18 @@ optimizeValue = (DM_AVE[score]*(10-DM_AVE[gates]))
   <dd>if a (DataMap)[DataMap] is passed when MTree.evaluate is called then return the sum of the values associated with "key_name"</dd>
   <dt>MANY[x,y,z,...]</dt>
   <dd>returns a vector with the values of {x,y,z,...}</dd>
+  <dt>VECT[x,y]</dt>
+  <dd>if a Vector<Vector<double>> is passed when MTree.evaluate is called, then return the value in vect[x][y] (this can be used to provide access to values that are only known at runtime.)</dd>
+  <dt>IF[x,y,z]</dt>
+  <dd>if x > 0 then y else z</dd>
+  <dt>MIN[x,y]</dt>
+  <dd>lesser of x and y</dd>
+  <dt>MAX[x,y]</dt>
+  <dd>greaterof x and y</dd>
+  <dt>REMAP[x,y,z,a,b]</dt>
+  <dd>if one argument, return x clamped [0,1] </dd>
+  <dd>if three arguments, return x clamped [y,z] and scaled to [0,1] </dd>
+  <dd>if five arguments, return x clamped [y,z] and scaled to [a,b] </dd>
 
 ### shorthand for MULT and SUM
 MULT[x,y,z...] and SUM[x,y,z...] can be replaced by (x*y*z...) and (x+y+z...) respectively.<BR>
