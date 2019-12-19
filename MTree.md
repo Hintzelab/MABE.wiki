@@ -56,10 +56,23 @@ optimizeValue = (DM_AVE[score]*(10-DM_AVE[gates]))
   <dd>if one argument, return x clamped [0,1] </dd>
   <dd>if three arguments, return x clamped [y,z] and scaled to [0,1] </dd>
   <dd>if five arguments, return x clamped [y,z] and scaled to [a,b] </dd>
+  <dt>SIGMOID[x,y,z,a]</dt>
+  <dd>returns value in range [0,1]</dd>
+  <dd>with 2 arguments, x is value to remap, y is strength of sigmoid function</dd>
+  <dd>with 4 arguments, x will be bounded and scaled to [0,1] by [z,a] before sigmod function is applied.</dd>
+  <dt>MOD[x,y]</dt>
+  <dd>x % y</dd>
+  <dt>ABS[x]</dt>
+  <dd>absolute value of x</dd>
+
 
 ### shorthand for MULT and SUM
 MULT[x,y,z...] and SUM[x,y,z...] can be replaced by (x*y*z...) and (x+y+z...) respectively.<BR>
-x,y,z etc can be other functions but within parathesis, there can only be one type of operator. MTree has no definition of order of operations, the user must resolve this with parathesis.
+x,y,z, etc. can be other functions but within parathesis, there can only be one type of operator. MTree has no definition of order of operations, the user must resolve this with parathesis.
+
+### shorthand for SUB, DIVIDE, and POW
+SUB[x,y], DIVIDE[x,y] and POW[x,y] can be replaced by
+(x-y), (x/y) and, (x^y) respectively as in MULT and SUM, with the exception that only two terms are allowed.
 
 
 
