@@ -249,7 +249,7 @@ This will set up mbuild, the command that builds mabe.
 
 #### Compiling MABE with an IDE
 
-`mbuild` will be used create a project file for your editor of choice.<BR>
+`mbuild` can be used to create a project file for your editor of choice.<BR>
 <BR>
 Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
 on the command line type:
@@ -265,110 +265,76 @@ navigate to your project and then into the build directory. Click on the project
  
 ### Running MABE
 Open the terminal ("Msys minGW-64 bit" on Windows). Navigate to the directory containing your MABE executable.
-cd into the <pre>work</pre> directory and enter the following on the command line:
+cd into the work/ directory and enter the following on the command line:
 <pre>./mabe</pre>
 unless you are on a PC and compiled with visual studio, then it's:
-<pre>x64/Release/mabe.exe</pre>
+<pre>./mabe.exe</pre>
 you should see:
 <pre>
 
-	MM   MM      A       BBBBBB    EEEEEE
-	MMM MMM     AAA      BB   BB   EE
-	MMMMMMM    AA AA     BBBBBB    EEEEEE
-	MM M MM   AAAAAAA    BB   BB   EE
-	MM   MM  AA     AA   BBBBBB    EEEEEE
-
-	Modular    Agent      Based    Evolver
 
 
-	https://github.com/HintzeLab/MABE
+        MM   MM      A       BBBBBB    EEEEEE
+        MMM MMM     AAA      BB   BB   EE
+        MMMMMMM    AA AA     BBBBBB    EEEEEE
+        MM M MM   AAAAAAA    BB   BB   EE
+        MM   MM  AA     AA   BBBBBB    EEEEEE
+
+        Modular    Agent      Based    Evolver
 
 
-	for help run MABE with the "-h" flag (i.e. ./MABE -h).
+        https://github.com/HintzeLab/MABE
+
+
+        for help run MABE with the "-h" flag (i.e. ./mabe -h).
 
 Using Random Seed: 101
+
+Running World Test
 
 Building group with name space: root::
 
  building brains...
   found brain: root::
     ... building a CGP brain using root:: name space.
-    ..... this brain requires genomes: root::  
+    ..... this brain requires genomes: root::
 
  building genomes...
   found genome: root::
     ... building a Circular genome using root:: name space.
 
+Loading 0 Random organisms
+Loading 100 Default organisms
+
 Finished Building Group: root::   Group name space: root::
-  population size: 100     Optimizer: Simple     Archivist: LODwAP
+  population size: 100     Optimizer: Tournament     Archivist: Default
 
 
   You are running MABE in run mode.
 
 update: 0   max = 6.000000   ave = 1.810000
-update: 1   max = 6.000000   ave = 2.780000
-update: 2   max = 6.000000   ave = 3.420000
-update: 3   max = 7.000000   ave = 3.750000
-update: 4   max = 7.000000   ave = 4.170000
-update: 5   max = 7.000000   ave = 4.400000
-update: 6   max = 7.000000   ave = 4.760000
-update: 7   max = 7.000000   ave = 4.920000
-update: 8   max = 7.000000   ave = 5.190000
-update: 9   max = 7.000000   ave = 5.480000
-update: 10   max = 7.000000   ave = 5.540000
-update: 11   max = 7.000000   ave = 5.800000
-update: 12   max = 7.000000   ave = 5.730000
-update: 13   max = 8.000000   ave = 5.750000
-update: 14   max = 8.000000   ave = 5.750000
-update: 15   max = 8.000000   ave = 5.890000
-update: 16   max = 8.000000   ave = 5.900000
-update: 17   max = 8.000000   ave = 5.950000
-update: 18   max = 8.000000   ave = 6.070000
-update: 19   max = 8.000000   ave = 6.150000
-update: 20   max = 8.000000   ave = 6.090000
-update: 21   max = 8.000000   ave = 6.320000
-update: 22   max = 8.000000   ave = 6.540000
-update: 23   max = 8.000000   ave = 6.750000
-update: 24   max = 8.000000   ave = 6.760000
-update: 25   max = 8.000000   ave = 6.910000
-update: 26   max = 8.000000   ave = 6.910000
-update: 27   max = 8.000000   ave = 7.000000
-update: 28   max = 8.000000   ave = 7.080000
-update: 29   max = 8.000000   ave = 6.910000
-update: 30   max = 8.000000   ave = 7.080000
-update: 31   max = 8.000000   ave = 7.140000
-update: 32   max = 8.000000   ave = 7.230000
-update: 33   max = 8.000000   ave = 7.170000
-update: 34   max = 8.000000   ave = 7.230000
-update: 35   max = 8.000000   ave = 7.140000
-update: 36   max = 9.000000   ave = 7.290000
-update: 37   max = 9.000000   ave = 7.360000
-update: 38   max = 9.000000   ave = 7.230000
-update: 39   max = 9.000000   ave = 7.360000
-update: 40   max = 8.000000   ave = 7.200000
-update: 41   max = 8.000000   ave = 7.190000
-update: 42   max = 8.000000   ave = 7.180000
-update: 43   max = 8.000000   ave = 7.180000
-update: 44   max = 8.000000   ave = 7.200000
-update: 45   max = 8.000000   ave = 7.060000
-update: 46   max = 8.000000   ave = 6.960000
-update: 47   max = 8.000000   ave = 6.910000
-update: 48   max = 8.000000   ave = 6.900000
-update: 49   max = 8.000000   ave = 6.740000
-update: 50   max = 8.000000   ave = 6.540000
-update: 51   max = 8.000000   ave = 6.650000
-update: 52   max = 8.000000   ave = 6.810000
-update: 53   max = 8.000000   ave = 6.730000
-update: 54   max = 8.000000   ave = 6.580000
-update: 55   max = 8.000000   ave = 6.590000
-update: 56   max = 8.000000   ave = 6.700000
-update: 57   max = 8.000000   ave = 6.750000
-update: 58   max = 8.000000   ave = 6.780000
-update: 59   max = 8.000000   ave = 7.020000
-update: 60   max = 8.000000   ave = 6.920000
-flushing LODwAP: using population[0] as Most Recent Common Ancestor (MRCA)
-Most Recent Common Ancestor/Time to Coalescence was 0 updates ago.
-
+update: 1   max = 6.000000   ave = 3.140000
+update: 2   max = 7.000000   ave = 4.230000
+update: 3   max = 7.000000   ave = 5.300000
+update: 4   max = 7.000000   ave = 6.260000
+update: 5   max = 7.000000   ave = 6.760000
+update: 6   max = 8.000000   ave = 6.990000
+update: 7   max = 8.000000   ave = 6.970000
+update: 8   max = 8.000000   ave = 7.140000
+update: 9   max = 8.000000   ave = 7.480000
+update: 10   max = 8.000000   ave = 7.910000
+update: 11   max = 8.000000   ave = 7.900000
+update: 12   max = 8.000000   ave = 7.940000
+update: 13   max = 8.000000   ave = 7.910000
+update: 14   max = 8.000000   ave = 7.840000
+update: 15   max = 8.000000   ave = 7.950000
+update: 16   max = 8.000000   ave = 7.940000
+update: 17   max = 9.000000   ave = 7.840000
+update: 18   max = 9.000000   ave = 8.010000
+update: 19   max = 9.000000   ave = 8.030000
+update: 20   max = 10.000000   ave = 8.600000
+update: 21   max = 10.000000   ave = 8.910000
+<etc...>
 </pre>
 
 ### Output Files
@@ -379,14 +345,20 @@ pop.csv  max.csv  mabe
 </pre>
 Open pop.csv in your editor of choice. You will see that the first line lists column names and the following lines list values. This file contains the average values for the population at various updates.
 <pre>
-genomeLength_AVE,optimizeValue_AVE,score_AVE,score_VAR,update
-5000.000000,1.810000,1.810000,1.731212,0
-4887.610000,5.540000,5.540000,0.957980,10
-4770.280000,6.090000,6.090000,1.092828,20
-4564.690000,7.080000,7.080000,1.205657,30
-4813.360000,7.200000,7.200000,0.626263,40
-4914.020000,6.540000,6.540000,1.058990,50
+countCopy_AVE,countDelete_AVE,countIndel_AVE,countPoint_AVE,countPointOffset_AVE,genomeLength_AVE,optimizeValue_AVE,score_AVE,score_VAR,update
+0.000000,0.000000,0.000000,0.000000,0.000000,5000.000000,1.810000,1.810000,1.731212,0
+1.310000,1.240000,0.000000,249.630000,0.000000,5024.560000,7.910000,7.910000,0.143333,10
+1.940000,2.000000,0.000000,504.280000,0.000000,4983.110000,8.600000,8.600000,0.383838,20
+2.510000,2.870000,0.000000,765.060000,0.000000,4893.530000,9.940000,9.940000,0.056970,30
+2.880000,3.190000,0.000000,1005.050000,0.000000,4911.080000,9.960000,9.960000,0.038788,40
+3.110000,3.860000,0.000000,1239.950000,0.000000,4754.000000,9.900000,9.900000,0.393939,50
+4.800000,4.500000,0.000000,1504.400000,0.000000,5235.870000,9.880000,9.880000,0.167273,60
+5.810000,4.880000,0.000000,1763.790000,0.000000,5328.990000,9.920000,9.920000,0.074343,70
+6.480000,6.150000,0.000000,1987.180000,0.000000,5162.200000,9.940000,9.940000,0.056970,80
+7.310000,7.540000,0.000000,2246.250000,0.000000,5022.660000,9.890000,9.890000,0.119091,90
+8.890000,7.460000,0.000000,2586.150000,0.000000,5385.500000,9.950000,9.950000,0.047980,100
 </pre>
+For example, here we see at update (the right most column) 80 the score (the column 3rd from the right) was 9.94<BR>
 Close pop.csv
 ### Generating Settings Files
 Now that you can run MABE, you'll want to be able to change what happens when MABE runs. One way to do this is with settings files.<BR>
@@ -400,18 +372,18 @@ max.csv  settings.cfg  settings_world.cfg
 Open "settings.cfg" and you will see something like this:
 <pre>
 % GLOBAL
-  initPop = 100                              # (string) initial population to start MABE (if it's a number then those many default organisms will be loaded. If it's a file name
-                                             #    with .plf that population loader file is parsed
-  mode = run                                 # (string) mode to run MABE in [run,visualize]
-  outputDirectory = ./                       # (string) where files will be written
-  randomSeed = 101                           # (int) seed for random number generator, if -1 random number generator will be seeded randomly
-  updates = 50                               # (int) how long the program will run
+  initPop = default 100                      #(string) initial population to start MABE (if it's .plf syntax it will be parsed as if preceded by "MASTER = ". If
+                                             #  it's a file name with .plf that population loader file is parsed
+  mode = run                                 #(string) mode to run MABE in [run,visualize,analyze]
+  outputPrefix = ./                          #(string) Directory and prefix specifying where data files will be written
+  randomSeed = 101                           #(int) seed for random number generator, if -1 random number generator will be seeded randomly
+  updates = 100                              #(int) how long the program will run
 
 % ARCHIVIST
-  outputMethod = LODwAP                      # (string) output method, [LODwAP, SSwD, Default]
+  outputMethod = Default                     #(string) output method, [Default, LODwAP]
 
 % ARCHIVIST_DEFAULT
-  filePrefix = NONE                          # (string) prefix for files saved by this archivst. "NONE" indicates no prefix.
+  filePrefix = NONE                          #(string) prefix for files saved by this archivst. "NONE" indicates no prefix.
 <etc...>
 </pre>
 The settings files contain all of the possible settings for MABE. Looking through these files is a great way to see what MABE can do. Changing values in these files will change the way that MABE runs.
@@ -437,9 +409,9 @@ Run the following:
 ### Generating Graphs
 Now that we have some more data, we can visualize this in a graph.<BR>In order to make graphs you will need to have Python and matplotlib (a graphing package for Python) installed.
 You can find guides online to help install both of these. It is advisable to install the latest version of Python (version 3.0 or later as opposed to 2.x). Once you have Python and matplotlib, try running: 
-<pre>python pythonTools/mgraph.py</pre>
+<pre>python ../tools/pythonTools/mgraph.py</pre>
 (you may need to indicate python3 - i.e. python3 pythonTools/mgraph.py)
-<BR>After a few seconds, you should see a couple of plots pop open showing your data.<BR>
+<BR>After a few seconds, you should see a plot with the data from pop,csv open showing your data.<BR>
 [For more about graphing click here](MGraph)
 ### Go Forth! Do Science!
 That's it, you are up and running. Do let us know what awesome things you do with MABE! Please contact us if you need any help or find any errors!
