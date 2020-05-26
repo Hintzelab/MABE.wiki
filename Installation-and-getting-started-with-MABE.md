@@ -241,28 +241,31 @@ You should use command line option if you are not on a PC and you just want to r
 
 * Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
 * on the command line type:
-<pre>python pythonTools/mbuild.py</pre>
-or
-<pre>python3 pythonTools/mbuild.py</pre>
-depending on your python installation
+<pre>sh tools/setup.cmd</pre>
+This will set up mbuild, the command that builds mabe.
+*next type:
+<pre>./mbuild</pre>
 * mbuild will compile MABE, when it's done, go to [running-mabe](#running-mabe)
 
 #### Compiling MABE with an IDE
 
-`mbuild` can be used create a project file for your editor of choice.<BR>
-* Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
-* See the IDE options by running `python pythonTools/mbuild.py -h` where 'h' stands for 'help'.
-* Now generate your project if using:
-  * Visual Studio: `python pythonTools/mbuild.py -g vs`
-  * XCode: `python pythonTools/mbuild.py -g xcode`
-  * Dev-c++: `python pythonTools/mbuild.py -g devcpp`
-  * and so on.
-* Open the generated project file named `MABE.*` (the name will depend on the IDE) that now exists in the same folder by double-clicking it in a file browser or opening it from within your IDE.
-* configure your IDE (if you are using visual studio, change x84 to x64 and change Debug to Release) 
+`mbuild` will be used create a project file for your editor of choice.<BR>
+<BR>
+Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
+on the command line type:
+<pre>sh tools/setup.cmd</pre>
+This will set up mbuild, the command that builds mabe.<BR>
+next type:
+<pre>./mbuild gen</pre>
+mbuild will show a list of IDEs that it knows about
+<pre>./mbuild gen [IDE]</pre>
+navigate to your project and then into the build directory. Click on the project file for your IDE.
+
 * Using your IDE, start the compiler and create the executable. This is usually under the `Build` or `Project` menu and is usually called `Build`.
  
 ### Running MABE
-Open the terminal ("Msys minGW-64 bit" on Windows). Navigate to the directory containing your MABE executable and enter the following on the command line:
+Open the terminal ("Msys minGW-64 bit" on Windows). Navigate to the directory containing your MABE executable.
+cd into the <pre>work</pre> directory and enter the following on the command line:
 <pre>./mabe</pre>
 unless you are on a PC and compiled with visual studio, then it's:
 <pre>x64/Release/mabe.exe</pre>
