@@ -5,6 +5,7 @@
 <BR>
 [license](license)<BR>
 [citations](citations)<BR>
+[release notes](release-notes)<BR>
 [developer contributions](Contributing)<BR>
 [consistency testing](https://github.com/Hintzelab/MABE_testing)<BR>
 <BR>
