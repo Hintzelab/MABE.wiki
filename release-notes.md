@@ -3,7 +3,7 @@
 This was a huge update, mostly reworking the build system for 1) ability for modules (like worlds) to easily include their own libraries they need, such as physics engines 2) a better user experience, the CI system, and reorganizing the code in preparation for MABE2.
 
 Overview
-* python build system replaced by cmake + optional custom mbuild
+* python requirement and build system replaced by cmake + optional custom mbuild (shipped as binary) but MABE now works with the standard `mkdir build`, `cd build`, `cmake ..`, `make` paradigm, which does not require mbuild.
 * mbuild now automates making new modules from template, or from copies of existing modules, or downloading modules from MABE_extras repository
 * project reorganized into `code/` and `tools/`, `build/` for cmake, and `work/` for generated files like the executable and all executable-generated files.
 * c++17
