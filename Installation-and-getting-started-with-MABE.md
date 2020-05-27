@@ -9,9 +9,8 @@ Mabe requires a set of software to be installed. The following sections detail w
 
 _For experienced users, the following is the required software._
 * _A linux-like **terminal**._
-* _**Python >= 3.5** (installation will be covered in the section of this guide for your computer)_
-_In order to use some functions of MABE (the build tool and graphing), you will need to install python v3.5 or greater. Specifically you will need the following libraries if you are providing your own python: `matplotlib`, `pandas`, `numpy`, and `scipy`._
-* _**C++14 Compiler**_
+* _**Python >= 3.7** for auto plotting data after running MABE (installation will be covered in the section of this guide for your computer) however, you can plot the data using any method you like - it doesn't have to be python-based._
+* _**C++17 Compiler**_
 
 _If you already have the required software you can skip ahead to [Downloading and Running MABE](#downloading-and-running-mabe)_
 
@@ -19,25 +18,29 @@ _If you already have the required software you can skip ahead to [Downloading an
 
 You will need a way to edit c++ code files, and a compiler to convert them into computer programs.
 There are three ways to achieve this; pick whichever one suits your needs:
-* **Microsoft Visual Studio 2017 with Terminal** (*easier to set up, but a much longer download*) [Jump to guide](#installing-microsoft-visual-studio-2017--terminal-on-windows)
-  - Typical installs require 20-50 GB of hard disk space ([system requirements](https://www.visualstudio.com/en-us/productinfo/vs2017-system-requirements-vs))
-* **Dev-C++ and the MinGW compiler with Terminal** (*a much smaller download, but a few more setup steps*) [Jump to guide](#installing-dev-c-mingw-and-terminal-on-windows)
-  - Typical installs require &lt;1.2 GB of hard disk space (99% of this is for the compiler tools)
-* **Just MinGW with Terminal** &lt;1.2 GB of hard disk space. Use this if you are very comfortable with the linux command line interface. You will need to use Notepad++, vim, or another editor to edit files. [Jump to guide](#installing-only-mingw-and-terminal-on-windows)
+* **Microsoft Visual Studio 2019 with Terminal** (*easier to set up, but a much longer download*) [Jump to guide](#installing-microsoft-visual-studio-2019--terminal-on-windows)
+  - Typical installs require 20-50 GB of hard disk space ([system requirements](https://docs.microsoft.com/en-us/visualstudio/releases/2019/system-requirements))
+* **Just MinGW with Terminal** &lt;1.2 GB of hard disk space. Use this if you are very comfortable with the linux command line interface. You will need to use Notepad++, VSCode, Visual Studio, or another editor to edit files. [Jump to guide](#installing-only-mingw-and-terminal-on-windows)
 
-### Installing Microsoft Visual Studio 2017 & Terminal on Windows
+### Installing Microsoft Visual Studio 2019 & Terminal on Windows
 
-**1. Install Visual Studio 2017**
+**1. Install CMake**
+* Download the CMake win64-x64 installer from [https://cmake.org/download/) (25 MB)
+* Run the installer and...
+* All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
+* At the end it will ask about PATH integration. For MABE to work, you do not need to do this if you installed to the default location. But to use it for other software, it might be nice. You can always change this later by running the gui that is also installed.
+
+**2. Install Visual Studio 2019**
 * Download the **Community Edition** from [https://www.visualstudio.com/downloads/](https://www.visualstudio.com/downloads/)
 * Run the installer and...
 * When asked about which Workloads to install (optional components), select **Desktop development with C++** and continue to the next step.
 
-**2. Install MSYS2 (GCC 7.x)**
+**3. Install MSYS2 (GCC 9.x)**
 * Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32-bit version, in which case edit the following commands as necessary [rare].
 * Run the installer and...
 * All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
 * Select 'Run MSYS2' on the final screen, or launch it using the shortcut installed in Start.
-* Run the following commands (copy and paste them).
+* Run the following commands (copy and paste them as entire blocks).
 
 ```bash
 pacman -Syu --noconfirm
@@ -47,13 +50,13 @@ pacman -Syu --noconfirm
 ```bash
 pacman -Syu --noconfirm
 pacman -S --needed --noconfirm git \
-man nano vim emacs
+man winpty git nano vim emacs
 ```
 * Close the window.
 * **Important** Anytime you want to run the command line you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu.
 * Continue to the next step.
 
-**3. Set the default home directory** to be the same as your usual one. This is optional but highly recommended. If you skip this then you can only access your Windows home directory by typing `cd /c/Users/YOURNAME` (where your should replace `YOURNAME` with your username). After making this change, you can access your home directory by typing `cd ~` and it will be the default directory when you open the terminal.
+**4. Set the default home directory** to be the same as your usual Windows one. This is optional but highly recommended. If you skip this then you can only access your Windows home directory by typing `cd /c/Users/YOURNAME` (where your should replace `YOURNAME` with your username). After making this change, you can access your home directory by typing `cd ~` and it will be the default directory when you open the terminal.
 * Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
 * Type `SystemPropertiesAdvanced` and click OK
 * Click the Environment Variables button near the bottom.
@@ -63,15 +66,15 @@ man nano vim emacs
 
 Continue to [Installing Python on Windows](#installing-python3-on-windows)
 
-### Installing Dev-C++, MinGW, and Terminal on Windows
+### Installing MinGW, and Terminal on Windows
 
-**1. Install Dev-C++**
-* Download the Dev-C++ IDE (the one WITHOUT compiler!) from [http://orwelldevcpp.blogspot.com](http://sourceforge.net/projects/orwelldevcpp/files/Setup%20Releases/Dev-Cpp%205.11%20No%20Compiler%20Setup.exe/download) (2 MB) Be sure to get the version _executable only_ *without* MinGW (because you'll install a necessary much more recent version using MSYS2)
+**1. Install CMake**
+* Download the CMake win64-x64 installer from [https://cmake.org/download/) (25 MB)
 * Run the installer and...
-* All defaults are okay. Just say 'Yes' or 'OK' to everything.
-* Continue to the next step.
+* All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
+* At the end it will ask about PATH integration. For MABE to work, you do not need to do this if you installed to the default location. But to use it for other software, it might be nice. You can always change this later by running the gui that is also installed.
 
-**2. Install MSYS2 (GCC 7.x)**
+**2. Install MSYS2 (GCC 9.x)**
 * Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32-bit version, in which case edit the following commands as necessary [rare].
 * Run the installer and...
 * All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
@@ -87,7 +90,7 @@ pacman -Syu --noconfirm
 pacman -Syu --noconfirm
 pacman -S --needed --noconfirm git \
 base-devel mingw-w64-x86_64-toolchain \
-winpty gdb man nano vim emacs
+winpty gdb git man nano vim emacs
 ```
 * Close the window.
 * **Important** Anytime you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
@@ -102,31 +105,17 @@ winpty gdb man nano vim emacs
 * Click OK on all the windows to close them.
 * Continue to the next step.
 
-**4. Configure Dev-C++** to work with the latest MinGW compiler
-* Open Dev-C++ and set up any first-time preferences to your liking.
-* If it doesn't ask you about a compiler, then open the window by clicking on:
-  - Tools > Compiler Options...
-* Click the right-most plus button, the tooltip for this button says "*add a compiler set by folder*"
-* Locate the msys64 folder (where you installed it; usually `C:\msys64`), and select the mingw64 folder inside it, then click OK.
-* Click the Programs tab.
-* Change `mingw32-make.exe` to be the full path which by default is `C:\msys64\usr\bin\make.exe` unless you changed it during install.
-* Click Okay.
-* Continue to the next step.
-* **NOTE:** if you're having problems with steps 5 or opening the generated MABE project file, then try step 4 again, but first reset the settings by deleting ALL configurations as you may have created multiples that are conflicting with each other:
-  - Tools > Compiler Options... Then click the trash can icon (and confirming) until there are no more entries to delete.
-
-**5. Verify Everything Works**
-* In Dev-C++, go to `File` &gt; `New` &gt; `Project`
-* Select the Tab named `Console`
-* Pick `Hello World` and name the project something. Click Okay.
-* Press F11 to initiate both a compile & run. (See Execute Menu for the associated menu item)
-* You should see the program run and say `hello world` on the screen meaning your environment is setup correctly.
-
 Continue to [Installing Python3 on Windows](#installing-python3-on-windows)
 
 ### Installing only MinGW and Terminal on Windows
 
-**1. Install MSYS2 (GCC 7.x)**
+**1. Install CMake**
+* Download the CMake win64-x64 installer from [https://cmake.org/download/) (25 MB)
+* Run the installer and...
+* All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
+* At the end it will ask about PATH integration. For MABE to work, you do not need to do this if you installed to the default location. But to use it for other software, it might be nice. You can always change this later by running the gui that is also installed.
+
+**2. Install MSYS2 (GCC 9.x)**
 * Download the MSYS2 installer from [http://www.msys2.org/](http://www.msys2.org/) (70 MB) Get the one labeled *msys2-x86_64-...* unless you know you need the 32-bit version, in which case edit the following commands as necessary [rare].
 * Run the installer and...
 * All defaults are okay. Just say 'Yes' or 'OK' to everything but make sure to note the location of the install.
@@ -142,21 +131,19 @@ pacman -Syu --noconfirm
 pacman -Syu --noconfirm
 pacman -S --needed --noconfirm git \
 base-devel mingw-w64-x86_64-toolchain \
-winpty gdb man nano vim emacs
+winpty gdb git man nano vim emacs
 ```
 * Close the window.
 * **Important** Anytime you want to run the terminal you have installed, run it using the `MSYS2 MinGW 64-bit` shortcut in the Start Menu, not `MSYS2` where GCC will not work.
 * Continue to the next step.
 
-**2. Set the home directory** to be the same as your usual one. This is optional but highly recommended. If you skip this then your home dir is in `/c/Users/YOURNAME` where you should replace `YOURNAME` with your username).
+**3. Set the home directory** to be the same as your usual one. This is optional but highly recommended. If you skip this then your home dir is in `/c/Users/YOURNAME` where you should replace `YOURNAME` with your username).
 * Go to the Start menu, and click Run. Or Press `WinKey+R` where WinKey is the Windows Key.
 * Type `SystemPropertiesAdvanced` and click OK
 * Click the Environment Variables button near the bottom.
 * Click the New... button in the upper half of the window.
 * Type `HOME` and `%USERPROFILE%` for Variable Name and Variable Value respectively.
 * Click OK on all the windows to close them.
-
-**3. Using** Make sure each time you want to use the terminal to open the shortcut in your start menu called *MSYS2 MinGW 64-bit*
 
 Continue to [Installing Python3 on Windows](#installing-python3-on-windows)
 
@@ -192,7 +179,13 @@ Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
 
 **2. Install or Update XCode** to the latest version through the App Store
 
-**3. Install Python3**
+**3. Install cmake (unless you already have it through homebrew or other package manager)
+* Download the CMake Darwin dmg installer from [https://cmake.org/download/) (36 MB)
+* Copy it to your Applications/ folder, as usual
+
+### Installing Python3 on MacOS
+
+**1. Install Python3**
 * Download the Miniconda Python3 installer **into your home folder** from [https://conda.io/miniconda.html](https://conda.io/miniconda.html) the one called Python 3.x 64-bit, unless you know you need something else. 
 * Open the terminal by finder or presseing COMMAND+Space: type `terminal` and press enter.
 * In the terminal, type `bash Miniconda` and press the TAB key to finish the rest of the filename, then press enter.
@@ -205,6 +198,7 @@ Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
 * Restart the terminal
 * Activate python by typing `mcpython`
 * Install required packages by typing `conda install -y numpy matplotlib pandas scipy`
+* **Important** Anytime you want to run anything requiring python, you will need to "turn on" python by typing `mcpython` (miniconda python).
 
 **4. Install Command Line Tools for XCode**
 * Open a terminal
@@ -215,9 +209,8 @@ Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
 ## Linux Guide to Installing and Configuring Dependencies
 
 If you're running linux, then most everything should be pretty easy.
-* Make sure you have python3 available: in a terminal try `python --version` or `python3 --version` to check which version you have. Try both. If neither is v3, then install python3 by your favorite means.
-* Make sure to install the required python packages listed under 'dependencies' at the top of this guide.
-* Make sure you are running GCC at least v6.2 and the g++ package. If not, then upgrade by your favorite means: `gcc --version`.
+* Install a c++17 compiler, or the latest GCC you can get
+* Install cmake >= 3.13.3 (Ubuntu 16.04 or greater, for instance)
 * On modern Ubuntu, the install command is `sudo apt install aptitude` then `sudo aptitude install g++` though you may need to update first `sudo apt-get update`. We use the aptitude package manager here because we have experienced trouble with apt and apt-get failing to install a usable c++ compiler binary on modern Ubuntu. PRs appreciated if you can streamline this step.
 
 Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
@@ -240,36 +233,26 @@ You should use command line option if you are not on a PC or you just want to ru
 #### Compiling MABE on the command line
 
 * Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
-* on the command line type:
-<pre>sh tools/setup.cmd</pre>
+* on the command line type: `sh tools/setup.cmd`
 This will set up mbuild, the command that builds mabe.
-*next type:
-<pre>./mbuild</pre>
+*next type: `./mbuild`
 * mbuild will compile MABE, when it's done, go to [running-mabe](#running-mabe)
+* Tip: if you are using the windows terminal (CMD.exe) then the commands are simply `tools/setup` and `mbuild` because windows will run files with `.cmd` or `.exe` if you give it just the basename.
 
 #### Compiling MABE with an IDE
 
-`mbuild` can be used to create a project file for your editor of choice.<BR>
-<BR>
-Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master
-on the command line type:
-<pre>sh tools/setup.cmd</pre>
-This will set up mbuild, the command that builds mabe.<BR>
-next type:
-<pre>./mbuild gen</pre>
-mbuild will show a list of IDEs that it knows about
-<pre>./mbuild gen [IDE]</pre>
-navigate to your project and then into the build directory. Click on the project file for your IDE.
-
+**1. `mbuild` can be used to create a project file for your editor of choice.**
+* Open the terminal ("Msys minGW-64 bit" on Windows) and navigate to MABE-master on the command line type: `sh tools/setup.cmd` This will set up mbuild, the command that builds mabe.
+* type: `./mbuild gen` for "generate" mode. mbuild will show a list of IDEs that it knows about.
+* generate a specific IDE project file with `./mbuild gen DESIRED_IDE_NAME`
+* navigate to your project and then into the build directory.
+* Click on the project file for your IDE.
 * Using your IDE, start the compiler and create the executable. This is usually under the `Build` or `Project` menu and is usually called `Build`.
  
 ### Running MABE
-Open the terminal ("Msys minGW-64 bit" on Windows). Navigate to the directory containing your MABE executable.
-cd into the work/ directory and enter the following on the command line:
-<pre>./mabe</pre>
-unless you are on a PC and compiled with visual studio, then it's:
-<pre>./mabe.exe</pre>
-you should see:
+* Open the terminal ("Msys minGW-64 bit" on Windows). Navigate to the directory containing your MABE executable.
+* cd into the `work/` directory and enter the following on the command line: `./mabe` unless you are on the standard windows CMD command line, in which case it's just `mabe`. If you're in windows powershell, it's `.\mabe`
+* you should see:
 <pre>
 
 
