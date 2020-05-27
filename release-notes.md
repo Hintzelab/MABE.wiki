@@ -1,4 +1,4 @@
-#### 2020, May 27
+### Release 2020, May 27
 
 This was a huge update, mostly reworking the build system for 1) ability for modules (like worlds) to easily include their own libraries they need, such as physics engines 2) a better user experience, the CI system, and reorganizing the code in preparation for MABE2.
 
