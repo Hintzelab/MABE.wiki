@@ -8,6 +8,7 @@ Overview
 * project reorganized into `code/` and `tools/`, `build/` for cmake, and `work/` for generated files like the executable and all executable-generated files.
 * c++17
 * AppVeyor & TravisCI replaced by Github Actions
+* As a consequence, now simply moving a module (specific brain or world, etc.) into or out of the MABE directory structure and rerunning the build system is all you need to alter the build with that module.
 
 Details
 * minimum required c++17
