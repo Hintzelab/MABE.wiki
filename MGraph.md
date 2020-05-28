@@ -1,4 +1,4 @@
-# this page is out of data - the command is pythonTools/mgraph.py (most everything else is correct)
+# this page is out of data - the command is in the tools directory now it's still called mgraph.py. To run it from work you can call 'python ../tools/mgraph.py' (most everything else is mostly correct)
 
 
 MABE comes with a Python tool called mgraph.py which can generate graphs from MABE data.
