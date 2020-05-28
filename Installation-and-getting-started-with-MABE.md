@@ -381,8 +381,8 @@ or you could run:
 </pre>
 If a parameter is defined in more than one file, the last instance of the variable will set the parameter. In this case, the order in which the files are listed would matter, and you would not be able to use "settings*".
 ### Command Line Settings
-You can also set parameters on the command line using the "-p" command line option. For example, if you wanted to set the randomSeed to 102, popSize to 240 and the brainType to Wire, you could run the following:
-<pre>./MABE -p GLOBAL-randomSeed 102 GLOBAL-initPop 250 BRAIN-brainType Human</pre>
+You can also set parameters on the command line using the "-p" command line option. For example, if you wanted to set the randomSeed to 102 and, popSize to 250, you could run the following:
+<pre>./MABE -p GLOBAL-randomSeed 102 GLOBAL-initPop 250</pre>
 You can use the "-f" and "-p" options together, parameters set on the command line will overwrite parameters set in files. Additionally, you can use the "-s" option with both "-f" and "-p". The settings files generated will contain the state of parameters after all files and the command line details have been read.
 ### Generating More Data
 Run the following:
