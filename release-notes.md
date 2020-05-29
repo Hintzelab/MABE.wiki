@@ -12,6 +12,7 @@ Overview
 
 Details
 * minimum required c++17
+* minimum required CMake 3.13.3
 * moved all MABE source files into code/ dir
 * moved pythonTools to tools/
 * removed pythonTools/mbuild.py and all accompanying python utilities unique to mbuild
