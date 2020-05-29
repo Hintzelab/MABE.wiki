@@ -8,9 +8,11 @@ Mabe requires a set of software to be installed. The following sections detail w
 * [Linux Guide](#linux-guide-to-installing-and-configuring-dependencies)
 
 _For experienced users, the following is the required software._
-* _A linux-like **terminal**._
-* _**Python >= 3.7** for auto plotting data after running MABE (installation will be covered in the section of this guide for your computer) however, you can plot the data using any method you like - it doesn't have to be python-based._
 * _**C++17 Compiler**_
+* _**CMake >= 3.13.3**_
+* _**Python >= 3.7** (optional) for auto plotting data after running MABE (installation will be covered in the section of this guide for your computer) however, you can plot the data using any method you like - it doesn't have to be python-based._
+* _A linux-like **terminal**._ (optional)
+
 
 _If you already have the required software you can skip ahead to [Downloading and Running MABE](#downloading-and-running-mabe)_
 
