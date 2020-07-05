@@ -12,10 +12,8 @@ An introduction to substrate independence, how MABE supports it, and why you sho
 
 ## Links:
 
-MABE is an open-source project available at:
-
+MABE is an open-source project available at:<BR>
     https://github.com/Hintzelab/MABE
 
-installation and setup instructions can be found here: 
-
+installation and setup instructions can be found here: <BR>
     https://github.com/Hintzelab/MABE/wiki/Installation-and-getting-started-with-MABE
