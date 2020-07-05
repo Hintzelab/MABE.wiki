@@ -6,13 +6,21 @@ Tutorial Format
 1.5 hours.
 
 Tutorial Outline
+
 We cover the following topics: 
+
 A general overview of MABEs design and workflow
+
 An example showing MABE installation and used.
+
 An introduction to substrate independence, how MABE supports it, and why you should care about it!
 
 Other Links:
+
 MABE is an open-source project available at:
+
     https://github.com/Hintzelab/MABE
+
 installation and setup instructions can be found here: 
+
     https://github.com/Hintzelab/MABE/wiki/Installation-and-getting-started-with-MABE
