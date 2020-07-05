@@ -6,7 +6,7 @@ This tutorial will give an overview of MABE, an agent-based research software st
 Tuesday, July 14, 15:00 - 16:30 (EST) / Virtual Lecture Hall B
 
 ## Tutorial Outline
-A general overview of MABEs design and workflow<BR>
+A general overview of MABE design and workflow<BR>
 An example showing MABE installation and use<BR>
 An introduction to substrate independence, how MABE supports it, and why you should care about it!<BR>
 
