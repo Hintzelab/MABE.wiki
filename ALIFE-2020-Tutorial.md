@@ -6,9 +6,9 @@ This tutorial will give an overview of MABE, an agent-based research software st
 1.5 hours.
 
 ## Tutorial Outline
-A general overview of MABEs design and workflow
-An example showing MABE installation and used.
-An introduction to substrate independence, how MABE supports it, and why you should care about it!
+A general overview of MABEs design and workflow<BR>
+An example showing MABE installation and used<BR>
+An introduction to substrate independence, how MABE supports it, and why you should care about it!<BR>
 
 ## Links:
 
