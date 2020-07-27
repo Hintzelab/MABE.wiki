@@ -1,5 +1,6 @@
 [home](home)<BR>
 [welcome](welcome)<BR>
+[MABE Parameter Widget](https://daconjam.github.io/MABE-Widget/)<BR>
 <BR>
 [Installation and quick start](Installation-and-getting-started-with-MABE)<BR>
 <BR>
