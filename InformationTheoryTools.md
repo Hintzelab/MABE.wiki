@@ -20,7 +20,16 @@ Before agent evaluation begins every brain that will be analyzed must be told to
 ```bash
 [brain]->setRecordActivity(true);
 ```
+Brains record their states locally and these can be accessed with the functions:
+```bash
+[brain]->getInputStates()
+[brain]->getOutputtates()
+[brain]->getHiddenStates()
+```
+Note that these functions return continuous value time series and must be discretized with a function like TS::remapToIntTimeSeries. If you are interested in learning more about TimeSeries conversions check out [TimeSeries](TimeSeries);<BR><BR>
 
-If you wish to be able to calculate R or Smearing you will need to collect World State. A World State just a list of values that you decide are representative of the state of the world and which you want to compare to the states of brains. For every world update, you will need to collect the world state and add these to a list of states. World State information needs to be collected in an TS:intTimeSeires 
+
+
+If you wish to be able to calculate R or Smearing you will need to collect World State. A World State just a list of values that you decide are representative of the state of the world and which you want to compare to the states of brains. For every world update, you will need to collect the world state and add these to a list of states. World State information needs to be collected in a TS:intTimeSeires 
 TS::intTimeSeries worldStateSet;
 resetStatesAndLifetimes
