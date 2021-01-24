@@ -88,7 +88,21 @@ This function takes a lifeTimes and updates each element by n. This is useful if
 // given a lifeTimes list (i.e. list of lifeTimes) add n to each lifetime (n may be negative) and return a new lifeTimes list
 std::vector<int> updateLifeTimes(const std::vector<int>& lifeTimes, int n);
 ```
-
+### remapToIntTimeSeries
+Before we get to this function, it is important to understand that the discretization function (that's what this function is all about!) can significantly alter your results. You should think carefully about exactly what function you use. That being said, the function described here provides a set of discretization functions that can be useful and which is integrated into other higher lever functions. There is nothing stopping you from developing your own discretization functions if needed! If you do, you may need to rewrite some higher-level functionality, but this should not amount to more than some copy/paste with minor alterations.<BR><BR>
+The remapToIntTimeSeries function takes a time series, a remap rule (from the enum class RemapRules) and an optional vector<double> remap parameter. This function is a semi-temporary placeholder - as it should probably make use of something like function pointers or lambdas - but it will do for now.
+```bash
+// given a TimeSeries X and a mapping rule, return a new intTimeSeries based on rule
+intTimeSeries remapToIntTimeSeries(const TimeSeries& X, RemapRules rule, std::vector<double> ruleParameter = { -1 });
+```
+The available remap rules are:<BR>
+INT - preform (int) on every element of every sample
+BIT - preform BIT() (i.e. <= 0 maps to 0, and > 0 maps to 1) on every element of every sample
+TRIT - preform TRIT() (i.e. < 0 maps to -1, 0 to 0 and > 0 maps to 1) on every element of every sample
+NEAREST_INT - preform round to nearest int on every element of every sample
+NEAREST_BIT - preform round to nearest bit on every element of every sample
+NEAREST_TRIT - preform round to nearest trit (-1,0,1) on every element of every sample
+MEDIAN(n) - for each "column" find the median. values greater than median are set to 1, less to 0. If n is provided (as ruleParameter = {n}) then the n way median will be established and resulting values will be integers from [0..n-1].
 
 
  
