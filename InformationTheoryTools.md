@@ -11,4 +11,15 @@ If the order of the states of the variable is also known then multiple variables
 &nbsp;&nbsp;[Brain Infomation Tools](BrainInfomation) - provides brain aware wrapper functions<BR><BR>
 
 # World Builders Guide to using these tools
-In order to 
+In order to use the information theory tools on brains, world builders must add the following:<BR><BR>
+
+Before agent evaluation begins every brain that will be analyzed must be told to start recording its activity:<BR>
+```bash
+[brain]->setRecordActivity(true);
+```
+
+
+	
+
+	TS::intTimeSeries worldStateSet;
+resetStatesAndLifetimes
