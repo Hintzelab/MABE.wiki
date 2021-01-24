@@ -72,11 +72,12 @@ Utilities<BR><BR>
 &nbsp;&nbsp;[generatePhylogeny](generatePhylogeny)<BR>
 <BR>
 [Information Theory Tools](InformationTheoryTools)<BR>
+&nbsp;&nbsp;[On Brain Class](OnBrainClass)<BR>
 &nbsp;&nbsp;[TimeSeries](TimeSeries)<BR>
 &nbsp;&nbsp;[Entropy Functions](EntropyFunctions)<BR>
 &nbsp;&nbsp;[Smearing](Smearing)<BR>
 &nbsp;&nbsp;[Fragmentation](Fragmentation)<BR>
 &nbsp;&nbsp;[State to State](StatetoState)<BR>
-&nbsp;&nbsp;[Brain Infomation Tools](BrainInfomation)
+&nbsp;&nbsp;[Brain Infomation Tools](BrainInfomation)<BR>
 <BR>
 [ProcessingTools](ProcessingTools)<BR><BR>
