@@ -1,5 +1,7 @@
 Time series are lists of lists of numbers. Each outer list represents a set of data recorded over time (samples) and each inner list represents individual pieces of data recorded at each time. Here we are primarily interested in time series that relate to brain states (inputs, outputs, and hidden/internal states) and world states.<BR>
+
 <BR>
+
 Time series exists in the TS:: namespace. To call them...<BR>
 ```bash
 TS::Join(X,Y);
