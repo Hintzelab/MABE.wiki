@@ -35,6 +35,9 @@ if (recordActivity) {
 Hidden nodes are recurrent. Sometimes Output is also recurrent. If we think about Input data, this is set before [brain]->update() is called and does not change, so for a given update, there is one input state. For non-recurrent Output there is also only one output state per call to [brain]->update(). but for recurrent nodes (hidden and recurrent output) for each [brain]->update there are two states (before and after). This does not mean that there will be 2 times as many hidden states as input states because each "after" recurrent state on a given update is the "before" recurrent state on the next update. So there only needs to be one extra entry in recurrent state recordings versus non-recurrent state recordings.<BR>
 As a brain developer, it is up to you to manage this process. it is suggested that on each [brain]->update() before the hidden (and input if recurrent) are altered and (if lifeTimes.back() == 0) that the recurrent state be recoded to it's respective state vector. This will result in recurrent state recordings being oversized or "bloated", but not to worry the time series and information tools are aware of bloated time series.<BR>
 <BR>
+### continuous value vs. discreet value time series
+You may be worried that the state information is being saved as double. This allows us to support brains with continuous value internal states. Functions can be found in Analyze/timeSeries.h to convert continuous value time series to discreet value time series. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries);<BR>
+<BR>
 ### other functions (you probably should not worry about)
 ```bash
 TS::TimeSeries getInputStates() {
