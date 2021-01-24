@@ -72,7 +72,7 @@ Utilities<BR><BR>
 &nbsp;&nbsp;[generatePhylogeny](generatePhylogeny)<BR>
 <BR>
 [Information Theory Tools](InformationTheoryTools)<BR>
-&nbsp;&nbsp;[On Brain Class](OnBrainClass)<BR>
+&nbsp;&nbsp;[Brain Sates and Life Times](BrainSatesandLifeTimes)<BR>
 &nbsp;&nbsp;[TimeSeries](TimeSeries)<BR>
 &nbsp;&nbsp;[Entropy Functions](EntropyFunctions)<BR>
 &nbsp;&nbsp;[Smearing](Smearing)<BR>
