@@ -71,6 +71,11 @@ Utilities<BR><BR>
 &nbsp;&nbsp;[findRelatedness](findRelatedness)<BR>
 &nbsp;&nbsp;[generatePhylogeny](generatePhylogeny)<BR>
 <BR>
-[InformationTheoryTools](InformationTheoryTools)<BR><BR>
+[Information Theory Tools](InformationTheoryTools)<BR><BR>
+&nbsp;&nbsp;[TimeSeries](TimeSeries)<BR><BR>
+&nbsp;&nbsp;[Entropy Functions](EntropyFunctions)<BR><BR>
+&nbsp;&nbsp;[Smearing](Smearing)<BR><BR>
+&nbsp;&nbsp;[Fragmentation](Fragmentation)<BR><BR>
+&nbsp;&nbsp;[State to State](StatetoState)<BR><BR>
 <BR>
 [ProcessingTools](ProcessingTools)<BR><BR>
