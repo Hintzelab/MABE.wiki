@@ -43,5 +43,6 @@ If you need to reset a brains state recording use:
 ```
 
 ### Brain Builders Guide to using these tools
+Brain developers are responsible for recoding brain states. For more information, check out [Brain States and Life Times](BrainStatesandLifeTimes).
 
 
