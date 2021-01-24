@@ -1,4 +1,9 @@
 The entropy functions provide the low-level tools for calculating Shannon entropy. They rely on [TimeSeries](TimeSeries).<BR><BR>
+Entropytools exist in the ENT:: namespace. To call them use:
+```bash
+ENT::Entropy(X);
+```
+<BR><BR>
 ```bash
 double Entropy(const TS::intTimeSeries& X);<BR>
 ```
@@ -22,11 +27,3 @@ double ConditionalMutualEntropy(const TS::intTimeSeries& X, const TS::intTimeSer
 return the conditional Mutual entropy; that is the information shared by X and Y after the entropy explained by Z is removed<BR>
 Entropy(TS::Join(X, Z)) + Entropy(TS::Join(Y, Z)) - (Entropy(Z) + Entropy(TS::Join({ X, Y, Z })))<BR>
 
-<BR>
-<BR>
-<BR>
-
-These tools exist in the ENT:: namespace. To call them use:
-```bash
-ENT::Entropy(X);
-```
