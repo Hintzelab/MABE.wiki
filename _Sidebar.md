@@ -77,5 +77,6 @@ Utilities<BR><BR>
 &nbsp;&nbsp;[Smearing](Smearing)<BR>
 &nbsp;&nbsp;[Fragmentation](Fragmentation)<BR>
 &nbsp;&nbsp;[State to State](StatetoState)<BR>
+&nbsp;&nbsp;[Brain Infomation Tools](BrainInfomation)
 <BR>
 [ProcessingTools](ProcessingTools)<BR><BR>
