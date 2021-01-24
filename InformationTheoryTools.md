@@ -39,7 +39,7 @@ If you need to access brain states directly you can use the functions...
 Note that these functions return continuous value time series and must be discretized with a function like TS::remapToIntTimeSeries. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries);<BR><BR>
 If you need to reset a brains state recording use:
 ```bash
-resetStatesAndLifetimes
+[brain]->resetStatesAndLifetimes()
 ```
 
 ### Brain Builders Guide to using these tools
