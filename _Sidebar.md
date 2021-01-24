@@ -27,8 +27,8 @@ Using MABE<BR>
 &nbsp;&nbsp;[ConstantValues Brain](Brain-ConstantValues)<BR>
 &nbsp;&nbsp;[CGP Brain](Brain-CGP)<BR>
 &nbsp;&nbsp;[Genetic Programing Brain](Brain-GeneticPrograming)<BR>
-<BR>
 &nbsp;&nbsp;[Artificial Neural Networks](Brain-ANN)<BR>
+[Brains Structure and Connectome](BrainsStructureAndConnectome)<BR>
 <BR>
 [Genomes](Genomes)<BR>
 &nbsp;&nbsp;[Circular Genome](Genome-Circular)<BR>
