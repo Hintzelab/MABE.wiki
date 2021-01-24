@@ -17,9 +17,5 @@ Before agent evaluation begins every brain that will be analyzed must be told to
 ```bash
 [brain]->setRecordActivity(true);
 ```
-
-
-	
-
-	TS::intTimeSeries worldStateSet;
+TS::intTimeSeries worldStateSet;
 resetStatesAndLifetimes
