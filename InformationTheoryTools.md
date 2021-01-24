@@ -2,7 +2,7 @@ MABE provides a collection of tools built from Shannon Entropy.
 At its core, Shannon Entropy defines the amount of uncertainty present in a collection of states of a variable.
 If the order of the states of the variable is also known then multiple variables can be considered to determine if there are relationships between their states. The primary reason for these tools is to analyze brains, and while some of the functions (particularly in the Brain Infomation Tools section), the majority of these tools can be applied to data sets collected from other sources.
 
-The Information Theory Tools are divided into the following categories:
+#The Information Theory Tools are divided into the following categories:<BR>
 &nbsp;&nbsp;[TimeSeries](TimeSeries) - defines containers to hold variable states, and manipulate and display these states<BR>
 &nbsp;&nbsp;[Entropy Functions](EntropyFunctions) - provides functions to calculate Entropy, Mutual (i.e. Shared) Entropy, Conditional Entropy, and Condition Mutual Entropy given Time Series.<BR>
 &nbsp;&nbsp;[Smearing](Smearing) - provides functions to calculate Smearing, which is a measure of how much information individual nodes (in brains) know about some 
@@ -11,5 +11,5 @@ The Information Theory Tools are divided into the following categories:
 &nbsp;&nbsp;[State to State](StatetoState) - converts TimeSeries into state to state visualizations<BR>
 &nbsp;&nbsp;[Brain Infomation Tools](BrainInfomation) - provides brain aware wrapper functions<BR>
 
-## World Builders Guide to using these tools
+# World Builders Guide to using these tools
 In order to 
