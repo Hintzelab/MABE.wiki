@@ -1,5 +1,11 @@
 Time series are lists of lists of numbers. Each outer list represents a set of data recorded over time (samples) and each inner list represents individual pieces of data recorded at each time. Here we are primarily interested in time series that relate to brain states (inputs, outputs, and hidden/internal states) and world states.<BR>
 <BR>
+Time series exist in the TS:: namespace. To call them use:
+```bash
+TS::Join(X,Y);
+```
+<BR>
+<BR>
 ### data structure
 In MABE, time series are just vector<vector<double>>. We also define the idea of an integer time series (intTimeSeries), defined as a vector<vector<int>> used to store discreet value time series. The TS:timeSeries and TS:intTimeSeries types are defined with typedefs:
 ```bash
@@ -46,6 +52,7 @@ intTimeSeries subSetTimeSeries(const intTimeSeries& X, const std::vector<int>& i
 std::vector<intTimeSeries> deconstructTimeSeries(const intTimeSeries& X);
 ```
 ### join
+join intTimeSeries; this results in a new intTimeSeries with the same number of samples and where each sample is a concatenation of the samples of the original time series. You can provide X and Y time series, or a vector of time series if you need to join more then 2.
 ```bash
 // given 2 TimeSeriess (X and Y) return a new intTimeSeries where each state is {X0,X1,..,Xn,Y0,Y1,...,Yn}
 intTimeSeries Join(const intTimeSeries& X, const intTimeSeries& Y);
