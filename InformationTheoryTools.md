@@ -11,5 +11,5 @@ The Information Theory Tools are divided into the following categories:
 &nbsp;&nbsp;[State to State](StatetoState) - converts TimeSeries into state to state visualizations<BR>
 &nbsp;&nbsp;[Brain Infomation Tools](BrainInfomation) - provides brain aware wrapper functions<BR>
 
-#World Builders Guide to using these tools
+## World Builders Guide to using these tools
 In order to 
