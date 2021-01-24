@@ -96,13 +96,13 @@ The remapToIntTimeSeries function takes a time series, a remap rule (from the en
 intTimeSeries remapToIntTimeSeries(const TimeSeries& X, RemapRules rule, std::vector<double> ruleParameter = { -1 });
 ```
 The available remap rules are:<BR>
-INT - preform (int) on every element of every sample
-BIT - preform BIT() (i.e. <= 0 maps to 0, and > 0 maps to 1) on every element of every sample
-TRIT - preform TRIT() (i.e. < 0 maps to -1, 0 to 0 and > 0 maps to 1) on every element of every sample
-NEAREST_INT - preform round to nearest int on every element of every sample
-NEAREST_BIT - preform round to nearest bit on every element of every sample
-NEAREST_TRIT - preform round to nearest trit (-1,0,1) on every element of every sample
-MEDIAN(n) - for each "column" find the median. values greater than median are set to 1, less to 0. If n is provided (as ruleParameter = {n}) then the n way median will be established and resulting values will be integers from [0..n-1].
+INT - preform (int) on every element of every sample<BR>
+BIT - preform BIT() (i.e. <= 0 maps to 0, and > 0 maps to 1) on every element of every sample<BR>
+TRIT - preform TRIT() (i.e. < 0 maps to -1, 0 to 0 and > 0 maps to 1) on every element of every sample<BR>
+NEAREST_INT - preform round to nearest int on every element of every sample<BR>
+NEAREST_BIT - preform round to nearest bit on every element of every sample<BR>
+NEAREST_TRIT - preform round to nearest trit (-1,0,1) on every element of every sample<BR>
+MEDIAN(n) - for each "column" find the median. values greater than median are set to 1, less to 0. If n is provided (as ruleParameter = {n}) then the n way median will be established and resulting values will be integers from [0..n-1].<BR>
 
 
  
