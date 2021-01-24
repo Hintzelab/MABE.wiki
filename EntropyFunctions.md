@@ -28,5 +28,5 @@ Entropy(TS::Join(X, Z)) + Entropy(TS::Join(Y, Z)) - (Entropy(Z) + Entropy(TS::Jo
 
 These tools exist in the ENT:: namespace. To call them use:
 ```bash
-ENT::EntropyX();
+ENT::Entropy(X);
 ```
