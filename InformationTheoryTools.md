@@ -3,13 +3,12 @@ At its core, Shannon Entropy defines the amount of uncertainty present in a coll
 If the order of the states of the variable is also known then multiple variables can be considered to determine if there are relationships between their states. The primary reason for these tools is to analyze brains, and while some of the functions (particularly in the Brain Infomation Tools section), the majority of these tools can be applied to data sets collected from other sources.
 
 # The Information Theory Tools are divided into the following categories:<BR>
-&nbsp;&nbsp;[TimeSeries](TimeSeries) - defines containers to hold variable states, and manipulate and display these states<BR>
-&nbsp;&nbsp;[Entropy Functions](EntropyFunctions) - provides functions to calculate Entropy, Mutual (i.e. Shared) Entropy, Conditional Entropy, and Condition Mutual Entropy given Time Series.<BR>
-&nbsp;&nbsp;[Smearing](Smearing) - provides functions to calculate Smearing, which is a measure of how much information individual nodes (in brains) know about some 
- features, and how distributed or localized this information is<BR>
-&nbsp;&nbsp;[Fragmentation](Fragmentation) - provides functions to determine how much how information is fragmented within networks (i.e. brains)<BR>
-&nbsp;&nbsp;[State to State](StatetoState) - converts TimeSeries into state to state visualizations<BR>
-&nbsp;&nbsp;[Brain Infomation Tools](BrainInfomation) - provides brain aware wrapper functions<BR>
+&nbsp;&nbsp;[TimeSeries](TimeSeries) - defines containers to hold variable states, and manipulate and display these states<BR><BR>
+&nbsp;&nbsp;[Entropy Functions](EntropyFunctions) - provides functions to calculate Entropy, Mutual (i.e. Shared) Entropy, Conditional Entropy, and Condition Mutual Entropy given Time Series.<BR><BR>
+&nbsp;&nbsp;[Smearing](Smearing) - provides functions to calculate Smearing, which is a measure of how much information individual nodes (in brains) know about some features, and how distributed or localized this information is<BR><BR>
+&nbsp;&nbsp;[Fragmentation](Fragmentation) - provides functions to determine how much how information is fragmented within networks (i.e. brains)<BR><BR>
+&nbsp;&nbsp;[State to State](StatetoState) - converts TimeSeries into state to state visualizations<BR><BR>
+&nbsp;&nbsp;[Brain Infomation Tools](BrainInfomation) - provides brain aware wrapper functions<BR><BR>
 
 # World Builders Guide to using these tools
 In order to 
