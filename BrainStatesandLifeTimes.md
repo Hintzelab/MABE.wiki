@@ -39,7 +39,7 @@ As a brain developer, it is up to you to manage this process. it is suggested th
 A special variable (bool recurrentOutput) is provided to establish if the output is recurrent (i.e. if the output from the prior update is provided to the brain on the current update - like hidden). This variable is false by default but should be set to true (in the constructor) if the output is recurrent. See the note above on recurrence regarding recording recurrent states and bloated time series.<BR>
 <BR>
 ### continuous value vs. discreet value time series
-You may be worried that the state information is being saved as double. This allows us to support brains with continuous value internal states. Functions can be found in Analyze/timeSeries.h to convert continuous value time series to discreet value time series. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries);<BR>
+You may be worried that the state information is being saved as double. This allows us to support brains with continuous value internal states. Functions can be found in Analyze/timeSeries.h to convert continuous value time series to discreet value time series. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries).<BR>
 <BR>
 ### other functions (you probably should not worry about)
 ```bash
