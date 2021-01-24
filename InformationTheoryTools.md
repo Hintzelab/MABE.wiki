@@ -12,10 +12,15 @@ If the order of the states of the variable is also known then multiple variables
 
 # World Builders Guide to using these tools
 In order to use the information theory tools on brains, world builders must add the following:<BR><BR>
-
+You will need to include brainTools.h from Analyze at the top of your [world].h file. Note that because brainTools.h includes the other entropy function files, you do not need to include them as well, but can directly access their functions if needed.<BR>
+```bash
+#include "../../Analyze/brainTools.h"
+```
 Before agent evaluation begins every brain that will be analyzed must be told to start recording its activity:<BR>
 ```bash
 [brain]->setRecordActivity(true);
 ```
+
+If you wish to be able to calculate R or Smearing you will need to collect World State. A World State just a list of values that you decide are representative of the state of the world and which you want to compare to the states of brains. For every world update, you will need to collect the world state and add these to a list of states. World State information needs to be collected in an TS:intTimeSeires 
 TS::intTimeSeries worldStateSet;
 resetStatesAndLifetimes
