@@ -2,7 +2,7 @@ Time series are lists of lists of numbers. Each outer list represents a set of d
 
 <BR>
 
-Time series exists in the TS:: namespace. To call them...<BR>
+Time series exists in the TS namespace. To call them...<BR>
 ```bash
 TS::Join(X,Y);
 ```
