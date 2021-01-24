@@ -1,3 +1,6 @@
+This is out of data, RNN brain is included in master/development releases now.
+
+
 ## Artificial Neural Networks
 
 Right now, MABE doesn't include an implementation of a conventional perception or multi-layered ANN. We have plans to implement this in the future. If you need ANNs or if you are interested in helping us with development, please let us know!
