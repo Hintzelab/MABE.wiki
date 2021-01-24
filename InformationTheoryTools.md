@@ -29,14 +29,19 @@ Finally, you will need to add function calls to functions in brainTools.h or oth
 BRAINTOOLS::saveStateToState(brain,"StateToState.txt");
 BRAINTOOLS::getR(brain,WorldStates);
 ```
-A node on time series discretization. The tools in BrainTools defaults to binary discretization. Unless a binary discretization works for you, you will need to learn about discretization methods. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries);<BR><BR>
----
-Brains record their states locally and these can be accessed with the functions:
+A note on time series discretization. The tools in BrainTools defaults to binary discretization. Unless a binary discretization works for you, you will need to learn about discretization methods. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries);<BR><BR>
+If you need to access brain states directly you can use the functions...
 ```bash
 [brain]->getInputStates()
 [brain]->getOutputtates()
 [brain]->getHiddenStates()
 ```
 Note that these functions return continuous value time series and must be discretized with a function like TS::remapToIntTimeSeries. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries);<BR><BR>
-
+If you need to reset a brains state recording use:
+```bash
 resetStatesAndLifetimes
+```
+
+### Brain Builders Guide to using these tools
+
+
