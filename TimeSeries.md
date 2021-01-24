@@ -6,8 +6,6 @@ Time series exists in the TS namespace. To call them...<BR>
 ```bash
 TS::Join(X,Y);
 ```
-<BR>
-<BR>
 ### data structure
 In MABE, time series are just vector<vector<double>>. We also define the idea of an integer time series (intTimeSeries), defined as a vector<vector<int>> used to store discreet value time series. The TS:timeSeries and TS:intTimeSeries types are defined with typedefs:
 ```bash
