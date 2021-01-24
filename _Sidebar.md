@@ -71,4 +71,6 @@ Utilities<BR><BR>
 &nbsp;&nbsp;[findRelatedness](findRelatedness)<BR>
 &nbsp;&nbsp;[generatePhylogeny](generatePhylogeny)<BR>
 <BR>
+[InformationTheoryTools](InformationTheoryTools)<BR><BR>
+<BR>
 [ProcessingTools](ProcessingTools)<BR><BR>
