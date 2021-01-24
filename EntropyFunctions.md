@@ -4,6 +4,7 @@ Entropytools exist in the ENT:: namespace. To call them use:
 ENT::Entropy(X);
 ```
 <BR><BR>
+### Entropy Functions
 ```bash
 double Entropy(const TS::intTimeSeries& X);<BR>
 ```
