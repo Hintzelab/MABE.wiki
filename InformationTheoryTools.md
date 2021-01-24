@@ -26,10 +26,18 @@ Brains record their states locally and these can be accessed with the functions:
 [brain]->getOutputtates()
 [brain]->getHiddenStates()
 ```
-Note that these functions return continuous value time series and must be discretized with a function like TS::remapToIntTimeSeries. If you are interested in learning more about TimeSeries conversions check out [TimeSeries](TimeSeries);<BR><BR>
+Note that these functions return continuous value time series and must be discretized with a function like TS::remapToIntTimeSeries. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries);<BR><BR>
+
+If you wish to be able to calculate R or Smearing you will need to collect World State. A World State just a list of values that you decide are representative of the state of the world and which you want to compare to the states of brains. For every world update, you will need to collect the world state and add these to a list of states. World State information needs to be collected in a TS:intTimeSeires (a vector<vector<int>> typedef).
+```bash
+TS::intTimeSeries worldStates;
+```
+Finally, you will need to add function calls to functions in brainTools.h or other information theory tools as needed.
+```bash
+BRAINTOOLS::saveStateToState(brain,"StateToState.txt");
+BRAINTOOLS::getR(brain,WorldStates);
+```
+A node on time series discretization. The tools in BrainTools defaults to binary discretization. Unless a binary discretization works for you, you will need to learn about discretization methods. Information on TimeSeries discretization can be found in [TimeSeries](TimeSeries);<BR><BR>
 
 
-
-If you wish to be able to calculate R or Smearing you will need to collect World State. A World State just a list of values that you decide are representative of the state of the world and which you want to compare to the states of brains. For every world update, you will need to collect the world state and add these to a list of states. World State information needs to be collected in a TS:intTimeSeires 
-TS::intTimeSeries worldStateSet;
 resetStatesAndLifetimes
