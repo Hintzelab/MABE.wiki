@@ -27,7 +27,7 @@ When you want to evaluate an MTree, you call the eval function on the MTree.
 <pre>
 double opVal = myMT->eval(dataMap, PT, vect)[0];
 </pre>
-where dataMap is some DataMap, PT is a parameters table, and vect is a vector<vector<double>>
+where dataMap is some DataMap, PT is a parameters table, and vect is a vector\<vector\<double\>\>
 You can leave out any of the parameters if they are not needed (see below for how dataMap, PT, and vect are used in an MTree.)
 
 ### available functions
