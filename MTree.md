@@ -16,6 +16,20 @@ optimizeValue = (DM_AVE[score]*(10-DM_AVE[gates]))
 </pre> 
 ... sets optimizeValue to the score in the DataMap of the organism being evaluated times 10 minus the number of gates in that organism (assumes that the organism has gates - i.e. markov brains). That is optimization should be based on score and having fewer gates.
 
+### using an MTree in code
+You can construct an MTree from a string with:
+<pre>
+myMT= stringToMTree("DM_AVE[score]*(10-DM_AVE[gates])");
+</pre> 
+
+When you want to evaluate an MTree, you call the eval function on the MTree.
+
+<pre>
+double opVal = myMT->eval(dataMap, PT, vect)[0];
+</pre>
+where dataMap is some DataMap, PT is a parameters table, and vect is a vector<vector<double>>
+You can leave out any of the parameters if they are not needed (see below for how dataMap, PT, and vect are used in an MTree.)
+
 ### available functions
 <DL>
   <dt>CONST[x]</dt>
