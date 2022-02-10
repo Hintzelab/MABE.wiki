@@ -3,7 +3,8 @@ MABE is a command line program (at least for now) which means that you use it fr
 
 ### Dependencies
 Mabe requires a set of software to be installed. The following sections detail which software to install and how to configure them. Pick and follow the appropriate guide for your system below: 
-* [Windows Guide](#windows-guide-to-installing-and-configuring-the-dependencies)
+* [Windows WSL2 Guide](#windows-wsl2-guide-to-installing-and-configuring-the-dependencies)
+* [Windows Old Guide](#windows-guide-to-installing-and-configuring-the-dependencies)
 * [Mac OSX Guide](#mac-osx-guide-to-installing-and-configuring-dependencies)
 * [Linux Guide](#linux-guide-to-installing-and-configuring-dependencies)
 
@@ -15,6 +16,35 @@ _For experienced users, the following is the required software._
 
 
 _If you already have the required software you can skip ahead to [Downloading and Running MABE](#downloading-and-running-mabe)_
+
+## **Windows WSL2** Guide to Installing and Configuring the Dependencies
+
+This is the new Windows guide to using WSL2 (Windows Subsystem for Linux) to get a linux terminal and compiler tools installed.
+
+Open a terminal using Admin privileges
+* Start > (type 'cmd') > right-click cmd and choose Run As Admin
+* In cmd window `wsl --install`
+* (reboot when prompted)
+* (log into windows as normal, then wait - install will automatically resume)
+
+Verify you have Windows Terminal
+* Start > (type 'term') > Make sure the application 'Windows Terminal' is installed. You will be using it.
+* If not installed, get it from the Microsoft Store 'Windows Terminal'
+
+Start up Windows Terminal in Ubuntu mode
+* Start > (type 'term') > Windows Terminal - Ubuntu
+
+Now update and install tools in this terminal. Make a shortcut if you'd like, because this will be your working terminal.
+Type the following commands
+
+```
+sudo apt update
+sudo apt upgrade
+sudo apt install build-essential cmake
+```
+
+Depending on your version of WSL2, you may find that the default directory is an unknown location on your computer.
+In this case, note that your home directory in Ubuntu is `/home/<yourname>/` and this is where things like `.ssh` configuration will need to be. This is a completely different home directory than in standard windows! When in Ubuntu, you can navigate to your normal home directory and C drive at `/mnt/c/Users/<yourname>/`
 
 ## **Windows** Guide to Installing and Configuring the Dependencies
 
