@@ -46,6 +46,8 @@ sudo apt install build-essential cmake
 Depending on your version of WSL2, you may find that the default directory is an unknown location on your computer.
 In this case, note that your home directory in Ubuntu is `/home/<yourname>/` and this is where things like `.ssh` configuration will need to be. This is a completely different home directory than in standard windows! When in Ubuntu, you can navigate to your normal home directory and C drive at `/mnt/c/Users/<yourname>/`
 
+Continue to [Downloading and Running MABE](#downloading-and-running-mabe)
+
 ## **Windows** Guide to Installing and Configuring the Dependencies
 
 You will need a way to edit c++ code files, and a compiler to convert them into computer programs.
