@@ -38,9 +38,9 @@ Now update and install tools in this terminal. Make a shortcut if you'd like, be
 Type the following commands
 
 ```
-sudo apt update
-sudo apt upgrade
-sudo apt install build-essential cmake
+sudo apt update \
+sudo apt upgrade -y \
+sudo apt install -y build-essential cmake
 ```
 
 Depending on your version of WSL2, you may find that the default directory is an unknown location on your computer.
