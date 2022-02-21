@@ -39,8 +39,7 @@ Type the following commands
 
 ```
 sudo apt update \
-sudo apt upgrade -y \
-sudo apt install -y build-essential cmake
+sudo apt install -y g++ cmake
 ```
 
 Depending on your version of WSL2, you may find that the default directory is an unknown location on your computer.
