@@ -425,8 +425,8 @@ Run the following:
 ### Generating Graphs
 Now that we have some more data, we can visualize this in a graph.<BR>In order to make graphs you will need to have Python and matplotlib (a graphing package for Python) installed.
 You can find guides online to help install both of these. It is advisable to install the latest version of Python (version 3.0 or later as opposed to 2.x). Once you have Python and matplotlib, try running: 
-<pre>python ../tools/pythonTools/mgraph.py</pre>
-(you may need to indicate python3 - i.e. python3 pythonTools/mgraph.py)
+<pre>python ../tools/mgraph.py</pre>
+(you may need to indicate python3 - i.e. python3 mgraph.py)
 <BR>After a few seconds, you should see a plot with the data from pop,csv open showing your data.<BR>
 [For more about graphing click here](MGraph)
 ### Go Forth! Do Science!
