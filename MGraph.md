@@ -12,7 +12,7 @@ Let's get this out of the way... mgraph will not generate all of the possible gr
 <BR><BR>
 to run mgraph.py enter:
 <pre>
-python [path to your MABE code]/pythonTools/mgraph.py
+python [path to your MABE code]/tools/mgraph.py
 </pre>
 If you run MGraph.py in a directory where you have run MABE, graphs will automatically be generated from the pop.csv and max.csv files. A set of graphs are generated for every column in pop.csv, and from the same columns in max.csv.<BR><BR>
 After a few seconds, you should see images like these...
@@ -27,10 +27,10 @@ For example to create a graph from pop.csv showing food1, food2, score and switc
 [[images/PYTHON/MABE_CustomGraph.png]]
 ### saving graphs with mgraph.py
 The -s option allows you to save a plot. The formate of the image is determined by the file name (.png or .pdf).
-<pre>python mgraph.py -files pop.csv -data food1_AVE -s graph.png"</pre>
+<pre>python tools/mgraph.py -files pop.csv -data food1_AVE -s graph.png"</pre>
 will graph food1_AVE and save this to "graph.png".
 
 ### mhraph.py -h option
 We continue to add features to mgraph.py. To see all of the options run mgraph.py with the "-h" option.
-<pre>python mgraph.py -h
+<pre>python tools/mgraph.py -h
 </pre>
