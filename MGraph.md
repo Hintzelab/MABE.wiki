@@ -23,14 +23,14 @@ To quit, either close these images or press \<ctrl-c\> on the command line.<BR><
 ### using mgraph to make Custom Graphs
 MGraph.py can also render custom graphs.
 For example to create a graph from pop.csv showing food1, food2, score and switches:
-<pre>python pythonTools/mgraph.py -files pop.csv -data food1_AVE food2_AVE score_AVE switches_AVE -combineData -pltStyle randomLine"</pre>
+<pre>python mgraph.py -files pop.csv -data food1_AVE food2_AVE score_AVE switches_AVE -combineData -pltStyle randomLine"</pre>
 [[images/PYTHON/MABE_CustomGraph.png]]
 ### saving graphs with mgraph.py
 The -s option allows you to save a plot. The formate of the image is determined by the file name (.png or .pdf).
-<pre>python pythonTools/mgraph.py -files pop.csv -data food1_AVE -s graph.png"</pre>
+<pre>python mgraph.py -files pop.csv -data food1_AVE -s graph.png"</pre>
 will graph food1_AVE and save this to "graph.png".
 
 ### mhraph.py -h option
 We continue to add features to mgraph.py. To see all of the options run mgraph.py with the "-h" option.
-<pre>python pythonTools/mgraph.py -h
+<pre>python mgraph.py -h
 </pre>
