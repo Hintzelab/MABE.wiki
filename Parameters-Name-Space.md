@@ -6,40 +6,40 @@ For the moment, lets consider this example... We are using MABE to study a preda
 In a config file where ever we want to set a value in the sheep name space we would open the name space and set the parameters and then close the name space.
 <pre>
 %GLOBAL
-  popSize = 150
+  initPop = 150
   + sheep::
-    popSize = 100
+    initPop = 100
   - # sheep::
   + wolf::
-    popSize = 10
+    initPop = 10
   - # wolf::
 </pre>
 Alternatively we could create the following config file
 <pre>
 %
-GLOBAL-popSize = 150
+GLOBAL-initPop = 150
 + sheep::
-  GLOBAL-popSize = 100
+  GLOBAL-initPop = 100
 - # sheep::
 + wolf::
-  GLOBAL-popSize = 10
+  GLOBAL-initPop = 10
 - # wolf::
 </pre>
 Lastly, you could create a settings file like this:
 <pre>
 %
-GLOBAL-popSize = 150
-sheep::GLOBAL-popSize = 100
-wolf::GLOBAL-popSize = 10
+GLOBAL-initPop = 150
+sheep::GLOBAL-initPop = 100
+wolf::GLOBAL-initPop = 10
 </pre>
 All three of these files would define the same parameters:<BR>
-GLOBAL-popSize = 150<BR>
-sheep::GLOBAL-popSize = 100<BR>
-wolf::GLOBAL-popSize = 10<BR>
+GLOBAL-initPop = 150<BR>
+sheep::GLOBAL-initPop = 100<BR>
+wolf::GLOBAL-initPop = 10<BR>
 ### Name Space on the command line
 Name space works with the "-p" option:
 <pre>
-./MABE -p GLOBAL-popSize 150 sheep::GLOBAL-popSize 100 wolf::GLOBAL-popSize 10
+./MABE -p GLOBAL-initPop 150 sheep::GLOBAL-initPop 100 wolf::GLOBAL-initPop 10
 </pre>
 
 ## Name Space Inheritance
@@ -50,12 +50,12 @@ root:: indicates the top level, and since everything is a child of "root::" we l
 ## Inheritance Example
 
 if these parameters were set:<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;GLOBAL-popSize = 45<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;sheep::GLOBAL-popSize = 20<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;sheep::big::GLOBAL-popSize = 10<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;GLOBAL-initPop = 45<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;sheep::GLOBAL-initPop = 20<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;sheep::big::GLOBAL-initPop = 10<BR>
 <BR>
 then:<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;sheep::big::GLOBAL-popSize would be 10<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;sheep::small::GLOBAL-popSize would be 20 (inherited from sheep::)<BR>
-&nbsp;&nbsp;&nbsp;&nbsp;wolf::bitey::small::GLOBAL-popSize would be 45 (inherited from root::)<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;sheep::big::GLOBAL-initPop would be 10<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;sheep::small::GLOBAL-initPop would be 20 (inherited from sheep::)<BR>
+&nbsp;&nbsp;&nbsp;&nbsp;wolf::bitey::small::GLOBAL-initPop would be 45 (inherited from root::)<BR>
 
